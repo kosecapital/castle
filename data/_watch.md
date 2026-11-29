@@ -115,3 +115,9 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Gözden kaçmış kayyum: Dünya Varlık Yönetim'e (DNYVA) 14 Kasım (sulh ceza) ve 17 Kasım (Fon Kurulu) kararlarıyla TMSF kayyum, KAP bildirimi 19 Kasım. Bayrak yazıldı. DNYVA toplayıcının listesinde (universe.json) yok; mercek sayıları etkilenmedi. Aynı soruşturmada Adil Katılım Bankası, Adil Varlık Yönetim, Adil Tasarruf Finansman da var (pay kodları yok). Dünya Holding (DUNYH) ile bağ gösteren kaynak bulunmadı; bayrak yazılmadı.
 - TMSF 17 Kasım'da Alnus Yatırım, Altınbaş Holding, Altınbaş Kuyumculuk, Altınhas Holding ve Altınhas Yatırım Holding'i kayyum listesine ekledi (Bloomberg HT). Kaynaklarda pay kodu yok, Alnus listede (universe.json) de yok; bayrak yazılmadı.
 - Borsa İstanbul tedbiri, pay alım teklifi: sabahki kayıtlardan sonra yeni bir şey bulunmadı. Faiz değişmedi.
+
+## 29 Kasım 2026 (pazar)
+
+- Veri güncel (toplama 28 Kasım 02:54); okunmamış şirket yok. Sayılar değişmedi: net-net 3, Graham 9, kâr verimi 58, özel durum 0, en az bir mercek 64. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Gündem: SPK sayfasında en son bülten 2026/86 (27 Kasım); sonrası yok. Hafta sonu yeni kayyum, tedbir ya da pay alım teklifi haberi bulunmadı. Çıkan haberlerin hepsi kayıtlı (SMRVA, BRKVY, DNYVA kayyum; KLSYN, BIGEN, DSTKF, ANELE, MANAS, GUNDG, LIDER tedbirleri). Yeni bayrak ya da özel durum kaydı yazılmadı.
+- Faiz: değişmedi (Kasım TÜFE 3 Aralık, PPK 10 Aralık).
