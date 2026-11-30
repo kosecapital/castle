@@ -258,6 +258,23 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "halt",
+   "date": "2026-11-27",
+   "until": null,
+   "per": null,
+   "tr": "Prizma Pres payları Borsa İstanbul'un 27 Kasım 2026 kararıyla Ana Pazar'dan Yakın İzleme Pazarı'na alındı (Kotasyon Yönergesi 35/1-ğ); sıra 30 Kasım'da kapalı, paylar 1 Aralık 2026'dan itibaren yeni pazarda. Bildirimde ayrıca gerekçe yazmıyor.",
+   "en": "Prizma Pres shares were moved from the Main Market to the Close Monitoring Market by Borsa Istanbul decision of 27 November 2026 (Listing Directive 35/1-ğ); trading is closed on 30 November and resumes on the new market on 1 December 2026. The notice gives no further reason.",
+   "sources": [
+    {
+     "t": "Endeks24: Dört payda brüt takas başlıyor ve üç şirket Yakın İzleme Pazarı'na alındı (27 Kasım 2026)",
+     "te": "Endeks24: gross settlement starts in four shares and three companies moved to the Close Monitoring Market (27 November 2026)",
+     "u": "https://www.endeks24.com/dort-payda-brut-takas-basliyor-ve-uc-sirket-yakin-izleme-pazari-na-alindi",
+     "primary": false
+    }
+   ],
+   "sev": "out"
   }
  ],
  "MANAS": [
@@ -3169,6 +3186,44 @@
      "primary": false
     }
    ]
+  }
+ ],
+ "SEKUR": [
+  {
+   "k": "halt",
+   "date": "2026-11-27",
+   "until": null,
+   "per": null,
+   "tr": "Sekuro Plastik payları Borsa İstanbul'un 27 Kasım 2026 kararıyla Alt Pazar'dan Yakın İzleme Pazarı'na alındı (Kotasyon Yönergesi 35/1-ğ); sıra 30 Kasım'da kapalı, paylar 1 Aralık 2026'dan itibaren yeni pazarda. Bildirimde ayrıca gerekçe yazmıyor.",
+   "en": "Sekuro Plastik shares were moved from the Sub-Market to the Close Monitoring Market by Borsa Istanbul decision of 27 November 2026 (Listing Directive 35/1-ğ); trading is closed on 30 November and resumes on the new market on 1 December 2026. The notice gives no further reason.",
+   "sources": [
+    {
+     "t": "Endeks24: Dört payda brüt takas başlıyor ve üç şirket Yakın İzleme Pazarı'na alındı (27 Kasım 2026)",
+     "te": "Endeks24: gross settlement starts in four shares and three companies moved to the Close Monitoring Market (27 November 2026)",
+     "u": "https://www.endeks24.com/dort-payda-brut-takas-basliyor-ve-uc-sirket-yakin-izleme-pazari-na-alindi",
+     "primary": false
+    }
+   ],
+   "sev": "out"
+  }
+ ],
+ "TUCLK": [
+  {
+   "k": "halt",
+   "date": "2026-11-27",
+   "until": null,
+   "per": null,
+   "tr": "Tuğçelik payları Borsa İstanbul'un 27 Kasım 2026 kararıyla Ana Pazar'dan Yakın İzleme Pazarı'na alındı (Kotasyon Yönergesi 35/1-b). Şirket aynı gün, kendisi ve grup şirketleri için yapılan konkordato başvurusunda mahkemenin üç aylık geçici mühlet verdiğini bildirdi. Sıra 30 Kasım'da kapalı, paylar 1 Aralık 2026'dan itibaren yeni pazarda.",
+   "en": "Tuğçelik shares were moved from the Main Market to the Close Monitoring Market by Borsa Istanbul decision of 27 November 2026 (Listing Directive 35/1-b). The same day the company disclosed that the court granted a three-month temporary moratorium on the composition (konkordato) filing for itself and group companies. Trading is closed on 30 November and resumes on the new market on 1 December 2026.",
+   "sources": [
+    {
+     "t": "Endeks24: Dört payda brüt takas başlıyor ve üç şirket Yakın İzleme Pazarı'na alındı (27 Kasım 2026)",
+     "te": "Endeks24: gross settlement starts in four shares and three companies moved to the Close Monitoring Market (27 November 2026)",
+     "u": "https://www.endeks24.com/dort-payda-brut-takas-basliyor-ve-uc-sirket-yakin-izleme-pazari-na-alindi",
+     "primary": false
+    }
+   ],
+   "sev": "out"
   }
  ]
 }
