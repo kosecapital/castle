@@ -128,3 +128,9 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Borsa İstanbul, 27 Kasım akşamı üç payı Yakın İzleme Pazarı'na aldı (1 Aralık'tan itibaren): SEKUR (35/1-ğ), PRZMA (35/1-ğ), TUCLK (35/1-b; aynı gün konkordato geçici mühleti, üç ay). SEKUR ve TUCLK'a `halt` bayrağı yazıldı, PRZMA'nın kaydına eklendi. Kaynak Endeks24 (KAP bildirimleri 1703437, 1703438, 1703440 doğrudan açılmadı; hangi numaranın hangi şirkete ait olduğu bilinmiyor). Önceki iki günün taramasında gözden kaçmıştı.
 - SPK: bülten sayfasında en yeni bülten 2026/86 (27 Kasım); sonrası yok. Kayyum ve pay alım teklifi aramalarında yeni bir şey çıkmadı (KTLEV'de Emlak Katılım'a zorunlu pay alım teklifi muafiyeti haberleri var; KTLEV zaten bayraklı, kayıt açılmadı, tarih doğrulanmadı).
 - Faiz: değişmedi (Kasım TÜFE 3 Aralık, PPK 10 Aralık).
+
+## 1 Aralık 2026 (salı)
+
+- Veri güncel (toplama 28 Kasım 02:54); okunmamış şirket yok. Sayılar değişmedi: net-net 3, Graham 9, kâr verimi 58, özel durum 0, en az bir mercek 64. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Gündem: SPK sayfasında en yeni bülten hâlâ 2026/86 (27 Kasım). Borsa İstanbul'un 27 Kasım akşamı duyurduğu altı tedbir (30 Kasım - 29 Aralık; brüt takas: OZATD, MANAS, ALKLC, TEHOL; açığa satış ve kredili işlem yasağı: LIDER, TMPOL) yeniden denetlendi: LIDER kaydı var, öbür beşi zaten `out` bayraklı. Yeni kayyum, Yakın İzleme Pazarı ya da pay alım teklifi haberi bulunmadı; bekleyen özel durum kayıtlarında (KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN) yeni onay haberi çıkmadı. Yeni bayrak ya da özel durum kaydı yazılmadı.
+- Faiz: değişmedi (Kasım TÜFE 3 Aralık, PPK 10 Aralık).
