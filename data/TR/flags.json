@@ -83,6 +83,29 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-12-01",
+   "until": "2027-12-01",
+   "per": null,
+   "tr": "SPK 1 Aralık 2026 tarihli 2026/87 sayılı bülteninde Tera Yatırım Teknoloji Holding paylarındaki işlemler için suç duyurusunda bulundu (Endeks24'e göre 75, CNBC-e'ye göre 74 kişi) ve 2 yıl işlem yasağı getirdi. Yasaklananlar arasında beş kurum var: Tera Yatırım Holding, Tera Portföy Yönetimi, Aura Portföy Yönetimi, Mag Tarımsal Ürünler ve Century City Securities. Bülten doğrudan okunmadı.",
+   "en": "In its bulletin 2026/87 of 1 December 2026 the CMB filed criminal complaints over trading in Tera Yatırım Teknoloji Holding shares (75 people according to Endeks24, 74 according to CNBC-e) and imposed 2-year trading bans. Five institutions are among those banned: Tera Yatırım Holding, Tera Portföy Yönetimi, Aura Portföy Yönetimi, Mag Tarımsal Ürünler and Century City Securities. The bulletin itself was not read.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, TEHOL ve dört paydaki işlemler için 101 kişiye suç duyurusu kararı (SPK bülteni 2026/87 özeti, 1 Aralık 2026)",
+     "te": "Endeks24: CMB decides on criminal complaints against 101 people over trading in TEHOL and four other shares (summary of CMB bulletin 2026/87, 1 December 2026)",
+     "u": "https://www.endeks24.com/spk-tehol-ve-dort-paydaki-islemler-icin-101-kisiye-suc-duyurusu-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: SPK'dan 5 hisseye yönelik soruşturma kararı: çok sayıda kişiye 2 yıl işlem yasağı (1 Aralık 2026)",
+     "te": "CNBC-e: CMB decisions on 5 shares, 2-year trading bans for many people (1 December 2026)",
+     "u": "https://www.cnbce.com/borsa/spkdan-5-hisseye-yonelik-sorusturma-karari-cok-sayida-kisiye-2-yil-islem-yasagi-h43070",
+     "primary": false
+    }
+   ]
   }
  ],
  "TRHOL": [
@@ -1699,6 +1722,23 @@
     }
    ],
    "sev": "warn"
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-01",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Margün Enerji paylarında brüt takas da uyguluyor; tedbir 1 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Margün Enerji shares are also under gross settlement; the measure started on 1 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Finansopia: Borsa İstanbul'dan 4 hisseye tedbir kararı (1 Aralık 2026)",
+     "te": "Finansopia: Borsa Istanbul measures on 4 shares (1 December 2026)",
+     "u": "https://www.finansopia.com/ekonomi/borsa/borsa-istanbuldan-4-hisseye-tedbir-karari-1-aralik-2026/",
+     "primary": false
+    }
+   ]
   }
  ],
  "LYDYE": [
@@ -3224,6 +3264,181 @@
     }
    ],
    "sev": "out"
+  }
+ ],
+ "IZFAS": [
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-12-01",
+   "until": "2027-12-01",
+   "per": null,
+   "tr": "SPK 1 Aralık 2026 tarihli 2026/87 sayılı bülteninde İzmir Fırça paylarındaki işlemler için 34 kişi hakkında suç duyurusunda bulundu ve 2 yıl işlem yasağı getirdi; 15 kişinin lisansı iptal edildi. Haberlerde şirketin kendisi, yöneticileri ya da ana ortağı hakkında karar yazmıyor; bülten doğrudan okunmadı.",
+   "en": "In its bulletin 2026/87 of 1 December 2026 the CMB filed criminal complaints against 34 people over trading in İzmir Fırça shares and imposed 2-year trading bans; 15 people had their licences cancelled. The reports name no decision against the company, its managers or its controlling shareholder; the bulletin itself was not read.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, TEHOL ve dört paydaki işlemler için 101 kişiye suç duyurusu kararı (SPK bülteni 2026/87 özeti, 1 Aralık 2026)",
+     "te": "Endeks24: CMB decides on criminal complaints against 101 people over trading in TEHOL and four other shares (summary of CMB bulletin 2026/87, 1 December 2026)",
+     "u": "https://www.endeks24.com/spk-tehol-ve-dort-paydaki-islemler-icin-101-kisiye-suc-duyurusu-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: SPK'dan 5 hisseye yönelik soruşturma kararı: çok sayıda kişiye 2 yıl işlem yasağı (1 Aralık 2026)",
+     "te": "CNBC-e: CMB decisions on 5 shares, 2-year trading bans for many people (1 December 2026)",
+     "u": "https://www.cnbce.com/borsa/spkdan-5-hisseye-yonelik-sorusturma-karari-cok-sayida-kisiye-2-yil-islem-yasagi-h43070",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "TATEN": [
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-12-01",
+   "until": "2027-12-01",
+   "per": null,
+   "tr": "SPK 1 Aralık 2026 tarihli 2026/87 sayılı bülteninde Tatlıpınar Enerji paylarındaki işlemler için 12 kişi hakkında suç duyurusunda bulundu ve 2 yıl işlem yasağı getirdi; 10 kişinin lisansı iptal edildi. Haberlerde şirketin kendisi, yöneticileri ya da ana ortağı hakkında karar yazmıyor; bülten doğrudan okunmadı.",
+   "en": "In its bulletin 2026/87 of 1 December 2026 the CMB filed criminal complaints against 12 people over trading in Tatlıpınar Enerji shares and imposed 2-year trading bans; 10 people had their licences cancelled. The reports name no decision against the company, its managers or its controlling shareholder; the bulletin itself was not read.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, TEHOL ve dört paydaki işlemler için 101 kişiye suç duyurusu kararı (SPK bülteni 2026/87 özeti, 1 Aralık 2026)",
+     "te": "Endeks24: CMB decides on criminal complaints against 101 people over trading in TEHOL and four other shares (summary of CMB bulletin 2026/87, 1 December 2026)",
+     "u": "https://www.endeks24.com/spk-tehol-ve-dort-paydaki-islemler-icin-101-kisiye-suc-duyurusu-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: SPK'dan 5 hisseye yönelik soruşturma kararı: çok sayıda kişiye 2 yıl işlem yasağı (1 Aralık 2026)",
+     "te": "CNBC-e: CMB decisions on 5 shares, 2-year trading bans for many people (1 December 2026)",
+     "u": "https://www.cnbce.com/borsa/spkdan-5-hisseye-yonelik-sorusturma-karari-cok-sayida-kisiye-2-yil-islem-yasagi-h43070",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "GESAN": [
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-12-01",
+   "until": "2027-12-01",
+   "per": null,
+   "tr": "SPK 1 Aralık 2026 tarihli 2026/87 sayılı bülteninde Girişim Elektrik paylarındaki işlemler için 10 kişi hakkında suç duyurusunda bulundu ve 2 yıl işlem yasağı getirdi; 5 kişinin lisansı iptal edildi. Haberlerde şirketin kendisi, yöneticileri ya da ana ortağı hakkında karar yazmıyor; bülten doğrudan okunmadı.",
+   "en": "In its bulletin 2026/87 of 1 December 2026 the CMB filed criminal complaints against 10 people over trading in Girişim Elektrik shares and imposed 2-year trading bans; 5 people had their licences cancelled. The reports name no decision against the company, its managers or its controlling shareholder; the bulletin itself was not read.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, TEHOL ve dört paydaki işlemler için 101 kişiye suç duyurusu kararı (SPK bülteni 2026/87 özeti, 1 Aralık 2026)",
+     "te": "Endeks24: CMB decides on criminal complaints against 101 people over trading in TEHOL and four other shares (summary of CMB bulletin 2026/87, 1 December 2026)",
+     "u": "https://www.endeks24.com/spk-tehol-ve-dort-paydaki-islemler-icin-101-kisiye-suc-duyurusu-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: SPK'dan 5 hisseye yönelik soruşturma kararı: çok sayıda kişiye 2 yıl işlem yasağı (1 Aralık 2026)",
+     "te": "CNBC-e: CMB decisions on 5 shares, 2-year trading bans for many people (1 December 2026)",
+     "u": "https://www.cnbce.com/borsa/spkdan-5-hisseye-yonelik-sorusturma-karari-cok-sayida-kisiye-2-yil-islem-yasagi-h43070",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "ESEN": [
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-12-01",
+   "until": "2027-12-01",
+   "per": null,
+   "tr": "SPK 1 Aralık 2026 tarihli 2026/87 sayılı bülteninde Esenboğa Elektrik paylarındaki işlemler için 8 kişi hakkında suç duyurusunda bulundu ve 2 yıl işlem yasağı getirdi; 5 kişinin lisansı iptal edildi. Haberlerde şirketin kendisi, yöneticileri ya da ana ortağı hakkında karar yazmıyor; bülten doğrudan okunmadı.",
+   "en": "In its bulletin 2026/87 of 1 December 2026 the CMB filed criminal complaints against 8 people over trading in Esenboğa Elektrik shares and imposed 2-year trading bans; 5 people had their licences cancelled. The reports name no decision against the company, its managers or its controlling shareholder; the bulletin itself was not read.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, TEHOL ve dört paydaki işlemler için 101 kişiye suç duyurusu kararı (SPK bülteni 2026/87 özeti, 1 Aralık 2026)",
+     "te": "Endeks24: CMB decides on criminal complaints against 101 people over trading in TEHOL and four other shares (summary of CMB bulletin 2026/87, 1 December 2026)",
+     "u": "https://www.endeks24.com/spk-tehol-ve-dort-paydaki-islemler-icin-101-kisiye-suc-duyurusu-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: SPK'dan 5 hisseye yönelik soruşturma kararı: çok sayıda kişiye 2 yıl işlem yasağı (1 Aralık 2026)",
+     "te": "CNBC-e: CMB decisions on 5 shares, 2-year trading bans for many people (1 December 2026)",
+     "u": "https://www.cnbce.com/borsa/spkdan-5-hisseye-yonelik-sorusturma-karari-cok-sayida-kisiye-2-yil-islem-yasagi-h43070",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "ICUGS": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-01",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında ICU Girişim Sermayesi Yatırım Ortaklığı paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 1 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, ICU Girişim Sermayesi Yatırım Ortaklığı shares are under a short-selling and margin-trading ban; the measure started on 1 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Para Ajansı: Borsa İstanbul'dan üç hisseye açığa satış ve kredili işlem tedbiri (30 Kasım 2026)",
+     "te": "Para Ajansı: Borsa Istanbul short-selling and margin-trading measure on three shares (30 November 2026)",
+     "u": "https://paraajansi.com.tr/sirket-haberleri/borsa-istanbuldan-uc-hisseye-aciga-satis-ve-kredili-islem-tedbiri-22232200h",
+     "primary": false
+    },
+    {
+     "t": "Finansopia: Borsa İstanbul'dan 4 hisseye tedbir kararı (1 Aralık 2026)",
+     "te": "Finansopia: Borsa Istanbul measures on 4 shares (1 December 2026)",
+     "u": "https://www.finansopia.com/ekonomi/borsa/borsa-istanbuldan-4-hisseye-tedbir-karari-1-aralik-2026/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "BSOKE": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-01",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Batısöke Çimento paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 1 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Batısöke Çimento shares are under a short-selling and margin-trading ban; the measure started on 1 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Para Ajansı: Borsa İstanbul'dan üç hisseye açığa satış ve kredili işlem tedbiri (30 Kasım 2026)",
+     "te": "Para Ajansı: Borsa Istanbul short-selling and margin-trading measure on three shares (30 November 2026)",
+     "u": "https://paraajansi.com.tr/sirket-haberleri/borsa-istanbuldan-uc-hisseye-aciga-satis-ve-kredili-islem-tedbiri-22232200h",
+     "primary": false
+    },
+    {
+     "t": "Finansopia: Borsa İstanbul'dan 4 hisseye tedbir kararı (1 Aralık 2026)",
+     "te": "Finansopia: Borsa Istanbul measures on 4 shares (1 December 2026)",
+     "u": "https://www.finansopia.com/ekonomi/borsa/borsa-istanbuldan-4-hisseye-tedbir-karari-1-aralik-2026/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "DGNMO": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-01",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Doğanlar Mobilya paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 1 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Doğanlar Mobilya shares are under a short-selling and margin-trading ban; the measure started on 1 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Para Ajansı: Borsa İstanbul'dan üç hisseye açığa satış ve kredili işlem tedbiri (30 Kasım 2026)",
+     "te": "Para Ajansı: Borsa Istanbul short-selling and margin-trading measure on three shares (30 November 2026)",
+     "u": "https://paraajansi.com.tr/sirket-haberleri/borsa-istanbuldan-uc-hisseye-aciga-satis-ve-kredili-islem-tedbiri-22232200h",
+     "primary": false
+    },
+    {
+     "t": "Finansopia: Borsa İstanbul'dan 4 hisseye tedbir kararı (1 Aralık 2026)",
+     "te": "Finansopia: Borsa Istanbul measures on 4 shares (1 December 2026)",
+     "u": "https://www.finansopia.com/ekonomi/borsa/borsa-istanbuldan-4-hisseye-tedbir-karari-1-aralik-2026/",
+     "primary": false
+    }
+   ]
   }
  ]
 }

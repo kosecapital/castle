@@ -134,3 +134,14 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Veri güncel (toplama 28 Kasım 02:54); okunmamış şirket yok. Sayılar değişmedi: net-net 3, Graham 9, kâr verimi 58, özel durum 0, en az bir mercek 64. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
 - Gündem: SPK sayfasında en yeni bülten hâlâ 2026/86 (27 Kasım). Borsa İstanbul'un 27 Kasım akşamı duyurduğu altı tedbir (30 Kasım - 29 Aralık; brüt takas: OZATD, MANAS, ALKLC, TEHOL; açığa satış ve kredili işlem yasağı: LIDER, TMPOL) yeniden denetlendi: LIDER kaydı var, öbür beşi zaten `out` bayraklı. Yeni kayyum, Yakın İzleme Pazarı ya da pay alım teklifi haberi bulunmadı; bekleyen özel durum kayıtlarında (KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN) yeni onay haberi çıkmadı. Yeni bayrak ya da özel durum kaydı yazılmadı.
 - Faiz: değişmedi (Kasım TÜFE 3 Aralık, PPK 10 Aralık).
+
+## 2 Aralık 2026 (çarşamba)
+
+- Veri güncel (toplama 28 Kasım 02:54). Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- SPK bülteni 2026/87 (1 Aralık) çıktı. PDF bu oturumda açılmadı; kayıtlar Endeks24 ve CNBC-e özetlerine dayanır. Beş payda suç duyurusu ve 2 yıl işlem yasağı: IZFAS (34 kişi), TATEN (12), GESAN (10), ESEN (8), TEHOL (Endeks24 75, CNBC-e 74). Dördüne `manip` bayrağı yazıldı (1 Aralık 2027'ye kadar), TEHOL'ün kaydına eklendi. Dördü de mercekte değildi; sayılar değişmedi.
+- Aynı bültende Polisan Holding (POLHO) zorunlu pay alım teklifi onaylandı: Corex Ports and Terminals, taban 25,27 TL (ya da 0,54026945 doların teklif öncesi iş günü kuruyla karşılığı, yüksek olan). Takvim açıklanmadı; `special.json` kaydı `pending`. Dikkat: borsa fiyatı 30 Kasım'da 12,92 TL (Endeks24), taban fiyatın yaklaşık yarısı. Sermaye 758,5 milyon TL ve değişmemiş; farkı açıklayan bir kaynak bulunmadı. KAP bildirimi (1704836) ve bülten doğrudan okunamadı. Borsacoo listesinde Ekim 2026'da SPK işlem yasağı nedeniyle bazı POLHO paylarının "borsada işlem görmeyen tipe" dönüştüğü duyuruları var; içerik okunmadı. Alper'e sunulacak: bu fark birincil belgeden doğrulanmalı.
+- POLHO okundu, bayrak gerekmedi (`checked.json`); okumanın eksikleri kayıtta yazılı.
+- Aynı bültende: Akfen İnşaat ve Akfen Yenilenebilir Enerji'de Akfen Holding'in %10'luk pay satış bilgi formları; Tarım Kredi Lojistik'in kolaylaştırılmış birleşmesi (borsa şirketi değil). Özel durum değil.
+- Borsa İstanbul tedbirleri (31 Aralık 2026'ya kadar): ICUGS, BSOKE, DGNMO açığa satış ve kredili işlem yasağı (1 Aralık'tan; üçüne uyarı yazıldı); MAGEN brüt takas (1 Aralık'tan; kaydına eklendi); BIGEN brüt takas ve KTLEV açığa satış ve kredili işlem yasağı (2 Aralık'tan; ikisi de zaten dışarıda, kayıt eklenmedi).
+- Kayyum ve Yakın İzleme Pazarı: yeni haber bulunmadı. KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN için bültende karar anılmıyor.
+- Faiz: değişmedi (Kasım TÜFE 3 Aralık, PPK 10 Aralık).

@@ -240,5 +240,39 @@
     "primary": false
    }
   ]
+ },
+ "POLHO": {
+  "n": "Polisan Holding A.Ş.",
+  "type": "zpat",
+  "offer": 25.27,
+  "offerer": "Corex Ports and Terminals Dilovası Liman İşletmeleri A.Ş.",
+  "announced": "2025-06-27",
+  "spk": "2026-12-01",
+  "start": null,
+  "end": null,
+  "pay": null,
+  "status": "pending",
+  "tr": "SPK 1 Aralık 2026'da (bülten 2026/87) zorunlu pay alım teklifi bilgi formunu onayladı. Corex, payların %77,7268'ini 8 Temmuz 2026'da devraldı. Fiyat: 1 TL nominal pay için 25,27 TL ile 0,54026945 doların teklif başlamadan önceki iş günü kuruyla TL karşılığından yüksek olanı; 25,27 TL taban fiyattır. Teklifin başlangıç, bitiş ve ödeme tarihleri henüz açıklanmadı. Bülten ve KAP bildirimi doğrudan okunmadı; kayıt haber kaynaklarına dayanır.",
+  "en": "On 1 December 2026 (bulletin 2026/87) the CMB approved the information form for the mandatory tender offer. Corex acquired 77.7268% of the shares on 8 July 2026. Price: for each share of 1 TL nominal value, the higher of 25.27 TL and the TL equivalent of 0.54026945 US dollars at the exchange rate of the business day before the offer starts; 25.27 TL is a floor. The start, end and payment dates of the offer have not been announced. The bulletin and the KAP disclosure were not read directly; the record relies on news sources.",
+  "sources": [
+   {
+    "t": "Endeks24: SPK, Polisan için pay başına en az 25,27 liralık zorunlu teklifi onayladı (1 Aralık 2026)",
+    "te": "Endeks24: CMB approves mandatory offer of at least 25.27 TL per share for Polisan (1 December 2026)",
+    "u": "https://www.endeks24.com/spk-polisan-icin-pay-basina-en-az-25-27-liralik-zorunlu-teklifi-onayladi",
+    "primary": false
+   },
+   {
+    "t": "Foreks: SPK'dan Polisan Holding'de zorunlu pay alım teklifine onay (1 Aralık 2026)",
+    "te": "Foreks: CMB approves mandatory tender offer for Polisan Holding (1 December 2026)",
+    "u": "https://www.foreks.com/haber/detay/6b0e6fed3e59075acef6c3b1/PICNEWS/tr/spk-dan-polisan-holding-de-zorunlu-pay-alim-teklifine-onay-01-12-26/",
+    "primary": false
+   },
+   {
+    "t": "Borsatek: POLHO'nun yüzde 77,7'si CoreX'e satıldı (8 Temmuz 2026)",
+    "te": "Borsatek: 77.7% of POLHO sold to CoreX (8 July 2026)",
+    "u": "https://www.borsatek.com/polho-corek-devir-tamamlandi/",
+    "primary": false
+   }
+  ]
  }
 }
