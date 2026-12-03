@@ -145,3 +145,11 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Borsa İstanbul tedbirleri (31 Aralık 2026'ya kadar): ICUGS, BSOKE, DGNMO açığa satış ve kredili işlem yasağı (1 Aralık'tan; üçüne uyarı yazıldı); MAGEN brüt takas (1 Aralık'tan; kaydına eklendi); BIGEN brüt takas ve KTLEV açığa satış ve kredili işlem yasağı (2 Aralık'tan; ikisi de zaten dışarıda, kayıt eklenmedi).
 - Kayyum ve Yakın İzleme Pazarı: yeni haber bulunmadı. KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN için bültende karar anılmıyor.
 - Faiz: değişmedi (Kasım TÜFE 3 Aralık, PPK 10 Aralık).
+
+## 3 Aralık 2026 (perşembe)
+
+- Veri güncel (toplama 28 Kasım 02:54); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- POLHO zorunlu pay alım teklifinin takvimi açıklandı (Borsatek, 2 Aralık; KAP 1705649 doğrudan okunmadı): 9 - 22 Aralık 2026, aracı kurum Deniz Yatırım, dolar karşılığı 8 Aralık TCMB alış kuruyla hesaplanacak. Ödeme tarihi kaynaklarda yok (`pay` boş). Teklif açılmadığı için kayıt `pending` kaldı. Borsa fiyatı (13,10 TL, 27 Kasım) ile 25,27 TL taban arasındaki fark hâlâ açıklanamadı (fark %92,9). Tarihler `start`/`end` alanlarına yazılınca süzgeç 25 günlük vadeyle yaklaşık %1,5 milyon yıllık getiri hesaplıyor; doğrulanmamış bir farktan bu rakam yayımlanmasın diye tarihler yalnız metinde duruyor, alanlar boş (kılavuz: fiyat ve tarih yalnız belgeden). Alper'e bildirildi: fark birincil belgeden doğrulanmalı.
+- Borsa İstanbul tedbirleri (2 Aralık akşamı; 3 - 31 Aralık 2026): BAHKM, SMART, EPLAS açığa satış ve kredili işlem yasağı; OZRDN emir paketi. Dördüne uyarı yazıldı; hiçbiri mercekte değil.
+- SPK: en yeni bülten hâlâ 2026/87 (1 Aralık). Kayyum ve Yakın İzleme Pazarı aramalarında yeni bir şey çıkmadı (çıkanlar kayıtlı: KONTR, SEKUR, TUCLK, PRZMA). KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN için yeni onay haberi yok.
+- Faiz: Kasım TÜFE bugün 10:00'da açıklanacaktı (beklenti yıllık %30,10; NTV). Sonuç bu oturumun aramalarında çıkmadı; `pi` %29,77 (Ekim) olarak kaldı, sonraki çalıştırmada güncellenmeli. PPK 10 Aralık.

@@ -3440,5 +3440,99 @@
     }
    ]
   }
+ ],
+ "BAHKM": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-03",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Bahadır Kimya paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 3 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Bahadır Kimya shares are under a short-selling and margin-trading ban; the measure started on 3 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'da 4 hisseye tedbir kararı (2 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measures on 4 shares (2 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbulda-4-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 3 hisseye yıl sonuna kadar işlem yasağı (2 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul restricts trading in 3 shares until year-end (2 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-3-hisseye-yil-sonuna-kadar-islem-yasagi-h43152",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "SMART": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-03",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Smartiks Yazılım paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 3 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Smartiks Yazılım shares are under a short-selling and margin-trading ban; the measure started on 3 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'da 4 hisseye tedbir kararı (2 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measures on 4 shares (2 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbulda-4-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 3 hisseye yıl sonuna kadar işlem yasağı (2 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul restricts trading in 3 shares until year-end (2 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-3-hisseye-yil-sonuna-kadar-islem-yasagi-h43152",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "EPLAS": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-03",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Egeplast paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 3 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Egeplast shares are under a short-selling and margin-trading ban; the measure started on 3 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'da 4 hisseye tedbir kararı (2 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measures on 4 shares (2 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbulda-4-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 3 hisseye yıl sonuna kadar işlem yasağı (2 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul restricts trading in 3 shares until year-end (2 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-3-hisseye-yil-sonuna-kadar-islem-yasagi-h43152",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "OZRDN": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-03",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Özerden Plastik paylarında emir paketi tedbiri uyguluyor; tedbir 3 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Özerden Plastik shares are under the order-package measure; the measure started on 3 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'da 4 hisseye tedbir kararı (2 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measures on 4 shares (2 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbulda-4-hisseye-tedbir-karari",
+     "primary": false
+    }
+   ]
+  }
  ]
 }
