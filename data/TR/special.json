@@ -134,8 +134,8 @@
   "end": null,
   "pay": null,
   "status": "pending",
-  "tr": "Alarko Holding, Carrier'ın %42,03 payını hisse başına 3,70 dolara alıyor (Rekabet Kurumu onayı alındı, kapanış 7 Şubat 2027'ye kadar); kapanıştan sonra %15,94 halka açık paya zorunlu teklif yapılacak, fiyat mevzuata göre son altı ayın ortalamasından düşük olamaz ve henüz belirlenmedi.",
-  "en": "Alarko Holding is buying Carrier's 42.03% stake at USD 3.70 per share (competition approval received, closing due by 7 February 2027); a mandatory offer to the 15.94% free float follows closing, its price is not yet set and cannot be below the six-month average.",
+  "tr": "Alarko Holding, Carrier'ın %42,03 payını hisse başına 3,70 dolara alıyor (Rekabet Kurumu onayı alındı, kapanış 7 Şubat 2027'ye kadar); kapanıştan sonra %15,94 halka açık paya zorunlu teklif yapılacak, fiyat mevzuata göre son altı ayın ortalamasından düşük olamaz ve henüz belirlenmedi. SPK, 3 Aralık 2026 tarihli 2026/88 sayılı bülteninde Carrier HVACR Investments BV'nin %42,03 payının (4.539.130,25 TL nominal) borsa dışı satışına ilişkin pay satış bilgi formunu onayladı; zorunlu teklif henüz başlamadı.",
+  "en": "Alarko Holding is buying Carrier's 42.03% stake at USD 3.70 per share (competition approval received, closing due by 7 February 2027); a mandatory offer to the 15.94% free float follows closing, its price is not yet set and cannot be below the six-month average. In its bulletin 2026/88 of 3 December 2026, the SPK approved the share sale information form for the off-exchange sale of Carrier HVACR Investments BV's 42.03% stake (TRY 4,539,130.25 nominal); the mandatory offer has not started yet.",
   "sources": [
    {
     "t": "Investing.com: Alarko Holding, Alarko Carrier hisse alımında Rekabet Kurumu onayı aldı (16 Kasım 2026)",
@@ -147,6 +147,12 @@
     "t": "Endeks24: Alarko Carrier payı borsa fiyatının üçte birine satılıyor (12 Ekim 2026)",
     "te": "Endeks24: Alarko Carrier stake sold at a third of the market price (12 October 2026)",
     "u": "https://www.endeks24.com/alarko-carrier-payi-borsa-fiyatinin-ucte-birine-satiliyor",
+    "primary": false
+   },
+   {
+    "t": "Endeks24: SPK 2026/88 bülteni, Alarko Carrier satış onayı (4 Aralık 2026)",
+    "te": "Endeks24: SPK bulletin 2026/88, Alarko Carrier sale approval (4 December 2026)",
+    "u": "https://www.endeks24.com/spk-2026-88-bulteni-halk-gyo-bedelsizi-alarko-carrier-satis-onayi",
     "primary": false
    }
   ]

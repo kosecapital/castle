@@ -3534,5 +3534,43 @@
     }
    ]
   }
+ ],
+ "BIENY": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-04",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Bien Yapı paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 4 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Bien Yapı shares are under a short-selling and margin-trading ban; the measure started on 4 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Rota Borsa: 3 hissede 1 ay süreyle tedbir uygulanacak (3 Aralık 2026)",
+     "te": "Rota Borsa: measures on 3 shares for one month (3 December 2026)",
+     "u": "https://rotaborsa.com/3-hissede-1-ay-sureyle-tedbir-uygulanacak-51/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "SKTAS": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-04",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Söktaş paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 4 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Söktaş shares are under a short-selling and margin-trading ban; the measure started on 4 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "Rota Borsa: 3 hissede 1 ay süreyle tedbir uygulanacak (3 Aralık 2026)",
+     "te": "Rota Borsa: measures on 3 shares for one month (3 December 2026)",
+     "u": "https://rotaborsa.com/3-hissede-1-ay-sureyle-tedbir-uygulanacak-51/",
+     "primary": false
+    }
+   ]
+  }
  ]
 }

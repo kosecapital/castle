@@ -153,3 +153,12 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Borsa İstanbul tedbirleri (2 Aralık akşamı; 3 - 31 Aralık 2026): BAHKM, SMART, EPLAS açığa satış ve kredili işlem yasağı; OZRDN emir paketi. Dördüne uyarı yazıldı; hiçbiri mercekte değil.
 - SPK: en yeni bülten hâlâ 2026/87 (1 Aralık). Kayyum ve Yakın İzleme Pazarı aramalarında yeni bir şey çıkmadı (çıkanlar kayıtlı: KONTR, SEKUR, TUCLK, PRZMA). KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN için yeni onay haberi yok.
 - Faiz: Kasım TÜFE bugün 10:00'da açıklanacaktı (beklenti yıllık %30,10; NTV). Sonuç bu oturumun aramalarında çıkmadı; `pi` %29,77 (Ekim) olarak kaldı, sonraki çalıştırmada güncellenmeli. PPK 10 Aralık.
+
+## 4 Aralık 2026 (cuma)
+
+- Veri güncel (toplama 28 Kasım 02:54); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- SPK bülteni 2026/88 (3 Aralık) çıktı; SPK sayfasında henüz listelenmemişti, kayıtlar Endeks24 özetine dayanır. Alarko Carrier (ALCAR): Carrier HVACR Investments BV'nin %42,03 payının borsa dışı satışına ilişkin pay satış bilgi formu onaylandı; fiyat ve tarih yok, zorunlu teklif başlamadı, kayıt `pending` kaldı (metne eklendi). Atlantis Yatırım Holding (ATSYH): Süleyman Yıldırım'ın gönüllü pay alım teklifini erteleme talebi reddedildi; fiyat ve takvim kaynakta yok, özel durum kaydı açılmadı, izlenecek. HKTM'de bir kişiye (Saniye Karataş), EPLAS'ta üç kişi ve kuruluşa (Makro Hareket Kontrol Ltd., Oktay Birdal, Serhat Birdal) 6 ay geçici işlem yasağı; kaynak rollerini yazmıyor, bayrak yazılmadı. Halk GYO bedelsiz, Pasifik GSYO tahsisli artırım, 1000 Yatırımlar Holding ortak satışı: özel durum değil.
+- Borsa İstanbul tedbirleri (3 Aralık akşamı; 4 - 31 Aralık 2026): BIENY, SKTAS, KUYAS açığa satış ve kredili işlem yasağı. BIENY ve SKTAS'a uyarı yazıldı; KUYAS zaten `out` bayraklı, kayıt eklenmedi.
+- POLHO: ikinci kaynak (Investing.com, 3 Aralık) takvimi doğruladı: 9 - 22 Aralık 2026, Deniz Yatırım, kesin fiyat 8 Aralık'ta açıklanacak; teklif 8 Temmuz 2026'da pay sahibi olanlara (sonraki satışlar LIFO ile düşülür). Ödeme tarihi yine yok. Borsa fiyatı ile 25,27 TL taban arasındaki fark hâlâ açıklanmadı; kayıt değişmedi, tarihler alanlara yazılmadı. Teklif 9 Aralık'ta açılınca kayıt yeniden ele alınmalı.
+- Kayyum ve Yakın İzleme Pazarı: yeni haber yok (çıkanlar kayıtlı: BRKVY, SMRVA, KONTR).
+- Faiz: Kasım TÜFE yıllık %30,08, aylık %1,11 (TÜİK, 3 Aralık; Euronews). `pi` %29,77'den %30,08'e güncellendi. PPK 10 Aralık.
