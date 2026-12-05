@@ -3572,5 +3572,61 @@
     }
    ]
   }
+ ],
+ "SMRTG": [
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-11-07",
+   "until": null,
+   "per": null,
+   "tr": "30 Eylül 2026 tablolarında ana ortak Smart Holding'den 639,1 milyon TL ticari olmayan alacak ve grup şirketi Smart Verde Yenilenebilir Enerji'ye 2,57 milyar TL avans var; ikisinin toplamı 7,73 milyar TL'lik özkaynağın yaklaşık %42'si. Dokuz ayda Smart Holding'den 332,6 milyon TL faiz geliri yazıldı; ana ortaklık net kârı 151,9 milyon TL. Faiz oranı, vade ve teminat okunan bölümde yazmıyor.",
+   "en": "The 30 September 2026 statements show a 639.1 million TL non-trade receivable from the parent Smart Holding and 2.57 billion TL of advances to group company Smart Verde Yenilenebilir Enerji; together about 42% of the 7.73 billion TL equity. Interest income from Smart Holding was 332.6 million TL in nine months, against a parent net profit of 151.9 million TL. The interest rate, maturity and collateral are not stated in the section read.",
+   "sources": [
+    {
+     "t": "KAP: Smart Güneş, 30 Eylül 2026 özet konsolide finansal tablolar (dipnot 5, ilişkili taraflar)",
+     "te": "KAP: Smart Güneş, condensed consolidated financial statements, 30 September 2026 (note 5, related parties)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1b5276c132f09",
+     "primary": true
+    },
+    {
+     "t": "KAP: Smart Güneş, 9 aylık faaliyet raporu",
+     "te": "KAP: Smart Güneş, nine-month activity report",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5e01a1b530dd4c2f4e",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "FADE": [
+  {
+   "k": "oneoff",
+   "sev": "out",
+   "date": "2026-11-07",
+   "until": null,
+   "per": "9/2026",
+   "tr": "2026 kârı ertelenmiş vergi gelirinden geliyor: ilk çeyrekte vergi öncesi kâr 10,9 milyon TL iken 36,6 milyon TL ertelenmiş vergi geliriyle net kâr 41,9 milyon TL oldu; dokuz aylık net kâr 46,6 milyon TL, üçüncü çeyrek zararda. Ertelenmiş vergi gelirinin nedeni ve dokuz ayın vergi satırı okunamadı.",
+   "en": "2026 profit comes from deferred tax income: in the first quarter pre-tax profit was 10.9 million TL and 36.6 million TL of deferred tax income produced a net profit of 41.9 million TL; nine-month net profit is 46.6 million TL, with a loss in the third quarter. The reason for the deferred tax income and the nine-month tax line could not be read.",
+   "sources": [
+    {
+     "t": "KAP: Fade Gıda, 1. çeyrek 2026 finansal rapor (bildirim 1603481)",
+     "te": "KAP: Fade Gıda, Q1 2026 financial report (disclosure 1603481)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1603481",
+     "primary": true
+    },
+    {
+     "t": "Hisse.net: Fade Gıda 9 aylık net kâr 46,6 milyon TL (7 Kasım 2026)",
+     "te": "Hisse.net: Fade Gıda nine-month net profit 46.6 million TL (7 November 2026)",
+     "u": "https://www.hisse.net/haber/gida-sirketinin-net-kari-yuzde-84-artti-466-milyon-tl-oldu-105943",
+     "primary": false
+    },
+    {
+     "t": "Yatırımx: Fade Gıda 9 aylık bilanço (7 Kasım 2026)",
+     "te": "Yatırımx: Fade Gıda nine-month results (7 November 2026)",
+     "u": "https://www.yatirimx.com.tr/sirket-haberleri/fade-gida-bilancosunu-acikladi-9-aylik-net-kr-466-milyon-tl-oldu/27829",
+     "primary": false
+    }
+   ]
+  }
  ]
 }
