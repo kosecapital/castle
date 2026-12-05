@@ -172,3 +172,4 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - SPK: en yeni bülten 2026/88 (3 Aralık); 2026/89 henüz yok. ATSYH: Süleyman Yıldırım'ın 104 TL'lik gönüllü teklifi 10 - 23 Eylül 2026'da yapılmış (KAP 1661184); 2026/88'deki erteleme reddinin hangi teklife ilişkin olduğu okunamadı, kayıt açılmadı.
 - Borsa İstanbul tedbirleri: 4 Aralık akşamına ait yeni karar aramalarda çıkmadı. Kayyum ve Yakın İzleme Pazarı: çıkanlar kayıtlı (SMRVA, BRKVY, TUCLK, SEKUR, PRZMA, PEKGY, GUNDG).
 - Faiz: değişmedi (10 yıllık 23 Kasım tarihli; PPK 10 Aralık, karardan sonra güncellenmeli).
+- İkinci çalıştırma (aynı gün, haftalık görev): veri güncel, okunmamış şirket yok. Dört gündem araması (SPK bülteni 2026/89, Borsa İstanbul tedbirleri, pay alım teklifi, kayyum ve Yakın İzleme Pazarı) sabahki kayıtlara eklenecek yeni bir şey göstermedi; yalnız arama sonuç başlıklarına bakıldı, sayfalar açılmadı. Veri dosyaları ve site değişmedi.
