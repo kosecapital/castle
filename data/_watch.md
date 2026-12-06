@@ -173,3 +173,10 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Borsa İstanbul tedbirleri: 4 Aralık akşamına ait yeni karar aramalarda çıkmadı. Kayyum ve Yakın İzleme Pazarı: çıkanlar kayıtlı (SMRVA, BRKVY, TUCLK, SEKUR, PRZMA, PEKGY, GUNDG).
 - Faiz: değişmedi (10 yıllık 23 Kasım tarihli; PPK 10 Aralık, karardan sonra güncellenmeli).
 - İkinci çalıştırma (aynı gün, haftalık görev): veri güncel, okunmamış şirket yok. Dört gündem araması (SPK bülteni 2026/89, Borsa İstanbul tedbirleri, pay alım teklifi, kayyum ve Yakın İzleme Pazarı) sabahki kayıtlara eklenecek yeni bir şey göstermedi; yalnız arama sonuç başlıklarına bakıldı, sayfalar açılmadı. Veri dosyaları ve site değişmedi.
+
+## 6 Aralık 2026 (pazar)
+
+- Veri güncel (toplama 5 Aralık 02:59, fiyat 4 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Hafta sonu; altı gündem araması yapıldı, yeni kayıt gerekmedi. SPK: en yeni bülten 2026/88 (3 Aralık), 2026/89 yok. Borsa İstanbul tedbirleri: en yeni karar 3 Aralık akşamı (BIENY, SKTAS, KUYAS; kayıtlı). Kayyum ve Yakın İzleme Pazarı: çıkanlar kayıtlı (BRKVY, SMRVA, TUCLK, SEKUR, PRZMA).
+- POLHO: yeni belge yok. Borsatek (2 Aralık) yeniden okundu: 9 - 22 Aralık 2026, kur 8 Aralık TCMB alış kuru, 8 Temmuz 2026'da pay sahibi olanlar; ödeme tarihi yine yazmıyor. Kayıt değişmedi (`pending`, tarih alanları boş). Kesin fiyat 8 Aralık'ta bekleniyor; teklif 9 Aralık'ta açılınca kayıt yeniden ele alınmalı.
+- Faiz: değişmedi (PPK 10 Aralık; karardan sonra güncellenmeli). Veri dosyaları ve site değişmedi.
