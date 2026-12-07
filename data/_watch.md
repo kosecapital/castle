@@ -180,3 +180,11 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Hafta sonu; altı gündem araması yapıldı, yeni kayıt gerekmedi. SPK: en yeni bülten 2026/88 (3 Aralık), 2026/89 yok. Borsa İstanbul tedbirleri: en yeni karar 3 Aralık akşamı (BIENY, SKTAS, KUYAS; kayıtlı). Kayyum ve Yakın İzleme Pazarı: çıkanlar kayıtlı (BRKVY, SMRVA, TUCLK, SEKUR, PRZMA).
 - POLHO: yeni belge yok. Borsatek (2 Aralık) yeniden okundu: 9 - 22 Aralık 2026, kur 8 Aralık TCMB alış kuru, 8 Temmuz 2026'da pay sahibi olanlar; ödeme tarihi yine yazmıyor. Kayıt değişmedi (`pending`, tarih alanları boş). Kesin fiyat 8 Aralık'ta bekleniyor; teklif 9 Aralık'ta açılınca kayıt yeniden ele alınmalı.
 - Faiz: değişmedi (PPK 10 Aralık; karardan sonra güncellenmeli). Veri dosyaları ve site değişmedi.
+
+## 7 Aralık 2026 (pazartesi)
+
+- Veri güncel (toplama 5 Aralık 02:59, fiyat 4 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Sekiz gündem araması yapıldı, yedi sayfa okundu; yeni kayıt gerekmedi. SPK: en yeni bülten 2026/88 (3 Aralık); SPK listesinin 6 Aralık tarihli kopyasında 2026/89 yok. Borsa İstanbul tedbirleri: en yeni karar 3 Aralık akşamı (BIENY, SKTAS, KUYAS; kayıtlı). Kayyum ve Yakın İzleme Pazarı: çıkanlar kayıtlı (SEKUR, PRZMA, TUCLK; 27 Kasım kararı).
+- KTLEV: Türkiye Emlak Katılım Bankası'nın %65,67 payı devralmasından doğan zorunlu pay alım teklifi yükümlülüğü için muafiyet başvurusu SPK'ca olumlu karşılandı (Para Ajansı KAP bülteni, 4 Aralık). Teklif olmayacağı için özel durum kaydı açılmadı; KTLEV zaten `out` bayraklı.
+- POLHO: yeni belge yok. Mynet'teki 2 Aralık tarihli KAP açıklaması okundu: 9 - 22 Aralık 2026, Deniz Yatırım, kur 8 Aralık TCMB alış kuru, kesin fiyat 8 Aralık'ta KAP'ta; ödeme tarihi yine yazmıyor. Kayıt değişmedi (`pending`, tarih alanları boş). Teklif 9 Aralık'ta açılınca kayıt yeniden ele alınmalı.
+- Faiz: değişmedi (PPK 10 Aralık; karardan sonra güncellenmeli). Veri dosyaları ve site değişmedi.
