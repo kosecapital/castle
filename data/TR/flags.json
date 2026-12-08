@@ -366,6 +366,23 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-07",
+   "until": "2027-01-06",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Destek Finans Faktoring paylarında brüt takas uyguluyor; tedbir 7 Aralık 2026'da başladı, 6 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Destek Finans Faktoring shares are under gross settlement; the measure started on 7 December 2026 and runs until the end of the session on 6 January 2027.",
+   "sources": [
+    {
+     "t": "Endeks24: DSTKF'ye brüt takas, VERUS ve VERTU'ya kredili işlem yasağı geldi (5 Aralık 2026)",
+     "te": "Endeks24: gross settlement for DSTKF, margin-trading ban for VERUS and VERTU (5 December 2026)",
+     "u": "https://www.endeks24.com/dstkf-ye-brut-takas-verus-ve-vertu-ya-kredili-islem-yasagi-geldi",
+     "primary": false
+    }
+   ]
   }
  ],
  "OZATD": [
@@ -757,6 +774,29 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-08",
+   "until": "2027-01-07",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Anel Elektrik paylarında brüt takas uyguluyor; tedbir 8 Aralık 2026'da başladı, 7 Ocak 2027 seans sonuna kadar sürer. Açığa satış ve kredili işlem yasağı da bu süre boyunca devam eder.",
+   "en": "Under Borsa Istanbul's VBTS, Anel Elektrik shares are under gross settlement; the measure started on 8 December 2026 and runs until the end of the session on 7 January 2027. The short-selling and margin-trading ban continues over the same period.",
+   "sources": [
+    {
+     "t": "hisse.net: Borsa İstanbul'dan 2 hisseye tedbir kararı (7 Aralık 2026)",
+     "te": "hisse.net: Borsa Istanbul measures on 2 shares (7 December 2026)",
+     "u": "https://www.hisse.net/haber/borsa-istanbul-dan-2-hisseye-tedbir-karari-110644",
+     "primary": false
+    },
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'dan 2 hisseye tedbir kararı (7 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measures on 2 shares (7 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbuldan-2-hisseye-tedbir-karari-64",
+     "primary": false
+    }
+   ]
   }
  ],
  "PASEU": [
@@ -1650,6 +1690,29 @@
      "t": "Cumhuriyet: SPK yeni bültenini yayımladı: 167 kişiye suç duyurusu (28 Kasım 2026)",
      "te": "Cumhuriyet: CMB publishes new bulletin, criminal complaints against 167 people (28 November 2026)",
      "u": "https://www.cumhuriyet.com.tr/ekonomi/spk-yeni-bultenini-yayimladi-167-kisiye-suc-duyurusu-milyonlarca-liralik-para-cezalari-2560083",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-08",
+   "until": "2027-01-07",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Birleşim Grup Enerji paylarında emir paketi tedbiri uyguluyor; tedbir 8 Aralık 2026'da başladı, 7 Ocak 2027 seans sonuna kadar sürer. Açığa satış ve kredili işlem yasağı ile brüt takas da bu süre boyunca devam eder.",
+   "en": "Under Borsa Istanbul's VBTS, Birleşim Grup Enerji shares are under the order-package measure; it started on 8 December 2026 and runs until the end of the session on 7 January 2027. The short-selling and margin-trading ban and gross settlement continue over the same period.",
+   "sources": [
+    {
+     "t": "hisse.net: Borsa İstanbul'dan 2 hisseye tedbir kararı (7 Aralık 2026)",
+     "te": "hisse.net: Borsa Istanbul measures on 2 shares (7 December 2026)",
+     "u": "https://www.hisse.net/haber/borsa-istanbul-dan-2-hisseye-tedbir-karari-110644",
+     "primary": false
+    },
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'dan 2 hisseye tedbir kararı (7 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measures on 2 shares (7 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbuldan-2-hisseye-tedbir-karari-64",
      "primary": false
     }
    ]
@@ -3624,6 +3687,56 @@
      "t": "Yatırımx: Fade Gıda 9 aylık bilanço (7 Kasım 2026)",
      "te": "Yatırımx: Fade Gıda nine-month results (7 November 2026)",
      "u": "https://www.yatirimx.com.tr/sirket-haberleri/fade-gida-bilancosunu-acikladi-9-aylik-net-kr-466-milyon-tl-oldu/27829",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "VERUS": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-07",
+   "until": "2027-01-06",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Verusa Holding paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 7 Aralık 2026'da başladı, 6 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Verusa Holding shares are under a short-selling and margin-trading ban; the measure started on 7 December 2026 and runs until the end of the session on 6 January 2027.",
+   "sources": [
+    {
+     "t": "BS Finans: Verusa Holding (VERUS) ve Verusatürk (VERTU) paylarında açığa satış ve kredili işlem yasağı (7 Aralık 2026)",
+     "te": "BS Finans: short-selling and margin-trading ban on Verusa Holding (VERUS) and Verusatürk (VERTU) shares (7 December 2026)",
+     "u": "https://bsfinans.com/verus-vertu-vbts-aciga-satis-kredili-islem-yasagi-7-aralik-2026/",
+     "primary": false
+    },
+    {
+     "t": "Endeks24: DSTKF'ye brüt takas, VERUS ve VERTU'ya kredili işlem yasağı geldi (5 Aralık 2026)",
+     "te": "Endeks24: gross settlement for DSTKF, margin-trading ban for VERUS and VERTU (5 December 2026)",
+     "u": "https://www.endeks24.com/dstkf-ye-brut-takas-verus-ve-vertu-ya-kredili-islem-yasagi-geldi",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "VERTU": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-07",
+   "until": "2027-01-06",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Verusatürk Girişim Sermayesi paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 7 Aralık 2026'da başladı, 6 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Verusatürk Girişim Sermayesi shares are under a short-selling and margin-trading ban; the measure started on 7 December 2026 and runs until the end of the session on 6 January 2027.",
+   "sources": [
+    {
+     "t": "BS Finans: Verusa Holding (VERUS) ve Verusatürk (VERTU) paylarında açığa satış ve kredili işlem yasağı (7 Aralık 2026)",
+     "te": "BS Finans: short-selling and margin-trading ban on Verusa Holding (VERUS) and Verusatürk (VERTU) shares (7 December 2026)",
+     "u": "https://bsfinans.com/verus-vertu-vbts-aciga-satis-kredili-islem-yasagi-7-aralik-2026/",
+     "primary": false
+    },
+    {
+     "t": "Endeks24: DSTKF'ye brüt takas, VERUS ve VERTU'ya kredili işlem yasağı geldi (5 Aralık 2026)",
+     "te": "Endeks24: gross settlement for DSTKF, margin-trading ban for VERUS and VERTU (5 December 2026)",
+     "u": "https://www.endeks24.com/dstkf-ye-brut-takas-verus-ve-vertu-ya-kredili-islem-yasagi-geldi",
      "primary": false
     }
    ]

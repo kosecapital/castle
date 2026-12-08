@@ -188,3 +188,12 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - KTLEV: Türkiye Emlak Katılım Bankası'nın %65,67 payı devralmasından doğan zorunlu pay alım teklifi yükümlülüğü için muafiyet başvurusu SPK'ca olumlu karşılandı (Para Ajansı KAP bülteni, 4 Aralık). Teklif olmayacağı için özel durum kaydı açılmadı; KTLEV zaten `out` bayraklı.
 - POLHO: yeni belge yok. Mynet'teki 2 Aralık tarihli KAP açıklaması okundu: 9 - 22 Aralık 2026, Deniz Yatırım, kur 8 Aralık TCMB alış kuru, kesin fiyat 8 Aralık'ta KAP'ta; ödeme tarihi yine yazmıyor. Kayıt değişmedi (`pending`, tarih alanları boş). Teklif 9 Aralık'ta açılınca kayıt yeniden ele alınmalı.
 - Faiz: değişmedi (PPK 10 Aralık; karardan sonra güncellenmeli). Veri dosyaları ve site değişmedi.
+
+## 8 Aralık 2026 (salı)
+
+- Veri güncel (toplama 5 Aralık 02:59, fiyat 4 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- On gündem araması yapıldı, sekiz sayfa okundu. Borsa İstanbul tedbirleri (yeni, `measure` kaydı yazıldı): VERUS ve VERTU açığa satış ve kredili işlem yasağı, 7 Aralık 2026 - 6 Ocak 2027 (KAP duyurusu 4 Aralık akşamı; BS Finans, Endeks24); DSTKF brüt takas, 7 Aralık 2026 - 6 Ocak 2027 (Endeks24); ANELE brüt takas ve BIGEN emir paketi, 8 Aralık 2026 - 7 Ocak 2027 (hisse.net, Borsa Gündem; 7 Aralık). DSTKF ve ANELE zaten `out` bayraklı; BIGEN'in 18 Aralık'a kadarki kaydı duruyor.
+- SPK: 2026/89 sayılı bülten bulunamadı; en yeni KAP "SPK Bülteni" kaydı 4 Aralık (2026/88). Kayyum ve Yakın İzleme Pazarı: yeni karar görülmedi.
+- POLHO: kesin fiyat bugün KAP'ta bekleniyordu; okunan sayfalarda (Investing 3 Aralık, Borsatek 2 Aralık, TipRanks 2 Aralık) yok. Ödeme tarihi de yazmıyor. Kayıt değişmedi (`pending`). Teklif 9 Aralık'ta açılınca kesin fiyat ve tarihlerle yeniden ele alınmalı.
+- KARTN: açığa satış ve kredili işlem yasağı 9 Aralık seans sonunda bitiyor; kayıt kendiliğinden düşer.
+- Faiz: değişmedi (PPK 10 Aralık; karardan sonra güncellenmeli).
