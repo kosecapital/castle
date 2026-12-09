@@ -258,14 +258,26 @@
   "end": null,
   "pay": null,
   "status": "pending",
-  "tr": "SPK zorunlu pay alım teklifi bilgi formunu onayladı (bülten 2026/87, 1 Aralık 2026). KAP bildirimi 1704836 (1 Aralık 2026) okundu: 1 TL nominal pay için fiyat, 25,27 TL ile 0,54026945 doların teklifin başlayacağı günden önceki iş günü TCMB döviz alış kuruyla TL karşılığından yüksek olanıdır; kesin fiyat tekliften önceki gün KAP'ta açıklanacak. Bu bildirimde başlangıç, bitiş ve ödeme tarihi yazmıyor. Haberlere göre teklif 9 Aralık 2026'da başlar, 22 Aralık 2026'da biter; tarihleri içeren 2 Aralık tarihli onaylı bilgi formu okunamadı, bu yüzden kaydın tarih alanları boş. Corex, payların %77,7268'ini 8 Temmuz 2026'da devraldı. Teklif açılmadığı için kayıt 'bekliyor' durumunda. Borsa fiyatı taban fiyatın belirgin altındadır; farkı açıklayan bir kaynak bulunmadı ve teklifin borsadan sonradan alınan payları kapsayıp kapsamadığı okunan belgede yazmıyor.",
-  "en": "The CMB approved the information form for the mandatory tender offer (bulletin 2026/87, 1 December 2026). KAP disclosure 1704836 (1 December 2026) was read: for each share of 1 TL nominal value the price is the higher of 25.27 TL and the TL equivalent of 0.54026945 US dollars at the central bank's buying rate on the business day before the offer starts; the final price will be announced on KAP the day before the offer. That disclosure states no start, end or payment date. According to news reports the offer opens on 9 December 2026 and closes on 22 December 2026; the approved information form dated 2 December, which carries the dates, could not be read, so the date fields of this record stay empty. Corex acquired 77.7268% of the shares on 8 July 2026. The record stays 'pending' because the offer has not opened. The market price is well below the floor price; no source explaining the gap was found, and the document read does not say whether shares bought on the exchange afterwards are covered.",
+  "tr": "SPK zorunlu pay alım teklifi bilgi formunu onayladı (bülten 2026/87, 1 Aralık 2026). KAP bildirimi 1704836 (1 Aralık 2026) okundu: 1 TL nominal pay için fiyat, 25,27 TL ile 0,54026945 doların teklifin başlayacağı günden önceki iş günü TCMB döviz alış kuruyla TL karşılığından yüksek olanıdır. Haberlere göre (Hibya, 9 Aralık 2026; Finans Hattı, 8 Aralık 2026) kesin fiyat 8 Aralık 2026 kuruyla (50,9550 TL) 27,53 TL oldu; teklif 9 Aralık 2026'da başladı, 22 Aralık 2026'da bitiyor, ödeme payların tesliminden sonraki ilk iş günü yapılıyor, aracı kurum Deniz Yatırım. Kesin fiyatı ve tarihleri içeren KAP bildirimleri bu oturumda açılamadı; bu yüzden kayıttaki fiyat birincil belgedeki taban fiyattır (25,27 TL), tarih alanları boştur ve kayıt 'bekliyor' durumundadır. Borsatek'in aktardığı KAP açıklamasına göre teklif listesi 8 Temmuz 2026'da pay sahibi olanların o günkü paylarından sonraki satışlar düşülerek hazırlanır; metinde sonradan alınan payların eklendiği yazmıyor. Borsa fiyatının teklif fiyatının belirgin altında kalması bununla uyumludur: fark, payı bugün borsadan alan için geçerli olmayabilir. Corex, payların %77,7268'ini 8 Temmuz 2026'da devraldı.",
+  "en": "The CMB approved the information form for the mandatory tender offer (bulletin 2026/87, 1 December 2026). KAP disclosure 1704836 (1 December 2026) was read: for each share of 1 TL nominal value the price is the higher of 25.27 TL and the TL equivalent of 0.54026945 US dollars at the central bank's buying rate on the business day before the offer starts. According to news reports (Hibya, 9 December 2026; Finans Hattı, 8 December 2026) the final price came to 27.53 TL at the 8 December 2026 rate (50.9550 TL); the offer opened on 9 December 2026 and closes on 22 December 2026, payment is made on the first business day after the shares are delivered, and the broker is Deniz Yatırım. The KAP disclosures carrying the final price and the dates could not be opened in this session, so the price in this record is the floor from the primary document (25.27 TL), the date fields are empty and the record stays 'pending'. According to the KAP text quoted by Borsatek, the offer list is built from the holdings of shareholders as of 8 July 2026, less their later sales; the text does not say that shares bought afterwards are added. The market price staying well below the offer price is consistent with this: the gap may not be available to someone who buys the share on the exchange today. Corex acquired 77.7268% of the shares on 8 July 2026.",
   "sources": [
    {
     "t": "KAP: Polisan Holding, özel durum açıklaması 1704836 (1 Aralık 2026)",
     "te": "KAP: Polisan Holding, material event disclosure 1704836 (1 December 2026)",
     "u": "https://kap.org.tr/tr/api/BildirimPdf/1704836",
     "primary": true
+   },
+   {
+    "t": "Hibya: Polisan Holding payları için zorunlu alım teklifi 27,53 TL'den yapılacak (9 Aralık 2026)",
+    "te": "Hibya: mandatory offer for Polisan Holding shares to be made at 27.53 TL (9 December 2026)",
+    "u": "https://hibya.com/polisan-holding-paylari-icin-zorunlu-alim-teklifi-2753-tlden-yapilacak-1119375",
+    "primary": false
+   },
+   {
+    "t": "Finans Hattı: POLHO, zorunlu pay alım teklifi 27,53 TL'den başlıyor (8 Aralık 2026)",
+    "te": "Finans Hattı: POLHO mandatory tender offer starts at 27.53 TL (8 December 2026)",
+    "u": "https://finanshatti.com/polho-zorunlu-pay-alim-teklifi-2753-tlden-basliyor/",
+    "primary": false
    },
    {
     "t": "Borsatek: Polisan Holding'e (POLHO) zorunlu pay alım teklifi başlıyor (2 Aralık 2026)",

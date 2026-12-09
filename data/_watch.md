@@ -197,3 +197,11 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - POLHO: kesin fiyat bugün KAP'ta bekleniyordu; okunan sayfalarda (Investing 3 Aralık, Borsatek 2 Aralık, TipRanks 2 Aralık) yok. Ödeme tarihi de yazmıyor. Kayıt değişmedi (`pending`). Teklif 9 Aralık'ta açılınca kesin fiyat ve tarihlerle yeniden ele alınmalı.
 - KARTN: açığa satış ve kredili işlem yasağı 9 Aralık seans sonunda bitiyor; kayıt kendiliğinden düşer.
 - Faiz: değişmedi (PPK 10 Aralık; karardan sonra güncellenmeli).
+
+## 9 Aralık 2026 (çarşamba)
+
+- Veri güncel (toplama 5 Aralık 02:59, fiyat 4 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Yedi gündem araması yapıldı, on sayfa okundu. Yeni bayrak gerekmedi: çıkan SPK ve tedbir haberleri (2026/87: IZFAS, ESEN, TATEN, GESAN, TEHOL; 25 Kasım: KUYAS, SMRVA, SVGYO; 1 Aralık tedbirleri: ICUGS, BSOKE, DGNMO, MAGEN) kayıtlı. SPK 2026/89 sayılı bülten ve 8 Aralık akşamına ait yeni borsa tedbiri aramalarda çıkmadı. Yeni kayyum ya da Yakın İzleme Pazarı kararı görülmedi.
+- POLHO: kesin fiyat haberlerde 27,53 TL (0,54026945 dolar × 8 Aralık TCMB alış kuru 50,9550; Hibya 9 Aralık, Finans Hattı 8 Aralık). Teklif 9 - 22 Aralık 2026, ödeme teslimden sonraki ilk iş günü (Finans Hattı). KAP bildirimi 1705649 ve fiyat bildirimi açılamadı (izin isteği yanıtsız kaldı); fiyat ve tarih birincil belgeden okunamadığı için kayıtta `offer` 25,27 TL, tarihler boş, durum `pending` kaldı; metne haberdeki rakamlar kaynağıyla yazıldı.
+- POLHO, Alper'in kararı gereken nokta: Borsatek'in aktardığı KAP metnine göre teklif listesi 8 Temmuz 2026'daki pay sahiplerinin paylarından sonraki satışlar düşülerek hazırlanıyor; sonradan borsadan alınan pay teklife giremiyor görünüyor. Kayıt `active` yapılır ve tarihleri girilirse süzgeç 15,96 TL'lik borsa fiyatına göre çok yüksek bir yıllık getiri hesaplar ve POLHO "özel durum" merceğinden geçer; oysa bu fark yeni alıcıya açık olmayabilir. Kayıt bu yüzden de `pending` bırakıldı. Seçenekler: (a) böyle kalsın, 22 Aralık'tan sonra `done`; (b) `active` yapılsın ama sayfada "yalnız 8 Temmuz'daki pay sahiplerine" uyarısı için şablona alan eklensin.
+- KARTN: açığa satış ve kredili işlem yasağı bugün seans sonunda bitiyor; kayıt kendiliğinden düşer. Faiz: değişmedi (PPK yarın, 10 Aralık; karardan sonra güncellenmeli).
