@@ -1089,6 +1089,23 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-09",
+   "until": "2027-01-08",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Koray GYO paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 9 Aralık 2026'da başladı, 8 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Koray GYO shares are under a short-selling and margin-trading ban; the measure started on 9 December 2026 and runs until the end of the session on 8 January 2027.",
+   "sources": [
+    {
+     "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 9 Aralık 2026)",
+     "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 9 December 2026)",
+     "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
   }
  ],
  "AZTEK": [
@@ -3737,6 +3754,81 @@
      "t": "Endeks24: DSTKF'ye brüt takas, VERUS ve VERTU'ya kredili işlem yasağı geldi (5 Aralık 2026)",
      "te": "Endeks24: gross settlement for DSTKF, margin-trading ban for VERUS and VERTU (5 December 2026)",
      "u": "https://www.endeks24.com/dstkf-ye-brut-takas-verus-ve-vertu-ya-kredili-islem-yasagi-geldi",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "AKFIS": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-10",
+   "until": "2027-01-08",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Akfen İnşaat paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 10 Aralık 2026'da başladı, 8 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Akfen İnşaat shares are under a short-selling and margin-trading ban; the measure started on 10 December 2026 and runs until the end of the session on 8 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 3 hisseye kredili işlem ve açığa satış yasağı (9 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul bans margin trading and short selling in 3 shares (9 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-3-hisseye-sert-fren-kredili-islem-ve-aciga-satis-yasaklandi-h43663",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'da üç paya açığa satış ve kredili işlem yasağı (9 Aralık 2026)",
+     "te": "Ekotürk: short-selling and margin-trading ban on three shares at Borsa Istanbul (9 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbulda-uc-paya-aciga-satis-ve-kredili-islem-yasagi",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "AKENR": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-10",
+   "until": "2027-01-08",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Akenerji paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 10 Aralık 2026'da başladı, 8 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Akenerji shares are under a short-selling and margin-trading ban; the measure started on 10 December 2026 and runs until the end of the session on 8 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 3 hisseye kredili işlem ve açığa satış yasağı (9 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul bans margin trading and short selling in 3 shares (9 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-3-hisseye-sert-fren-kredili-islem-ve-aciga-satis-yasaklandi-h43663",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'da üç paya açığa satış ve kredili işlem yasağı (9 Aralık 2026)",
+     "te": "Ekotürk: short-selling and margin-trading ban on three shares at Borsa Istanbul (9 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbulda-uc-paya-aciga-satis-ve-kredili-islem-yasagi",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "DMRGD": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-10",
+   "until": "2027-01-08",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında DMR Unlu Mamuller paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 10 Aralık 2026'da başladı, 8 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, DMR Unlu Mamuller shares are under a short-selling and margin-trading ban; the measure started on 10 December 2026 and runs until the end of the session on 8 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 3 hisseye kredili işlem ve açığa satış yasağı (9 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul bans margin trading and short selling in 3 shares (9 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-3-hisseye-sert-fren-kredili-islem-ve-aciga-satis-yasaklandi-h43663",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'da üç paya açığa satış ve kredili işlem yasağı (9 Aralık 2026)",
+     "te": "Ekotürk: short-selling and margin-trading ban on three shares at Borsa Istanbul (9 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbulda-uc-paya-aciga-satis-ve-kredili-islem-yasagi",
      "primary": false
     }
    ]
