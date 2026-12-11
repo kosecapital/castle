@@ -3833,5 +3833,30 @@
     }
    ]
   }
+ ],
+ "FZLGY": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-11",
+   "until": "2027-01-08",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Fuzul GYO paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 11 Aralık 2026'da başladı, 8 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Fuzul GYO shares are under a short-selling and margin-trading ban; the measure started on 11 December 2026 and runs until the end of the session on 8 January 2027.",
+   "sources": [
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'dan 1 hisseye tedbir kararı (10 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measure on 1 share (10 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbuldan-1-hisseye-tedbir-karari-66",
+     "primary": false
+    },
+    {
+     "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 11 Aralık 2026)",
+     "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 11 December 2026)",
+     "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
+  }
  ]
 }

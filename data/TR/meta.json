@@ -100,8 +100,8 @@
   "y10_src": "Bloomberg HT, TR 10 yıllık tahvil sayfası (23.11.2026 09:30, 15 dk gecikmeli; gün içi değer). Karşılaştırma: 19.11.2026 kapanışı %36,62 (Endeks24), 18.11.2026 %36,74 (YatırımX).",
   "y10_url": "https://www.bloomberght.com/tahvil/tr-10-yillik-tahvil",
   "policy": 36.0,
-  "policy_src": "TCMB, Faiz Oranlarına İlişkin Basın Duyurusu 2026-45 (22 Ekim 2026): bir hafta vadeli repo %37'den %36'ya indirildi; sonraki PPK 10 Aralık 2026.",
-  "policy_url": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-45",
+  "policy_src": "TCMB Para Politikası Kurulu 10 Aralık 2026 kararı: bir hafta vadeli repo %36'da sabit tutuldu (gecelik borç verme %39, borçlanma %34,5); Anadolu Ajansı haberi (GZT), TCMB duyurusu doğrudan açılmadı. Önceki değişiklik: 22 Ekim 2026, %37'den %36'ya (TCMB duyurusu 2026-45).",
+  "policy_url": "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108",
   "pi": 30.08,
   "pi_src": "TÜİK Kasım 2026 TÜFE, 3 Aralık 2026'da açıklandı: yıllık %30,08, aylık %1,11 (Euronews Türkçe haberi; TÜİK bülteni doğrudan açılmadı). Önceki: Ekim 2026 %29,77.",
   "pi_url": "https://tr.euronews.com/2026/12/03/kasimda-yillik-enflasyon-tuik-yuzde-3008-enag-yuzde-4457-acikladi"

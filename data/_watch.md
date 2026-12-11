@@ -214,3 +214,12 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - POLHO: Finans Hattı (9 Aralık) teklifin başladığını yazıyor: 27,53 TL, 9 - 22 Aralık 2026, Deniz Yatırım; ödeme tarihi ve 8 Temmuz koşulu bu haberde yok. Birincil belge yine okunamadı; kayıt değişmedi (`pending`). 9 Aralık notundaki karar noktası Alper'i bekliyor.
 - Yeni kayyum ya da Yakın İzleme Pazarı kararı görülmedi. KARTN'nin 9 Aralık'ta biten tedbiri düştü.
 - Faiz: değişmedi. PPK kararı bugün 14.00'te; çalıştırma 07.46'da yapıldı, karar henüz yok. Yarınki çalıştırmada `meta.rates` güncellenmeli.
+
+## 11 Aralık 2026 (cuma)
+
+- Veri güncel (toplama 5 Aralık 02:59, fiyat 4 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- On bir gündem araması yapıldı, on yedi sayfa okundu. Borsa İstanbul tedbiri (yeni, `measure` kaydı yazıldı): FZLGY açığa satış ve kredili işlem yasağı, 11 Aralık 2026 - 8 Ocak 2027 (Borsa Gündem 10 Aralık; Yatirimci.ai listesi). KGYO'nun 9 Aralık tedbiri için haber kaynağı yine bulunamadı; kayıt Yatirimci.ai listesine dayanıyor.
+- SPK: 2026/90 sayılı bülten 10 Aralık'ta çıktı (Ekonomim, Rota Borsa; bültenin kendisi açılmadı). Haberlerdeki tek karar: EGEGY paylarındaki işlemler için üç kişiye 6 ay geçici işlem yasağı; kişilerin şirketteki rolü yazmıyor, suç duyurusu yok, bayrak yazılmadı (IHEVA, HKTM, EPLAS ile aynı uygulama). Haberlerde ceza, pay alım teklifi ya da başka karar geçmiyor; bülten açılabildiğinde bakılmalı.
+- Faiz: PPK 10 Aralık'ta politika faizini %36'da sabit tuttu (gecelik borç verme %39, borçlanma %34,5; Anadolu Ajansı/GZT, Forbes Türkiye). `meta.rates` içinde değer değişmedi, kaynak metni ve adresi yenilendi. 10 yıllık tahvil: kayıt %36,11 (23 Kasım, Bloomberg HT) duruyor. Bloomberg HT sayfası bu çalıştırmada açılamadı; Trading Economics 10 Aralık için %34,65 gösteriyor ama aynı sayfadaki aylık değişim (+1,29 puan) Bloomberg HT ve Endeks24'ün Kasım rakamlarıyla (%36 - 37) uyuşmuyor, yani seri farklı görünüyor. Kaynak değiştirilmedi; kayıt 23 Aralık'ta bir aylık olur, o güne kadar aynı kaynaktan yenilenmeli.
+- POLHO: yeni belge yok; teklif sürüyor (9 - 22 Aralık, 27,53 TL haberlerde). Kayıt `pending`; 9 Aralık notundaki karar noktası Alper'i bekliyor. Öbür bekleyen kayıtlarda (KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN) yeni gelişme çıkmadı.
+- Yeni kayyum ya da Yakın İzleme Pazarı kararı görülmedi.
