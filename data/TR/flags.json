@@ -643,6 +643,23 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-02",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul Katılımevim paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 2 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Borsa Istanbul applies a short-selling and margin-trading ban on Katılımevim shares; the measure started on 2 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsada 16 hisseye tedbir kararı (6 Aralık 2026)",
+     "te": "CNBC-e: measures on 16 shares (6 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsada-16-hisseye-tedbir-karari-iste-hisse-hisse-bir-ay-uygulanacak-kisitlamalar-g43408",
+     "primary": false
+    }
+   ]
   }
  ],
  "ODINE": [
@@ -3037,6 +3054,23 @@
      "t": "CNBC-e: Pasifik GYO (PSGYO) paylarında 71 milyon TL'lik SPK cezası: 8 ayrı yaptırım kararı (26 Kasım 2026)",
      "te": "CNBC-e: 71 million TL CMB fine over Pasifik GYO (PSGYO) shares: 8 separate sanctions (26 November 2026)",
      "u": "https://www.cnbce.com/borsa/pasifik-gyo-psgyo-paylarinda-71-milyon-tllik-spk-cezasi-8-ayri-yaptirim-karari-h42645",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-04",
+   "until": "2026-12-31",
+   "per": null,
+   "tr": "Borsa İstanbul Kuyaş Yatırım paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 4 Aralık 2026'da başladı, 31 Aralık 2026 seans sonuna kadar sürer.",
+   "en": "Borsa Istanbul applies a short-selling and margin-trading ban on Kuyaş Yatırım shares; the measure started on 4 December 2026 and runs until the end of the session on 31 December 2026.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsada 16 hisseye tedbir kararı (6 Aralık 2026)",
+     "te": "CNBC-e: measures on 16 shares (6 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsada-16-hisseye-tedbir-karari-iste-hisse-hisse-bir-ay-uygulanacak-kisitlamalar-g43408",
      "primary": false
     }
    ]

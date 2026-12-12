@@ -233,3 +233,6 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - SPK: 2026/90'dan (10 Aralık) sonra yeni bülten görülmedi. Yeni pay alım teklifi kararı çıkmadı.
 - POLHO: okunan KAP bildirimi (1704836, 1 Aralık) fiyatı "25,27 TL ile 0,54026945 doların TL karşılığından yüksek olanı" diye veriyor; tarih, ödeme ve katılım koşulu bu belgede yok. Bilgi formu yine okunamadı; kayıt `pending` kaldı. 9 Aralık notundaki karar noktası Alper'i bekliyor; teklif 22 Aralık'ta bitiyor.
 - Faiz: değişmedi (10 yıllık kayıt 23 Kasım tarihli; 23 Aralık'a kadar yenilenmeli).
+- İkinci çalıştırma (aynı gün, haftalık görev): veri güncel, okunmamış şirket yok. Dört gündem araması, yedi sayfa. SPK bülten listesinde (11 Aralık 07:14 kopyası) en yeni bülten 2026/90; 2026/91 görünmüyor. 2026/90'ın PDF adresi bulundu (`spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf`) ama açılamadı (izin isteği yanıtsız kaldı); bülten yine yalnız haberlerden biliniyor.
+- Eksik iki tedbir kaydı tamamlandı (`measure`, CNBC-e 6 Aralık): KTLEV açığa satış ve kredili işlem yasağı 2 - 31 Aralık 2026; KUYAS aynı tedbir 4 - 31 Aralık 2026. İkisi de zaten `out` bayraklı; listeler değişmedi. Aynı haberdeki öbür on dört tedbir kayıtlarla uyuşuyor.
+- Yeni kayyum, pay alım teklifi ya da tedbir görülmedi. POLHO ve öbür bekleyen kayıtlarda değişiklik yok.
