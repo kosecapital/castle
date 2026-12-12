@@ -971,5 +971,19 @@
   "tr": "2025 denetçi görüşü (KPMG) olumlu, süreklilik notu yok; 9 aylık net kâr 172,7 milyon TL, esas faaliyet kârı 202,6 milyon TL ve yatırım geliri 7,6 milyon TL, tek seferlik kalem yok; güncel SPK ya da borsa tedbiri bulunmadı.",
   "en": "The 2025 audit opinion (KPMG) is unqualified with no going-concern note; nine-month net profit is 172.7 million TL, operating profit 202.6 million TL and investing income 7.6 million TL, with no one-off item; no current SPK or exchange measure was found.",
   "note": "9M figures from Ekofin and Hisse.net, not the KAP original; related-party other receivable 107.2 m TL at end-2025 (0 in 2024), 30 Sep 2026 amount not read."
+ },
+ "AKCNS": {
+  "date": "2026-12-12",
+  "per": "9/2026",
+  "tr": "Dokuz aylık net kâr 677 milyon TL (önceki yıl 632 milyon TL), esas faaliyet kârı 706 milyon TL; 232 milyon TL ertelenmiş vergi geliri var, kârın yarısının altında; varlık satışı ya da değerleme kazancı, SPK yaptırımı ya da borsa tedbiri bulunmadı.",
+  "en": "Nine-month net profit 677 million TL (632 million TL a year earlier), operating profit 706 million TL; includes 232 million TL of deferred tax income, below half of profit; no asset-sale or valuation gain, CMB sanction or exchange measure found.",
+  "note": "Kaynak: Endeks24 (KAP 1688577 özetli), Finansopia, Foreks 28 Ekim 2026; KAP raporunun kendisi ve denetçi görüşü okunmadı. Sabancı Holding'in %39,72 payı 18 Haziran 2026'da Heidelberg Materials'a geçti; zorunlu teklif 23 Eylül - 6 Ekim 2026'da yapıldı, Heidelberg %94,8'e çıktı (Foreks); halka açıklık %4,9."
+ },
+ "ISKPL": {
+  "date": "2026-12-12",
+  "per": "9/2026",
+  "tr": "Dokuz aylık net kâr 302 milyon TL, esas faaliyet kârı 481 milyon TL'nin altında; tek seferlik kazanç görülmedi. Son üç ayın KAP bildirimlerinde denetçi, süreklilik, SPK yaptırımı, kayyum ya da borsa tedbiri kaydı yok; yalnız devre kesici, pay geri alımı ve ortak alımı bildirimleri var.",
+  "en": "Nine-month net profit of 302 million TL is below operating profit of 481 million TL; no one-off gain seen. KAP disclosures of the last three months show no auditor, going-concern, CMB sanction, trustee or exchange-measure item; only circuit-breaker, buyback and shareholder-purchase notices.",
+  "note": "Kaynak: Borsatek 9 Kasım 2026 (KAP 1695491 özeti), borsacoo bildirim listesi (185 bildirimin son 25'i; 20 Ekim 2026 öncesi okunmadı), Midas. Dolaylı hâkim ortak Mehmet Çeker 10 Kasım 2026'da 2,54 TL'den 106,9 milyon pay aldı, payı %1,95'ten %9,08'e çıktı. JCR Avrasya 29 Eylül 2026'da uzun vadeli ulusal notu BBB+'dan BBB-'ye indirdi. Üç 'SPK işlem yasağı nedeniyle pay duyurusu' MKK'nın çok şirketli genel duyurusu. Dokuz aylık yatırım geliri, parasal kazanç ve vergi dökümü ile denetçi görüşü okunamadı."
  }
 }

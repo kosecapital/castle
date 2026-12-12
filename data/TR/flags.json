@@ -1207,6 +1207,35 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "trustee",
+   "sev": "out",
+   "date": "2026-12-10",
+   "until": null,
+   "per": null,
+   "tr": "Pamel Yenilenebilir Elektrik kayyım altındadır: TMSF'nin yönetim kayyımlığı, İstanbul 3. Asliye Ceza Mahkemesi'nin 4 ve 7 Aralık 2026 kararlarına dayanan 10 Aralık 2026 tarihli TMSF kararıyla denetim kayyımlığına çevrildi; TMSF'nin atadığı yönetim görevden alındı, 11 kişilik yeni kurul atandı. Tedbir Investco Holding soruşturması kapsamındadır.",
+   "en": "Pamel Yenilenebilir Elektrik is under a trustee: TMSF's management trusteeship was converted to an audit trusteeship by a TMSF decision of 10 December 2026, based on rulings of the Istanbul 3rd Criminal Court of First Instance dated 4 and 7 December 2026; the TMSF-appointed management was dismissed and a new 11-member board appointed. The measure is part of the Investco Holding investigation.",
+   "sources": [
+    {
+     "t": "Endeks24: 6 borsa şirketinde yönetim kayyımı denetim kayyımına çevrildi (10 Aralık 2026; KAP bildirimleri 1710167 - 1710177)",
+     "te": "Endeks24: management trustee converted to audit trustee at six listed companies (10 December 2026; KAP disclosures 1710167 - 1710177)",
+     "u": "https://www.endeks24.com/6-borsa-sirketinde-yonetim-kayyimi-denetim-kayyimina-cevrildi",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsada işlem gören altı şirkette kayyım kararı değişti (10 Aralık 2026)",
+     "te": "Ekotürk: trustee decision changed at six listed companies (10 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsada-islem-goren-alti-sirkette-kayyim-karari-degisti",
+     "primary": false
+    },
+    {
+     "t": "Nefes: TMSF 6 şirkete birden denetim kayyumu atadı (11 Aralık 2026)",
+     "te": "Nefes: TMSF appoints audit trustee at six companies (11 December 2026)",
+     "u": "https://www.nefes.com.tr/tmsf-6-sirkete-birden-denetim-kayyumu-atadi-170279",
+     "primary": false
+    }
+   ]
   }
  ],
  "EGEEN": [
@@ -3569,6 +3598,35 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-14",
+   "until": "2027-01-13",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Smartiks Yazılım paylarında brüt takas uygulayacak; açığa satış ve kredili işlem yasağı da aynı süreyle sürer; tedbir 14 Aralık 2026'da başlar, 13 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Smartiks Yazılım shares will be under gross settlement; the short-selling and margin-trading ban continues for the same period; the measure starts on 14 December 2026 and runs until the end of the session on 13 January 2027.",
+   "sources": [
+    {
+     "t": "Rota Borsa: Bir hisseye brüt takas tedbiri (11 Aralık 2026)",
+     "te": "Rota Borsa: gross settlement measure on one share (11 December 2026)",
+     "u": "https://rotaborsa.com/bir-hisseye-brut-takas-tedbiri-46/",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 5 hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul measures on 5 shares (11 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-5-hisseye-tedbir-karari-pazartesi-gunu-basliyor-g43862",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan beş hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measures on five shares (11 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-bes-hisseye-tedbir-karari",
+     "primary": false
+    }
+   ]
   }
  ],
  "EPLAS": [
@@ -3732,6 +3790,35 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "trustee",
+   "sev": "out",
+   "date": "2026-12-10",
+   "until": null,
+   "per": null,
+   "tr": "Verusa Holding kayyım altındadır: TMSF'nin yönetim kayyımlığı, İstanbul 3. Asliye Ceza Mahkemesi'nin 4 ve 7 Aralık 2026 kararlarına dayanan 10 Aralık 2026 tarihli TMSF kararıyla denetim kayyımlığına çevrildi; TMSF'nin atadığı yönetim görevden alındı, 11 kişilik yeni kurul atandı. Tedbir Investco Holding soruşturması kapsamındadır.",
+   "en": "Verusa Holding is under a trustee: TMSF's management trusteeship was converted to an audit trusteeship by a TMSF decision of 10 December 2026, based on rulings of the Istanbul 3rd Criminal Court of First Instance dated 4 and 7 December 2026; the TMSF-appointed management was dismissed and a new 11-member board appointed. The measure is part of the Investco Holding investigation.",
+   "sources": [
+    {
+     "t": "Endeks24: 6 borsa şirketinde yönetim kayyımı denetim kayyımına çevrildi (10 Aralık 2026; KAP bildirimleri 1710167 - 1710177)",
+     "te": "Endeks24: management trustee converted to audit trustee at six listed companies (10 December 2026; KAP disclosures 1710167 - 1710177)",
+     "u": "https://www.endeks24.com/6-borsa-sirketinde-yonetim-kayyimi-denetim-kayyimina-cevrildi",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsada işlem gören altı şirkette kayyım kararı değişti (10 Aralık 2026)",
+     "te": "Ekotürk: trustee decision changed at six listed companies (10 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsada-islem-goren-alti-sirkette-kayyim-karari-degisti",
+     "primary": false
+    },
+    {
+     "t": "Nefes: TMSF 6 şirkete birden denetim kayyumu atadı (11 Aralık 2026)",
+     "te": "Nefes: TMSF appoints audit trustee at six companies (11 December 2026)",
+     "u": "https://www.nefes.com.tr/tmsf-6-sirkete-birden-denetim-kayyumu-atadi-170279",
+     "primary": false
+    }
+   ]
   }
  ],
  "VERTU": [
@@ -3754,6 +3841,41 @@
      "t": "Endeks24: DSTKF'ye brüt takas, VERUS ve VERTU'ya kredili işlem yasağı geldi (5 Aralık 2026)",
      "te": "Endeks24: gross settlement for DSTKF, margin-trading ban for VERUS and VERTU (5 December 2026)",
      "u": "https://www.endeks24.com/dstkf-ye-brut-takas-verus-ve-vertu-ya-kredili-islem-yasagi-geldi",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "k": "trustee",
+   "sev": "out",
+   "date": "2026-12-10",
+   "until": null,
+   "per": null,
+   "tr": "Verusatürk Girişim Sermayesi kayyım altındadır: TMSF'nin yönetim kayyımlığı, İstanbul 3. Asliye Ceza Mahkemesi'nin 4 ve 7 Aralık 2026 kararlarına dayanan 10 Aralık 2026 tarihli TMSF kararıyla denetim kayyımlığına çevrildi; TMSF'nin atadığı yönetim görevden alındı, 11 kişilik yeni kurul atandı. Tedbir Investco Holding soruşturması kapsamındadır.",
+   "en": "Verusatürk Girişim Sermayesi is under a trustee: TMSF's management trusteeship was converted to an audit trusteeship by a TMSF decision of 10 December 2026, based on rulings of the Istanbul 3rd Criminal Court of First Instance dated 4 and 7 December 2026; the TMSF-appointed management was dismissed and a new 11-member board appointed. The measure is part of the Investco Holding investigation.",
+   "sources": [
+    {
+     "t": "Endeks24: 6 borsa şirketinde yönetim kayyımı denetim kayyımına çevrildi (10 Aralık 2026; KAP bildirimleri 1710167 - 1710177)",
+     "te": "Endeks24: management trustee converted to audit trustee at six listed companies (10 December 2026; KAP disclosures 1710167 - 1710177)",
+     "u": "https://www.endeks24.com/6-borsa-sirketinde-yonetim-kayyimi-denetim-kayyimina-cevrildi",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsada işlem gören altı şirkette kayyım kararı değişti (10 Aralık 2026)",
+     "te": "Ekotürk: trustee decision changed at six listed companies (10 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsada-islem-goren-alti-sirkette-kayyim-karari-degisti",
+     "primary": false
+    },
+    {
+     "t": "Nefes: TMSF 6 şirkete birden denetim kayyumu atadı (11 Aralık 2026)",
+     "te": "Nefes: TMSF appoints audit trustee at six companies (11 December 2026)",
+     "u": "https://www.nefes.com.tr/tmsf-6-sirkete-birden-denetim-kayyumu-atadi-170279",
+     "primary": false
+    },
+    {
+     "t": "Borsatek: Verusaturk'a atanan yönetim kayyımı denetim kayyımına dönüştürüldü (KAP 1710177, 10 Aralık 2026)",
+     "te": "Borsatek: management trustee at Verusaturk converted to audit trustee (KAP 1710177, 10 December 2026)",
+     "u": "https://www.borsatek.com/verusaturka-atanan-yonetim-kayyimi-denetim-kayyimina-donusturuldu/",
      "primary": false
     }
    ]
@@ -3854,6 +3976,223 @@
      "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 11 Aralık 2026)",
      "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 11 December 2026)",
      "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "ARMGD": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-14",
+   "until": "2027-01-13",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Armada Gıda paylarında açığa satış ve kredili işlem yasağı uygulayacak; tedbir 14 Aralık 2026'da başlar, 13 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Armada Gıda shares will be under a short-selling and margin-trading ban; the measure starts on 14 December 2026 and runs until the end of the session on 13 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 5 hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul measures on 5 shares (11 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-5-hisseye-tedbir-karari-pazartesi-gunu-basliyor-g43862",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan beş hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measures on five shares (11 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-bes-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 12 Aralık 2026)",
+     "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 12 December 2026)",
+     "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "KNFRT": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-14",
+   "until": "2027-01-13",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Konfrut paylarında açığa satış ve kredili işlem yasağı uygulayacak; tedbir 14 Aralık 2026'da başlar, 13 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Konfrut shares will be under a short-selling and margin-trading ban; the measure starts on 14 December 2026 and runs until the end of the session on 13 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 5 hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul measures on 5 shares (11 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-5-hisseye-tedbir-karari-pazartesi-gunu-basliyor-g43862",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan beş hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measures on five shares (11 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-bes-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 12 Aralık 2026)",
+     "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 12 December 2026)",
+     "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "ETILR": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-14",
+   "until": "2027-01-13",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Etiler Gıda paylarında açığa satış ve kredili işlem yasağı uygulayacak; tedbir 14 Aralık 2026'da başlar, 13 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Etiler Gıda shares will be under a short-selling and margin-trading ban; the measure starts on 14 December 2026 and runs until the end of the session on 13 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 5 hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul measures on 5 shares (11 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-5-hisseye-tedbir-karari-pazartesi-gunu-basliyor-g43862",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan beş hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measures on five shares (11 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-bes-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 12 Aralık 2026)",
+     "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 12 December 2026)",
+     "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "EUKYO": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-14",
+   "until": "2027-01-13",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Euro Kapital Yatırım Ortaklığı paylarında emir paketi tedbiri uygulayacak; tedbir 14 Aralık 2026'da başlar, 13 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Euro Kapital Yatırım Ortaklığı shares will be under the order-package measure; the measure starts on 14 December 2026 and runs until the end of the session on 13 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan 5 hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul measures on 5 shares (11 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-5-hisseye-tedbir-karari-pazartesi-gunu-basliyor-g43862",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan beş hisseye tedbir kararı (11 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measures on five shares (11 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-bes-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 12 Aralık 2026)",
+     "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 12 December 2026)",
+     "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "INVES": [
+  {
+   "k": "trustee",
+   "sev": "out",
+   "date": "2026-12-10",
+   "until": null,
+   "per": null,
+   "tr": "Investco Holding kayyım altındadır: TMSF'nin yönetim kayyımlığı, İstanbul 3. Asliye Ceza Mahkemesi'nin 4 ve 7 Aralık 2026 kararlarına dayanan 10 Aralık 2026 tarihli TMSF kararıyla denetim kayyımlığına çevrildi; TMSF'nin atadığı yönetim görevden alındı, 11 kişilik yeni kurul atandı. Tedbir Investco Holding soruşturması kapsamındadır.",
+   "en": "Investco Holding is under a trustee: TMSF's management trusteeship was converted to an audit trusteeship by a TMSF decision of 10 December 2026, based on rulings of the Istanbul 3rd Criminal Court of First Instance dated 4 and 7 December 2026; the TMSF-appointed management was dismissed and a new 11-member board appointed. The measure is part of the Investco Holding investigation.",
+   "sources": [
+    {
+     "t": "Endeks24: 6 borsa şirketinde yönetim kayyımı denetim kayyımına çevrildi (10 Aralık 2026; KAP bildirimleri 1710167 - 1710177)",
+     "te": "Endeks24: management trustee converted to audit trustee at six listed companies (10 December 2026; KAP disclosures 1710167 - 1710177)",
+     "u": "https://www.endeks24.com/6-borsa-sirketinde-yonetim-kayyimi-denetim-kayyimina-cevrildi",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsada işlem gören altı şirkette kayyım kararı değişti (10 Aralık 2026)",
+     "te": "Ekotürk: trustee decision changed at six listed companies (10 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsada-islem-goren-alti-sirkette-kayyim-karari-degisti",
+     "primary": false
+    },
+    {
+     "t": "Nefes: TMSF 6 şirkete birden denetim kayyumu atadı (11 Aralık 2026)",
+     "te": "Nefes: TMSF appoints audit trustee at six companies (11 December 2026)",
+     "u": "https://www.nefes.com.tr/tmsf-6-sirkete-birden-denetim-kayyumu-atadi-170279",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "INTEK": [
+  {
+   "k": "trustee",
+   "sev": "out",
+   "date": "2026-12-10",
+   "until": null,
+   "per": null,
+   "tr": "İnnosa Teknoloji kayyım altındadır: TMSF'nin yönetim kayyımlığı, İstanbul 3. Asliye Ceza Mahkemesi'nin 4 ve 7 Aralık 2026 kararlarına dayanan 10 Aralık 2026 tarihli TMSF kararıyla denetim kayyımlığına çevrildi; TMSF'nin atadığı yönetim görevden alındı, 11 kişilik yeni kurul atandı. Tedbir Investco Holding soruşturması kapsamındadır.",
+   "en": "İnnosa Teknoloji is under a trustee: TMSF's management trusteeship was converted to an audit trusteeship by a TMSF decision of 10 December 2026, based on rulings of the Istanbul 3rd Criminal Court of First Instance dated 4 and 7 December 2026; the TMSF-appointed management was dismissed and a new 11-member board appointed. The measure is part of the Investco Holding investigation.",
+   "sources": [
+    {
+     "t": "Endeks24: 6 borsa şirketinde yönetim kayyımı denetim kayyımına çevrildi (10 Aralık 2026; KAP bildirimleri 1710167 - 1710177)",
+     "te": "Endeks24: management trustee converted to audit trustee at six listed companies (10 December 2026; KAP disclosures 1710167 - 1710177)",
+     "u": "https://www.endeks24.com/6-borsa-sirketinde-yonetim-kayyimi-denetim-kayyimina-cevrildi",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsada işlem gören altı şirkette kayyım kararı değişti (10 Aralık 2026)",
+     "te": "Ekotürk: trustee decision changed at six listed companies (10 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsada-islem-goren-alti-sirkette-kayyim-karari-degisti",
+     "primary": false
+    },
+    {
+     "t": "Nefes: TMSF 6 şirkete birden denetim kayyumu atadı (11 Aralık 2026)",
+     "te": "Nefes: TMSF appoints audit trustee at six companies (11 December 2026)",
+     "u": "https://www.nefes.com.tr/tmsf-6-sirkete-birden-denetim-kayyumu-atadi-170279",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "ACSEL": [
+  {
+   "k": "trustee",
+   "sev": "out",
+   "date": "2026-12-10",
+   "until": null,
+   "per": null,
+   "tr": "Acıselsan kayyım altındadır: TMSF'nin yönetim kayyımlığı, İstanbul 3. Asliye Ceza Mahkemesi'nin 4 ve 7 Aralık 2026 kararlarına dayanan 10 Aralık 2026 tarihli TMSF kararıyla denetim kayyımlığına çevrildi; TMSF'nin atadığı yönetim görevden alındı, 11 kişilik yeni kurul atandı. Tedbir Investco Holding soruşturması kapsamındadır.",
+   "en": "Acıselsan is under a trustee: TMSF's management trusteeship was converted to an audit trusteeship by a TMSF decision of 10 December 2026, based on rulings of the Istanbul 3rd Criminal Court of First Instance dated 4 and 7 December 2026; the TMSF-appointed management was dismissed and a new 11-member board appointed. The measure is part of the Investco Holding investigation.",
+   "sources": [
+    {
+     "t": "Endeks24: 6 borsa şirketinde yönetim kayyımı denetim kayyımına çevrildi (10 Aralık 2026; KAP bildirimleri 1710167 - 1710177)",
+     "te": "Endeks24: management trustee converted to audit trustee at six listed companies (10 December 2026; KAP disclosures 1710167 - 1710177)",
+     "u": "https://www.endeks24.com/6-borsa-sirketinde-yonetim-kayyimi-denetim-kayyimina-cevrildi",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsada işlem gören altı şirkette kayyım kararı değişti (10 Aralık 2026)",
+     "te": "Ekotürk: trustee decision changed at six listed companies (10 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsada-islem-goren-alti-sirkette-kayyim-karari-degisti",
+     "primary": false
+    },
+    {
+     "t": "Nefes: TMSF 6 şirkete birden denetim kayyumu atadı (11 Aralık 2026)",
+     "te": "Nefes: TMSF appoints audit trustee at six companies (11 December 2026)",
+     "u": "https://www.nefes.com.tr/tmsf-6-sirkete-birden-denetim-kayyumu-atadi-170279",
      "primary": false
     }
    ]
