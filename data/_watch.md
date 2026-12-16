@@ -257,3 +257,10 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Altı gündem araması yapıldı, dokuz sayfa okundu; yeni kayıt gerekmedi. Borsa İstanbul tedbirleri: CNBC-e (13 Aralık) ve Gazete Arena'nın 7 - 11 Aralık dökümündeki on iki tedbir ile Borsavegündem'in 9 Aralık haberi (AKFIS, AKENR, DMRGD) kayıtlarla uyuşuyor; 14 - 15 Aralık tarihli yeni bir tedbir kararı aramalarda çıkmadı. SPK: 2026/91 aramalarda çıkmadı (en yeni 2026/90, 10 Aralık). Kayyum ve Yakın İzleme Pazarı: çıkan haberler eski ve kayıtlı (ALVES, KONTR). Yeni pay alım teklifi kararı yok.
 - POLHO: 11 Aralık tarihli günlük pay alım bildirimi (Foreks/KAP) görüldü; sayfa metninde adet ve tutar yok, ek dosya okunmadı. Kayıt değişmedi (`pending`, 27,53 TL); teklif 22 Aralık'ta bitiyor, 9 Aralık notundaki karar noktası Alper'i bekliyor.
 - Faiz: değişmedi (10 yıllık kayıt 23 Kasım tarihli; 23 Aralık'a kadar yenilenmeli).
+
+## 16 Aralık 2026 (çarşamba)
+
+- Veri güncel (toplama 12 Aralık 03:28, fiyat 11 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Altı gündem araması yapıldı, dokuz sayfa okundu; yeni kayıt gerekmedi. Borsa İstanbul tedbirleri: CNBC-e ve Hisse.net'in 13 Aralık dökümündeki on iki tedbir (7 - 11 Aralık haftası) ile Borsa Gündem'in 27 Kasım haberi (LIDER, TMPOL, OZATD, MANAS, ALKLC, TEHOL) kayıtlarla karşılaştırıldı; 14 - 16 Aralık tarihli yeni bir tedbir kararı aramalarda çıkmadı. SPK: 2026 bülten listesinin 15 Aralık sabahki kopyasında en yeni bülten 2026/90 (10 Aralık); 2026/91 görünmüyor. Kayyum ve Yakın İzleme Pazarı: çıkan haberler eski ve kayıtlı (SMRVA; TUCLK, PRZMA, SEKUR). Yeni pay alım teklifi kararı yok.
+- POLHO: yeni belge okunmadı; kayıt değişmedi (`pending`, 27,53 TL). Teklif 22 Aralık'ta bitiyor, 9 Aralık notundaki karar noktası Alper'i bekliyor.
+- Faiz: değişmedi (10 yıllık kayıt 23 Kasım tarihli; 23 Aralık'a kadar yenilenmeli).
