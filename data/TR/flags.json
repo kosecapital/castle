@@ -3482,6 +3482,29 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-15",
+   "until": null,
+   "per": null,
+   "tr": "SPK 15 Aralık 2026 tarihli 2026/91 sayılı bülteninde Girişim Elektrik'e 5.565.516,37 TL idari para cezası verdi: şirket, bağlayıcı ve sonuçlanmış bir anlaşma yokken bir enerji şirketiyle anlaşma olduğunu özel durum açıklamasıyla duyurmuştu. Bülten doğrudan okunmadı; tutar iki haberde aynı.",
+   "en": "In its bulletin 2026/91 of 15 December 2026 the CMB fined Girişim Elektrik TL 5,565,516.37: the company had announced an agreement with an energy company in a material disclosure when no binding, concluded agreement existed. The bulletin itself was not read; two reports give the same amount.",
+   "sources": [
+    {
+     "t": "Para Ajansı: SPK bülteni: Alnus Yatırım'a 13,3 milyon TL ceza, KGYO paylarında 6 aylık işlem yasağı (SPK bülteni 2026/91 özeti, 16 Aralık 2026)",
+     "te": "Para Ajansı: CMB bulletin: TL 13.3 million fine for Alnus Yatırım, 6-month trading ban over KGYO shares (summary of CMB bulletin 2026/91, 16 December 2026)",
+     "u": "https://paraajansi.com.tr/gundem/spk-bulteni-alnus-yatirima-133-milyon-tl-ceza-kgyo-paylarinda-6-aylik-islem-yasagi-22232660h",
+     "primary": false
+    },
+    {
+     "t": "Bölge Gündemi: SPK yayımladığı bültenle 33,7 milyon TL idari para cezası verdi (16 Aralık 2026)",
+     "te": "Bölge Gündemi: CMB imposes TL 33.7 million in administrative fines in its bulletin (16 December 2026)",
+     "u": "https://www.bolgegundemi.com/ekonomi/spk-yayimladigi-bultenle-337-milyon-tl-idari-para-cezasi-verdi-260290.html",
+     "primary": false
+    }
+   ]
   }
  ],
  "ESEN": [
@@ -4227,6 +4250,194 @@
      "t": "Nefes: TMSF 6 şirkete birden denetim kayyumu atadı (11 Aralık 2026)",
      "te": "Nefes: TMSF appoints audit trustee at six companies (11 December 2026)",
      "u": "https://www.nefes.com.tr/tmsf-6-sirkete-birden-denetim-kayyumu-atadi-170279",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "HEDEF": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-16",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Hedef Holding paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 16 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Hedef Holding shares are under a short-selling and margin-trading ban; the measure started on 16 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı (15 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul announces short-selling and margin-trading ban on 4 shares (15 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbul-duyurdu-4-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44105",
+     "primary": false
+    },
+    {
+     "t": "Hisse.net: Borsada 4 hisseye birden yasak geldi (15 Aralık 2026)",
+     "te": "Hisse.net: four shares restricted at once (15 December 2026)",
+     "u": "https://www.hisse.net/haber/borsada-4-hisseye-birden-yasak-geldi-yarin-basliyor-112003",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "CEMZY": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-16",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Cem Zeytin paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 16 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Cem Zeytin shares are under a short-selling and margin-trading ban; the measure started on 16 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı (15 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul announces short-selling and margin-trading ban on 4 shares (15 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbul-duyurdu-4-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44105",
+     "primary": false
+    },
+    {
+     "t": "Hisse.net: Borsada 4 hisseye birden yasak geldi (15 Aralık 2026)",
+     "te": "Hisse.net: four shares restricted at once (15 December 2026)",
+     "u": "https://www.hisse.net/haber/borsada-4-hisseye-birden-yasak-geldi-yarin-basliyor-112003",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "IMASM": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-16",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında İmaş Makina paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 16 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, İmaş Makina shares are under a short-selling and margin-trading ban; the measure started on 16 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı (15 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul announces short-selling and margin-trading ban on 4 shares (15 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbul-duyurdu-4-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44105",
+     "primary": false
+    },
+    {
+     "t": "Hisse.net: Borsada 4 hisseye birden yasak geldi (15 Aralık 2026)",
+     "te": "Hisse.net: four shares restricted at once (15 December 2026)",
+     "u": "https://www.hisse.net/haber/borsada-4-hisseye-birden-yasak-geldi-yarin-basliyor-112003",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "FRIGO": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-16",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Frigo-Pak Gıda paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 16 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Frigo-Pak Gıda shares are under a short-selling and margin-trading ban; the measure started on 16 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul duyurdu: 4 hisseye açığa satış ve kredili işlem yasağı (15 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul announces short-selling and margin-trading ban on 4 shares (15 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbul-duyurdu-4-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44105",
+     "primary": false
+    },
+    {
+     "t": "Hisse.net: Borsada 4 hisseye birden yasak geldi (15 Aralık 2026)",
+     "te": "Hisse.net: four shares restricted at once (15 December 2026)",
+     "u": "https://www.hisse.net/haber/borsada-4-hisseye-birden-yasak-geldi-yarin-basliyor-112003",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "ENDAE": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-17",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Enda Enerji Holding paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 17 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Enda Enerji Holding shares are under a short-selling and margin-trading ban; the measure started on 17 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan iki hisseye açığa satış ve kredili işlem yasağı (16 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul bans short selling and margin trading in two shares (16 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "EFOR": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-17",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Efor Yatırım paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 17 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Efor Yatırım shares are under a short-selling and margin-trading ban; the measure started on 17 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan iki hisseye açığa satış ve kredili işlem yasağı (16 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul bans short selling and margin trading in two shares (16 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "EUREN": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-15",
+   "until": null,
+   "per": null,
+   "tr": "SPK 15 Aralık 2026 tarihli 2026/91 sayılı bülteninde Europen Endüstri'ye üç kalemde toplam 1.232.557,35 TL idari para cezası verdi: güneş enerjisi santrali için 2024'ün ilk çeyreğinde yeni açıklama yapılmaması, güneş camı açıklamalarının açık ve eksiksiz olmaması, 12 Ağustos 2024 tarihli geleceğe yönelik değerlendirmenin yönetim kurulu kararına bağlanmaması. Bülten doğrudan okunmadı; tutar iki haberde aynı.",
+   "en": "In its bulletin 2026/91 of 15 December 2026 the CMB fined Europen Endüstri TL 1,232,557.35 in three items: no new disclosure on a solar plant in the first quarter of 2024, solar-glass disclosures that were not clear and complete, and a forward-looking statement of 12 August 2024 not tied to a board decision. The bulletin itself was not read; two reports give the same amount.",
+   "sources": [
+    {
+     "t": "Para Ajansı: SPK bülteni: Alnus Yatırım'a 13,3 milyon TL ceza, KGYO paylarında 6 aylık işlem yasağı (SPK bülteni 2026/91 özeti, 16 Aralık 2026)",
+     "te": "Para Ajansı: CMB bulletin: TL 13.3 million fine for Alnus Yatırım, 6-month trading ban over KGYO shares (summary of CMB bulletin 2026/91, 16 December 2026)",
+     "u": "https://paraajansi.com.tr/gundem/spk-bulteni-alnus-yatirima-133-milyon-tl-ceza-kgyo-paylarinda-6-aylik-islem-yasagi-22232660h",
+     "primary": false
+    },
+    {
+     "t": "Bölge Gündemi: SPK yayımladığı bültenle 33,7 milyon TL idari para cezası verdi (16 Aralık 2026)",
+     "te": "Bölge Gündemi: CMB imposes TL 33.7 million in administrative fines in its bulletin (16 December 2026)",
+     "u": "https://www.bolgegundemi.com/ekonomi/spk-yayimladigi-bultenle-337-milyon-tl-idari-para-cezasi-verdi-260290.html",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "ONCSM": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-15",
+   "until": null,
+   "per": null,
+   "tr": "SPK 15 Aralık 2026 tarihli 2026/91 sayılı bülteninde Oncosem'e 354.803,96 TL idari para cezası verdi: 17 Ekim 2025'te boşalan yatırımcı ilişkileri yöneticiliğine 30 gün içinde atama yapılmadı. Bülten doğrudan okunmadı; tutar iki haberde aynı.",
+   "en": "In its bulletin 2026/91 of 15 December 2026 the CMB fined Oncosem TL 354,803.96: the investor relations manager post that fell vacant on 17 October 2025 was not filled within 30 days. The bulletin itself was not read; two reports give the same amount.",
+   "sources": [
+    {
+     "t": "Para Ajansı: SPK bülteni: Alnus Yatırım'a 13,3 milyon TL ceza, KGYO paylarında 6 aylık işlem yasağı (SPK bülteni 2026/91 özeti, 16 Aralık 2026)",
+     "te": "Para Ajansı: CMB bulletin: TL 13.3 million fine for Alnus Yatırım, 6-month trading ban over KGYO shares (summary of CMB bulletin 2026/91, 16 December 2026)",
+     "u": "https://paraajansi.com.tr/gundem/spk-bulteni-alnus-yatirima-133-milyon-tl-ceza-kgyo-paylarinda-6-aylik-islem-yasagi-22232660h",
+     "primary": false
+    },
+    {
+     "t": "Bölge Gündemi: SPK yayımladığı bültenle 33,7 milyon TL idari para cezası verdi (16 Aralık 2026)",
+     "te": "Bölge Gündemi: CMB imposes TL 33.7 million in administrative fines in its bulletin (16 December 2026)",
+     "u": "https://www.bolgegundemi.com/ekonomi/spk-yayimladigi-bultenle-337-milyon-tl-idari-para-cezasi-verdi-260290.html",
      "primary": false
     }
    ]
