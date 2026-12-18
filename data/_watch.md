@@ -274,3 +274,11 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Kayyum ve Yakın İzleme Pazarı: çıkan haberler eski ve kayıtlı (KONTR, ALVES). Yeni pay alım teklifi kararı yok; 2026/91 haberlerinde pay alım teklifi, birleşme ya da kottan çıkma kararı geçmiyor.
 - POLHO: 14 Aralık tarihli günlük pay toplama bildirimi aramada göründü, okunmadı; kayıt değişmedi (`pending`, 27,53 TL). Teklif 22 Aralık'ta bitiyor, 9 Aralık notundaki karar noktası Alper'i bekliyor.
 - Faiz: değişmedi (10 yıllık kayıt 23 Kasım tarihli; 23 Aralık'a kadar yenilenmeli).
+
+## 18 Aralık 2026 (cuma)
+
+- Veri güncel (toplama 12 Aralık 03:28, fiyat 11 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Dokuz gündem araması yapıldı, on dört sayfa okundu; yeni kayıt gerekmedi. Borsa İstanbul tedbirleri: çıkan en yeni haber 15 Aralık tarihli (HEDEF, CEMZY, IMASM, FRIGO; CNBC-e ve Hisse.net, kayıtlı). Hisse.net'in "Borsada 3 hisseye tedbir kararı" başlıklı, tarihi görünmeyen daha yeni bir haberi (112414) açılamadı; aynı başlıkla çıkan öbür sayfalar eski ve kayıtlı (9 Aralık: AKFIS, AKENR, DMRGD; 19 Kasım: KLSYN, BIGEN, DSTKF). Bu haber yarın yeniden aranmalı.
+- SPK: 2026 bülten listesinin 17 Aralık sabahki kopyasında en yeni bülten 2026/91 (16 Aralık); 2026/92 görünmüyor. Kayyum ve Yakın İzleme Pazarı: çıkan haberler eski ve kayıtlı (BRKVY; TUCLK, PRZMA, SEKUR). Yeni pay alım teklifi kararı yok.
+- POLHO: KAP bildirimi 1710710 (11 Aralık 2026, günlük pay toplama) okundu. Koşullar kayıttakiyle aynı: 27,53 TL, 9 - 22 Aralık 2026 saat 15.30, ödeme teslimi izleyen ilk iş günü. Borsa dışı teslim alınan paylar: 9 Aralık 42.827.367,55; 10 Aralık 31.586.344,81; 11 Aralık 12.080.650,69 TL nominal. Kayıt değişmedi (`pending`); teklif 22 Aralık'ta bitiyor, 9 Aralık notundaki karar noktası Alper'i bekliyor.
+- Faiz: değişmedi (10 yıllık kayıt 23 Kasım tarihli; 23 Aralık'a kadar yenilenmeli).
