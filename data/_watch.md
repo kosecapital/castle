@@ -282,3 +282,12 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - SPK: 2026 bülten listesinin 17 Aralık sabahki kopyasında en yeni bülten 2026/91 (16 Aralık); 2026/92 görünmüyor. Kayyum ve Yakın İzleme Pazarı: çıkan haberler eski ve kayıtlı (BRKVY; TUCLK, PRZMA, SEKUR). Yeni pay alım teklifi kararı yok.
 - POLHO: KAP bildirimi 1710710 (11 Aralık 2026, günlük pay toplama) okundu. Koşullar kayıttakiyle aynı: 27,53 TL, 9 - 22 Aralık 2026 saat 15.30, ödeme teslimi izleyen ilk iş günü. Borsa dışı teslim alınan paylar: 9 Aralık 42.827.367,55; 10 Aralık 31.586.344,81; 11 Aralık 12.080.650,69 TL nominal. Kayıt değişmedi (`pending`); teklif 22 Aralık'ta bitiyor, 9 Aralık notundaki karar noktası Alper'i bekliyor.
 - Faiz: değişmedi (10 yıllık kayıt 23 Kasım tarihli; 23 Aralık'a kadar yenilenmeli).
+
+## 19 Aralık 2026 (cumartesi)
+
+- Veri: cumartesi toplaması bu çalıştırma sırasında (07.45 - 08.00 İstanbul) depoya gelmemişti; son veri 12 Aralık 03:28 (fiyat 11 Aralık). Önceki üç cumartesi veri 05.55 - 06.30 arasında gelmişti. Okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Sekiz gündem araması yapıldı, on dört sayfa okundu. Borsa İstanbul tedbirleri (yeni, dört kayıt; tek kaynak TCLira, 18 Aralık): USHOL, IZENR, EGEGY açığa satış ve kredili işlem yasağı, DGNMO brüt takas (önceki yasak sürüyor); hepsi 18 Aralık - 15 Ocak 2027. Haber USHOL'ü "Us Yatırım Holding" diye anıyor, evrende adı "Marka Yatırım Holding"; kayıt metninde yalnız kod kullanıldı. Dünkü notta açılamayan Hisse.net haberi (112414) büyük olasılıkla bu karardır; ikinci kaynak yarın aranmalı.
+- ENDAE ve EFOR kayıtlarına ikinci kaynak eklendi (CNBC-e, 16 Aralık; tarihler aynı: 17 Aralık - 15 Ocak 2027).
+- SPK: 2026 bülten listesinin 18 Aralık sabahki kopyasında en yeni bülten 2026/91 (16 Aralık); 2026/92 görünmüyor. Kayyum ve Yakın İzleme Pazarı: çıkan haberler eski ve kayıtlı (BRKVY, SMRVA; Ak Faktoring borsada değil). Yeni pay alım teklifi kararı yok.
+- POLHO: KAP bildirimi 1711987 (15 Aralık 2026, günlük pay toplama) okundu. Koşullar aynı: 27,53 TL, 9 - 22 Aralık 2026 saat 15.30, baz tarih 8 Temmuz 2026. Borsa dışı teslim alınan paylar: 14 Aralık 6.302.324,55; 15 Aralık 3.784.228,68 TL nominal. Kayıt değişmedi (`pending`); teklif salı günü (22 Aralık) bitiyor, 9 Aralık notundaki karar noktası Alper'i bekliyor.
+- Faiz: değişmedi (10 yıllık kayıt 23 Kasım tarihli; 23 Aralık'a kadar yenilenmeli).

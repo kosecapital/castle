@@ -3605,6 +3605,23 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-18",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Doğanlar Mobilya paylarında brüt takas uyguluyor; tedbir 18 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer. Açığa satış ve kredili işlem yasağı da sürüyor.",
+   "en": "Under Borsa Istanbul's VBTS, Doğanlar Mobilya shares are under gross settlement; the measure started on 18 December 2026 and runs until the end of the session on 15 January 2027. The short-selling and margin-trading ban also continues.",
+   "sources": [
+    {
+     "t": "TCLira: Borsa İstanbul'dan dört hisseye tedbir kararı (18 Aralık 2026)",
+     "te": "TCLira: Borsa Istanbul measures on four shares (18 December 2026)",
+     "u": "https://tclira.com/borsa-istanbuldan-dort-hisseye-tedbir-karari/",
+     "primary": false
+    }
+   ]
   }
  ],
  "BAHKM": [
@@ -4370,6 +4387,12 @@
      "te": "Ekotürk: Borsa Istanbul bans short selling and margin trading in two shares (16 December 2026)",
      "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi",
      "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'da iki hisseye açığa satış ve kredili işlem yasağı (16 Aralık 2026)",
+     "te": "CNBC-e: short-selling and margin-trading ban on two shares at Borsa Istanbul (16 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbulda-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44205",
+     "primary": false
     }
    ]
   }
@@ -4388,6 +4411,12 @@
      "t": "Ekotürk: Borsa İstanbul'dan iki hisseye açığa satış ve kredili işlem yasağı (16 Aralık 2026)",
      "te": "Ekotürk: Borsa Istanbul bans short selling and margin trading in two shares (16 December 2026)",
      "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'da iki hisseye açığa satış ve kredili işlem yasağı (16 Aralık 2026)",
+     "te": "CNBC-e: short-selling and margin-trading ban on two shares at Borsa Istanbul (16 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbulda-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44205",
      "primary": false
     }
    ]
@@ -4438,6 +4467,63 @@
      "t": "Bölge Gündemi: SPK yayımladığı bültenle 33,7 milyon TL idari para cezası verdi (16 Aralık 2026)",
      "te": "Bölge Gündemi: CMB imposes TL 33.7 million in administrative fines in its bulletin (16 December 2026)",
      "u": "https://www.bolgegundemi.com/ekonomi/spk-yayimladigi-bultenle-337-milyon-tl-idari-para-cezasi-verdi-260290.html",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "USHOL": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-18",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında USHOL paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 18 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, USHOL shares are under a short-selling and margin-trading ban; the measure started on 18 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "TCLira: Borsa İstanbul'dan dört hisseye tedbir kararı (18 Aralık 2026)",
+     "te": "TCLira: Borsa Istanbul measures on four shares (18 December 2026)",
+     "u": "https://tclira.com/borsa-istanbuldan-dort-hisseye-tedbir-karari/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "IZENR": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-18",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında İzdemir Enerji paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 18 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, İzdemir Enerji shares are under a short-selling and margin-trading ban; the measure started on 18 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "TCLira: Borsa İstanbul'dan dört hisseye tedbir kararı (18 Aralık 2026)",
+     "te": "TCLira: Borsa Istanbul measures on four shares (18 December 2026)",
+     "u": "https://tclira.com/borsa-istanbuldan-dort-hisseye-tedbir-karari/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "EGEGY": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-18",
+   "until": "2027-01-15",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Egeyapı Avrupa GYO paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 18 Aralık 2026'da başladı, 15 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Egeyapı Avrupa GYO shares are under a short-selling and margin-trading ban; the measure started on 18 December 2026 and runs until the end of the session on 15 January 2027.",
+   "sources": [
+    {
+     "t": "TCLira: Borsa İstanbul'dan dört hisseye tedbir kararı (18 Aralık 2026)",
+     "te": "TCLira: Borsa Istanbul measures on four shares (18 December 2026)",
+     "u": "https://tclira.com/borsa-istanbuldan-dort-hisseye-tedbir-karari/",
      "primary": false
     }
    ]
