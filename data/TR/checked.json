@@ -266,10 +266,10 @@
   "note": "Private placement capital increase raised TL 6.27bn in 2026 (borsatek)."
  },
  "MAVI": {
-  "date": "2026-11-24",
-  "per": "6/2026",
-  "tr": "İlk yarı kârı faaliyetlerden; tek seferlik kalem, SPK ya da borsa tedbiri bulunmadı; şirket pay geri alımı yapıyor.",
-  "en": "First-half profit is operating; no one-off item, SPK or exchange measure found; the company is buying back shares."
+  "date": "2026-12-20",
+  "per": "9/2026",
+  "tr": "31 Ekim 2026'da biten 9 ayda net dönem kârı 1.488,5 milyon TL, esas faaliyet kârı 4.471,8 milyon TL (ara dönem, bağımsız denetimden geçmemiş); kâr faaliyetlerden, tek seferlik kazanç yok; SPK ya da borsa tedbiri bulunmadı; pay geri alımı sürüyor.",
+  "en": "In the 9 months to 31 October 2026 net profit was TL 1,488.5 million against operating profit of TL 4,471.8 million (interim, unaudited); profit is operating, no one-off gain; no SPK or exchange measure found; the share buyback continues."
  },
  "QUICK": {
   "date": "2026-11-24",
@@ -985,5 +985,19 @@
   "tr": "Dokuz aylık net kâr 302 milyon TL, esas faaliyet kârı 481 milyon TL'nin altında; tek seferlik kazanç görülmedi. Son üç ayın KAP bildirimlerinde denetçi, süreklilik, SPK yaptırımı, kayyum ya da borsa tedbiri kaydı yok; yalnız devre kesici, pay geri alımı ve ortak alımı bildirimleri var.",
   "en": "Nine-month net profit of 302 million TL is below operating profit of 481 million TL; no one-off gain seen. KAP disclosures of the last three months show no auditor, going-concern, CMB sanction, trustee or exchange-measure item; only circuit-breaker, buyback and shareholder-purchase notices.",
   "note": "Kaynak: Borsatek 9 Kasım 2026 (KAP 1695491 özeti), borsacoo bildirim listesi (185 bildirimin son 25'i; 20 Ekim 2026 öncesi okunmadı), Midas. Dolaylı hâkim ortak Mehmet Çeker 10 Kasım 2026'da 2,54 TL'den 106,9 milyon pay aldı, payı %1,95'ten %9,08'e çıktı. JCR Avrasya 29 Eylül 2026'da uzun vadeli ulusal notu BBB+'dan BBB-'ye indirdi. Üç 'SPK işlem yasağı nedeniyle pay duyurusu' MKK'nın çok şirketli genel duyurusu. Dokuz aylık yatırım geliri, parasal kazanç ve vergi dökümü ile denetçi görüşü okunamadı."
+ },
+ "ARMGD": {
+  "date": "2026-12-20",
+  "per": "9/2026",
+  "tr": "9 ay 2026 hasılatı 12,24 milyar TL, FAVÖK 2,16 milyar TL, net kâr 1,58 milyar TL (şirket açıklaması, haber özetlerinden); tek seferlik kazanç ya da SPK yaptırımı bulunmadı; borsa tedbiri ayrıca kayıtlı.",
+  "en": "9M 2026 revenue TL 12.24 billion, EBITDA TL 2.16 billion, net profit TL 1.58 billion (company statement, from press summaries); no one-off gain or SPK sanction found; the exchange measure is recorded separately.",
+  "note": "Read from press summaries of the company release; the KAP financial statements and notes were not opened."
+ },
+ "SEGYO": {
+  "date": "2026-12-20",
+  "per": "9/2026",
+  "tr": "KAP'taki 9 ay 2026 konsolide tablolar okundu (bildirim 1692570): ana ortaklık zararı 717 milyon TL; zararın büyük bölümü stok değer düşüklüğü (392 milyon TL) ve yatırım amaçlı gayrimenkul değer kaybı (332 milyon TL); özsermaye 7.362 milyon TL, toplam yükümlülük 927 milyon TL; kayyum, yaptırım ya da işlem durdurma bulunmadı.",
+  "en": "The 9M 2026 consolidated statements on KAP were read (disclosure 1692570): loss attributable to the parent TL 717 million, mostly inventory impairment (TL 392 million) and investment property fair-value loss (TL 332 million); equity TL 7,362 million against total liabilities of TL 927 million; no trustee, sanction or trading halt found.",
+  "note": "Statement tables only; footnotes and any review report were not in the extracted text."
  }
 }
