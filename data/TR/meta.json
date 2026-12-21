@@ -95,10 +95,10 @@
   ]
  },
  "rates": {
-  "y10": 36.11,
-  "y10_date": "2026-11-23",
-  "y10_src": "Bloomberg HT, TR 10 yıllık tahvil sayfası (23.11.2026 09:30, 15 dk gecikmeli; gün içi değer). Karşılaştırma: 19.11.2026 kapanışı %36,62 (Endeks24), 18.11.2026 %36,74 (YatırımX).",
-  "y10_url": "https://www.bloomberght.com/tahvil/tr-10-yillik-tahvil",
+  "y10": 37.58,
+  "y10_date": "2026-12-18",
+  "y10_src": "Bizim Menkul günlük raporu, 18 Aralık 2026 (Hibya haberi, 18.12.2026 10:33): 10 yıllık tahvil faizi 11 baz puan düşüşle %37,58; rapor değerin saatini yazmıyor. Karşılaştırma: Bloomberg HT faiz-bono sayfası %37,58 ve Doviz.com %37,58 (tarihsiz, 20 Aralık sabahki kopyalar). Önceki kayıt: %36,11 (23.11.2026).",
+  "y10_url": "https://hibya.com/bist-100-yuzde-172-yukselisle-10-bin-891-puandan-kapandi-1128903",
   "policy": 36.0,
   "policy_src": "TCMB Para Politikası Kurulu 10 Aralık 2026 kararı: bir hafta vadeli repo %36'da sabit tutuldu (gecelik borç verme %39, borçlanma %34,5); Anadolu Ajansı haberi (GZT), TCMB duyurusu doğrudan açılmadı. Önceki değişiklik: 22 Ekim 2026, %37'den %36'ya (TCMB duyurusu 2026-45).",
   "policy_url": "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108",

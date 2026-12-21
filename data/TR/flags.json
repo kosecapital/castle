@@ -4552,5 +4552,55 @@
     }
    ]
   }
+ ],
+ "MERKO": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-21",
+   "until": "2027-01-20",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Merko Gıda paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 21 Aralık 2026'da başladı, 20 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Merko Gıda shares are under a short-selling and margin-trading ban; the measure started on 21 December 2026 and runs until the end of the session on 20 January 2027.",
+   "sources": [
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan iki hisseye tedbir kararı (18 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measures on two shares (18 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-iki-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "Paratic: MERKO ve AVGYO hisseleri için tedbir kararı alındı (18 Aralık 2026)",
+     "te": "Paratic: Measures on MERKO and AVGYO shares (18 December 2026)",
+     "u": "https://paratic.com/merko-ve-avgyo-hisseleri-icin-tedbir-karari-alindi/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "AVGYO": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-21",
+   "until": "2027-01-20",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Avrasya GYO paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 21 Aralık 2026'da başladı, 20 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Avrasya GYO shares are under a short-selling and margin-trading ban; the measure started on 21 December 2026 and runs until the end of the session on 20 January 2027.",
+   "sources": [
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan iki hisseye tedbir kararı (18 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measures on two shares (18 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-iki-hisseye-tedbir-karari",
+     "primary": false
+    },
+    {
+     "t": "Paratic: MERKO ve AVGYO hisseleri için tedbir kararı alındı (18 Aralık 2026)",
+     "te": "Paratic: Measures on MERKO and AVGYO shares (18 December 2026)",
+     "u": "https://paratic.com/merko-ve-avgyo-hisseleri-icin-tedbir-karari-alindi/",
+     "primary": false
+    }
+   ]
+  }
  ]
 }
