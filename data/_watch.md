@@ -311,3 +311,13 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - Kayyum: çıkan haberler eski ve kayıtlı (10 Aralık: VERUS, VERTU, PAMEL, INVES, INTEK, ACSEL'de yönetim kayyumu denetim kayyumuna döndü; Dünya Varlık ve Alnus Yatırım evrende değil). "Borsa İstanbul'da bir şirkete daha kayyum atandı" başlıklı Collector haberi (1030296867) açılamadı, tarihi ve şirketi bilinmiyor; yarın yeniden aranmalı.
 - SPK: 16 Aralık'tan sonra yeni bülten görülmedi (2026/92 aramada çıkmadı). EGEGY işlemleri için üç kişiye işlem yasağı 10 Aralık bültenindendir, 10 Aralık notunda işlendi. Yeni pay alım teklifi kararı yok; öbür `pending` kayıtlar değişmedi.
 - POLHO: Finans Hattı'nın 16 ve 17 Aralık haberleri okundu; koşullar aynı (27,53 TL, 9 - 22 Aralık 2026 saat 15.30). 17 Aralık haberindeki toplam (42,8 milyon TL nominal) ilk günün tutarıyla aynı ve önceki KAP bildirimleriyle tutmuyor; kullanılmadı. Teklif yarın (22 Aralık) bitiyor; sonuç bildirimi çıkınca kayıt `done` yapılmalı. 9 Aralık notundaki karar noktası Alper'i bekliyor.
+
+## 22 Aralık 2026 (salı)
+
+- Veri güncel (toplama 19 Aralık 07:45, fiyat 18 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Altı gündem araması yapıldı, on üç sayfa okundu. Borsa İstanbul tedbirleri (yeni, dört kayıt; 21 Aralık kararı): ARMGD, DMRGD, SELEC brüt takas (önceki açığa satış ve kredili işlem yasağı bu süre boyunca sürüyor); KRONT açığa satış ve kredili işlem yasağı; hepsi 22 Aralık 2026 - 21 Ocak 2027 seans sonu. Kaynaklar: CNBC-e (21 Aralık 21.33; yalnız üç brüt takas), Borsamatik (21 Aralık 19.07; dördü), Rota Borsa (21 Aralık 18.35; KRONT). Tarihler üç kaynakta aynı.
+- KLSYN ve GUNDG: Borsa Gündem (21 Aralık) VBTS süresinin 18 Aralık seans sonunda dolduğunu yazıyor; KLSYN kaydı zaten 18 Aralık'ta bitiyordu, GUNDG Yakın İzleme Pazarı'nda kalıyor. Kayıt değişmedi.
+- Kayyum: dünkü Collector haberi (1030296867) yine açılamadı (sayfa hata veriyor). Aynı başlıkla çıkan Rota Borsa haberleri eski ve kayıtlı (27 Kasım: BRKVY; 4 Kasım: PEKGY). Yeni kayyum haberi görülmedi.
+- SPK: 16 Aralık'tan sonra yeni bülten görülmedi (Finans Hattı'nın bülten sayfasında en yeni haber 16 Aralık bülteni; SPK'nın X paylaşımı açılamadı). Yeni pay alım teklifi kararı yok; öbür `pending` kayıtlar değişmedi.
+- POLHO: Finans Hattı'nın 17 ve 18 Aralık haberleri okundu; koşullar aynı (27,53 TL, 9 - 22 Aralık 2026). Haberlerdeki toplam (42,8 milyon TL nominal) yine yalnız ilk günün tutarı, kullanılmadı. Teklif bugün 15.30'da bitiyor; sonuç bildirimi henüz yok, kayıt `pending` kaldı. Sonuç çıkınca `done` yapılmalı. 9 Aralık notundaki karar noktası Alper'i bekliyor.
+- Faiz: değişmedi (10 yıllık %37,58, 21 Aralık'ta yazıldı).

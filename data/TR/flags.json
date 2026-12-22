@@ -898,6 +898,29 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-22",
+   "until": "2027-01-21",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Selçuk Ecza Deposu paylarında brüt takas uyguluyor; tedbir 22 Aralık 2026'da başladı, 21 Ocak 2027 seans sonuna kadar sürer. Açığa satış ve kredili işlem yasağı da bu süre boyunca sürüyor.",
+   "en": "Under Borsa Istanbul's VBTS, Selçuk Ecza Deposu shares are under gross settlement; the measure started on 22 December 2026 and runs until the end of the session on 21 January 2027. The short-selling and margin-trading ban also continues over this period.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsada üç hisseye yeni tedbir, 21 Ocak'a kadar uygulanacak (21 Aralık 2026)",
+     "te": "CNBC-e: new measure on three shares, in force until 21 January (21 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsada-uc-hisseye-yeni-tedbir-21-ocaka-kadar-uygulanacak-h44540",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul'dan 4 hisseye tedbir kararı (21 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul measures on 4 shares (21 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbuldan-4-hisseye-tedbir-karari-21-aralik-2026-haber-182333",
+     "primary": false
+    }
+   ]
   }
  ],
  "TMPOL": [
@@ -4034,6 +4057,29 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-22",
+   "until": "2027-01-21",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında DMR Unlu Mamuller paylarında brüt takas uyguluyor; tedbir 22 Aralık 2026'da başladı, 21 Ocak 2027 seans sonuna kadar sürer. Açığa satış ve kredili işlem yasağı da bu süre boyunca sürüyor.",
+   "en": "Under Borsa Istanbul's VBTS, DMR Unlu Mamuller shares are under gross settlement; the measure started on 22 December 2026 and runs until the end of the session on 21 January 2027. The short-selling and margin-trading ban also continues over this period.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsada üç hisseye yeni tedbir, 21 Ocak'a kadar uygulanacak (21 Aralık 2026)",
+     "te": "CNBC-e: new measure on three shares, in force until 21 January (21 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsada-uc-hisseye-yeni-tedbir-21-ocaka-kadar-uygulanacak-h44540",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul'dan 4 hisseye tedbir kararı (21 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul measures on 4 shares (21 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbuldan-4-hisseye-tedbir-karari-21-aralik-2026-haber-182333",
+     "primary": false
+    }
+   ]
   }
  ],
  "FZLGY": [
@@ -4087,6 +4133,29 @@
      "t": "Yatirimci.ai: tedbirli hisseler listesi (Borsa İstanbul verisi, son güncelleme 12 Aralık 2026)",
      "te": "Yatirimci.ai: list of shares under measures (Borsa Istanbul data, last updated 12 December 2026)",
      "u": "https://yatirimci.ai/tedbirli-hisseler",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-22",
+   "until": "2027-01-21",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Armada Gıda paylarında brüt takas uyguluyor; tedbir 22 Aralık 2026'da başladı, 21 Ocak 2027 seans sonuna kadar sürer. Açığa satış ve kredili işlem yasağı da bu süre boyunca sürüyor.",
+   "en": "Under Borsa Istanbul's VBTS, Armada Gıda shares are under gross settlement; the measure started on 22 December 2026 and runs until the end of the session on 21 January 2027. The short-selling and margin-trading ban also continues over this period.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsada üç hisseye yeni tedbir, 21 Ocak'a kadar uygulanacak (21 Aralık 2026)",
+     "te": "CNBC-e: new measure on three shares, in force until 21 January (21 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsada-uc-hisseye-yeni-tedbir-21-ocaka-kadar-uygulanacak-h44540",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul'dan 4 hisseye tedbir kararı (21 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul measures on 4 shares (21 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbuldan-4-hisseye-tedbir-karari-21-aralik-2026-haber-182333",
      "primary": false
     }
    ]
@@ -4598,6 +4667,31 @@
      "t": "Paratic: MERKO ve AVGYO hisseleri için tedbir kararı alındı (18 Aralık 2026)",
      "te": "Paratic: Measures on MERKO and AVGYO shares (18 December 2026)",
      "u": "https://paratic.com/merko-ve-avgyo-hisseleri-icin-tedbir-karari-alindi/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "KRONT": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-22",
+   "until": "2027-01-21",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Kron Teknoloji paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 22 Aralık 2026'da başladı, 21 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Kron Teknoloji shares are under a short-selling and margin-trading ban; the measure started on 22 December 2026 and runs until the end of the session on 21 January 2027.",
+   "sources": [
+    {
+     "t": "Rota Borsa: Bir hisseye kredili işlem yasağı (21 Aralık 2026)",
+     "te": "Rota Borsa: margin-trading ban on one share (21 December 2026)",
+     "u": "https://rotaborsa.com/bir-hisseye-kredili-islem-yasagi-100/",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul'dan 4 hisseye tedbir kararı (21 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul measures on 4 shares (21 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbuldan-4-hisseye-tedbir-karari-21-aralik-2026-haber-182333",
      "primary": false
     }
    ]
