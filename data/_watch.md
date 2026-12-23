@@ -321,3 +321,12 @@ Bu dosyaya kural önerisi değil, gözlem yazılır: tarih, ne görüldü, hangi
 - SPK: 16 Aralık'tan sonra yeni bülten görülmedi (Finans Hattı'nın bülten sayfasında en yeni haber 16 Aralık bülteni; SPK'nın X paylaşımı açılamadı). Yeni pay alım teklifi kararı yok; öbür `pending` kayıtlar değişmedi.
 - POLHO: Finans Hattı'nın 17 ve 18 Aralık haberleri okundu; koşullar aynı (27,53 TL, 9 - 22 Aralık 2026). Haberlerdeki toplam (42,8 milyon TL nominal) yine yalnız ilk günün tutarı, kullanılmadı. Teklif bugün 15.30'da bitiyor; sonuç bildirimi henüz yok, kayıt `pending` kaldı. Sonuç çıkınca `done` yapılmalı. 9 Aralık notundaki karar noktası Alper'i bekliyor.
 - Faiz: değişmedi (10 yıllık %37,58, 21 Aralık'ta yazıldı).
+
+## 23 Aralık 2026 (çarşamba)
+
+- Veri güncel (toplama 19 Aralık 07:45, fiyat 18 Aralık); okunmamış şirket yok. Görev metni hâlâ eski "İş A: yeni ülke ekle" başlığını anıyor; kılavuzdaki günlük iş uygulandı.
+- Sekiz gündem araması yapıldı, yirmi bir sayfa okundu. Borsa İstanbul tedbiri (yeni, bir kayıt): OZYSR, açığa satış ve kredili işlem yasağı, 23 Aralık 2026 - 22 Ocak 2027 seans sonu (CNBC-e 22 Aralık 18.58, Ekotürk 18.24, Borsa Gündem 18.40, BS Finans akşam baskısı; tarihler dördünde aynı). 22 Aralık için başka tedbir, kayyum ya da Yakın İzleme Pazarı kararı görülmedi. Haftalık özetlerdeki öbür paylar kayıtlı, tarihler tutuyor.
+- POLHO: teklif 22 Aralık'ta bitti; kayıt `done` yapıldı, tarih alanlarına 9 ve 22 Aralık yazıldı (KAP 1709535), ödeme tarihi boş. Finans Hattı (22 Aralık 19.55): 1.356 pay sahibinden 117.355.090,32 TL nominal pay alındı; haber KAP bildirim numarası vermiyor, rakam metinde "doğrulanmadı" notuyla duruyor. Borsacoo'nun 16 ve 17 Aralık bildirim sayfalarındaki günlük adetler (1,88 ve 1,04 milyon) yalnız sitenin kendi özetinde, KAP metninde yok; kullanılmadı. KAP'taki sonuç bildirimi okununca rakam doğrulanmalı.
+- SPK: bülten listesinin 22 Aralık sabahki kopyasında en yeni bülten yine 2026/91 (16 Aralık); 2026/92 görünmüyor. Yeni pay alım teklifi kararı yok; öbür `pending` kayıtlar (KARTN, SEGMN, HKTM, PRZMA, ALCAR, BIOEN) değişmedi.
+- Kayyum: çıkan haberler eski ve kayıtlı (BRKVY, SMRVA; 10 Aralık'taki altı şirket). PEKGY: Borsa Gündem (18 Aralık) VBTS süresinin 17 Aralık'ta dolduğunu, Yakın İzleme Pazarı kısıtlarının sürdüğünü yazıyor; kayıt değişmedi.
+- Faiz: değişmedi (10 yıllık %37,58, 21 Aralık'ta yazıldı).

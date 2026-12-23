@@ -4696,5 +4696,30 @@
     }
    ]
   }
+ ],
+ "OZYSR": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-23",
+   "until": "2027-01-22",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Özyaşar Tel paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 23 Aralık 2026'da başladı, 22 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Özyaşar Tel shares are under a short-selling and margin-trading ban; the measure started on 23 December 2026 and runs until the end of the session on 22 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul duyurdu, bir hisseye bir ay süreyle işlem yasağı (22 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul announces a one-month trading restriction on one share (22 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbul-duyurdu-bir-hisseye-bir-ay-sureyle-islem-yasagi-h44617",
+     "primary": false
+    },
+    {
+     "t": "Ekotürk: Borsa İstanbul'dan Özyaşar Tel hisselerine tedbir (22 Aralık 2026)",
+     "te": "Ekotürk: Borsa Istanbul measure on Özyaşar Tel shares (22 December 2026)",
+     "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-ozyasar-tel-hisselerine-tedbir",
+     "primary": false
+    }
+   ]
+  }
  ]
 }
