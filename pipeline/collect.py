@@ -547,6 +547,117 @@ def fin_iy(uni, st, cache):
     return out
 
 
+# ---------------------------------------------------------------- aylık dolar fiyatı (Türkiye; Alper'in 24 Aralık 2026 kararı)
+# Fiyat kuralı: aylık dolar RSI'ı 40'ın altında. RSI'ı funnel.py hesaplar; burada her payın ay sonu dolar fiyatları toplanır.
+# Kaynak: İş Yatırım'ın günlük fiyat geçmişi (HisseTekil): düzeltilmiş kapanış (HGDG_KAPANIS; bedelli, bedelsiz ve temettüye göre) ÷ o günün
+# dolar kuru (DD_DEGER); ikisi yoksa DOLAR_BAZLI_FIYAT. Yedek: Yahoo Finance aylık düzeltilmiş kapanış ÷ USDTRY ay sonu.
+# Ham ilk ve son satırlar `status.prices.sample` içinde saklanır: alan adları beklenenden farklıysa oradan görülür.
+HT = "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil"
+YH = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=15y&interval=1mo&events=div%2Csplit"
+PRICE_FROM = 2014
+
+
+def _fnum(x):
+    if x is None or x == "":
+        return None
+    try:
+        v = float(x) if not isinstance(x, str) else float(x.replace(",", "."))
+    except ValueError:
+        return None
+    return v if v == v and v > 0 else None
+
+
+def _ymd(s):
+    m = re.match(r"(\d{2})[-./](\d{2})[-./](\d{4})", str(s or ""))
+    if m:
+        return f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", str(s or ""))
+    return m.group(0) if m else None
+
+
+def px_iy(code, today):
+    import requests
+    q = dict(hisse=code, startdate=f"01-01-{PRICE_FROM}", enddate=today.strftime("%d-%m-%Y"))
+    hdr = dict(UA, **{"x-requested-with": "XMLHttpRequest", "referer": "https://www.isyatirim.com.tr/tr-tr/analiz/hisse/Sayfalar/sirket-karti.aspx?hisse=" + code})
+    r = requests.get(HT, params=q, headers=hdr, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"HisseTekil {r.status_code}")
+    rows = (r.json() or {}).get("value") or []
+    if not rows:
+        raise RuntimeError("boş yanıt")
+    out, how = [], collections.Counter()
+    for x in rows:
+        d = _ymd(x.get("HGDG_TARIH"))
+        adj, fx, usd0 = _fnum(x.get("HGDG_KAPANIS")), _fnum(x.get("DD_DEGER")), _fnum(x.get("DOLAR_BAZLI_FIYAT"))
+        if not d:
+            continue
+        if adj and fx:
+            out.append((d, adj / fx, adj)); how["adj/fx"] += 1
+        elif usd0:
+            out.append((d, usd0, adj)); how["usd"] += 1
+    if len(out) < 5:
+        raise RuntimeError("fiyat alanları tanınmadı: " + ",".join(sorted(rows[-1].keys()))[:200])
+    out.sort()
+    keep = ("HGDG_TARIH", "HGDG_KAPANIS", "HG_KAPANIS", "DD_DEGER", "DOLAR_BAZLI_FIYAT")
+    return out, "isyatirim", dict(how=dict(how), keys=sorted(rows[-1].keys())[:60], first={k: rows[0].get(k) for k in keep}, last={k: rows[-1].get(k) for k in keep})
+
+
+def _yh(sym):
+    import requests
+    r = requests.get(YH.format(sym=sym), headers={"user-agent": HEADERS["user-agent"]}, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"Yahoo {r.status_code}")
+    res = ((r.json().get("chart") or {}).get("result") or [None])[0]
+    if not res or not res.get("timestamp"):
+        raise RuntimeError("Yahoo boş")
+    ind = res["indicators"]
+    adj = (ind.get("adjclose") or [{}])[0].get("adjclose") or ind["quote"][0]["close"]
+    out = {}
+    for t, v in zip(res["timestamp"], adj):
+        if v:
+            out[(datetime.datetime.utcfromtimestamp(t) + datetime.timedelta(hours=3)).strftime("%Y-%m")] = float(v)
+    return out
+
+
+def prices_tr(uni, st):
+    """Her payın ay sonu dolar fiyatı (düzeltilmiş). Döner: {kod: {"m": [["2024-01", usd], ...], "d": son gün, "p": son TL kapanış, "src": kaynak}}."""
+    today = now().date()
+    out, fail, src, sample, fxm = {}, [], collections.Counter(), {}, None
+    for u in sorted(uni, key=lambda u: -u["m"]):
+        c = u["c"]
+        try:
+            try:
+                rows, how, smp = px_iy(c, today)
+                mon = {}
+                for d, usd, tlp in rows:
+                    mon[d[:7]] = (usd, d, tlp)                       # ayın son işlem günü
+                ent = dict(m=[[k, round(v[0], 6)] for k, v in sorted(mon.items())], d=rows[-1][0], p=rows[-1][2], src=how)
+                if len(sample) < 3:
+                    sample[c] = smp
+            except Exception as e1:
+                if fxm is None:
+                    try:
+                        fxm = _yh("USDTRY=X")
+                    except Exception as e:
+                        fxm = {}
+                        st.setdefault("warnings", []).append("Yahoo USDTRY: " + repr(e)[:120])
+                if not fxm:
+                    raise e1
+                y = _yh(c + ".IS")
+                ms = [[k, round(v / fxm[k], 6)] for k, v in sorted(y.items()) if fxm.get(k)]
+                if len(ms) < 2:
+                    raise RuntimeError("İş Yatırım: " + repr(e1)[:80] + " | Yahoo: veri yok")
+                ent = dict(m=ms, d=None, p=None, src="yahoo")
+            out[c] = ent; src[ent["src"]] += 1
+        except Exception as e:
+            fail.append([c, repr(e)[:160]])
+            if len(fail) >= 25 and not out:                          # hiçbiri gelmiyorsa ısrar etme
+                break
+        time.sleep(0.2 + random.random() * 0.15)
+    st["prices"] = dict(have=len(out), failed_n=len(fail), failed=fail[:40], src=dict(src), sample=sample, got=today.isoformat())
+    return out
+
+
 def rates_tr(st):
     """Faiz: 10 yıllık TL devlet tahvili getirisi ve politika faizi (TradingView). Bulunamazsa boş kalır; meta.json'daki `rates` önce gelir."""
     out = {}
@@ -888,9 +999,15 @@ def run_one(cc, budget):
             st["ok"] = st["fin"]["have"] >= 0.6 * sum(1 for u in uni if u.get("s") not in NO_SHEET)
             if not st["ok"]:
                 st["errors"].append(f"mali tablolar eksik: {st['fin']['have']} şirket")
+            try:                                           # aylık dolar fiyatları (fiyat kuralı); hata öbür veriyi düşürmez, accept.py ayrıca denetler
+                px = prices_tr(uni, st)
+                if px:
+                    dump(px, os.path.join(d, "prices.json"))
+            except Exception as e:
+                st["prices"] = dict(have=0, failed_n=len(uni), error=repr(e)[:300])
             dump(st, os.path.join(d, "status.json"), indent=1)
             print(f"{cc}: {'tamam' if st['ok'] else 'HATA'} | şirket {st.get('kept')} | mali tablo {st['fin']['have']} (indirilen {st['fin']['fetched']}, "
-                  f"eksik {st['fin']['failed_n']}) | faiz {mac['rates']} | hata {st['errors']}")
+                  f"eksik {st['fin']['failed_n']}) | fiyat geçmişi {st.get('prices', {}).get('have')} (eksik {st.get('prices', {}).get('failed_n')}, kaynak {st.get('prices', {}).get('src')}) | faiz {mac['rates']} | hata {st['errors']}")
             return st, 0
         dump(mac, os.path.join(d, "macro.json"), indent=1)
         try:
