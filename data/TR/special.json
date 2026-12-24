@@ -258,8 +258,8 @@
   "end": "2026-12-22",
   "pay": null,
   "status": "done",
-  "tr": "Zorunlu pay alım teklifi 22 Aralık 2026'da sona erdi. Fiyat 1 TL nominal pay için 27,53 TL idi (KAP bildirimi 1709535: 25,27 TL ile 0,54026945 doların 8 Aralık 2026 TCMB döviz alış kuru 50,9550 TL ile karşılığından yüksek olanı); teklif 9 - 22 Aralık 2026 arasında Deniz Yatırım aracılığıyla yapıldı ve borsada işlem gören %22,273'lük paya yönelikti. Finans Hattı'nın 22 Aralık 2026 tarihli haberine göre 1.356 pay sahibinden toplam 117.355.090,32 TL nominal pay alındı; bu rakam KAP'taki sonuç bildiriminden ayrıca doğrulanmadı. Teklif listesinin baz tarihi 8 Temmuz 2026 idi; liste o günkü pay sahiplerinin paylarından sonraki satışlar düşülerek hazırlandı. SPK onayı: bülten 2026/87, 1 Aralık 2026. Corex, payların %77,727'sini 8 Temmuz 2026'da devralmıştı.",
-  "en": "The mandatory tender offer ended on 22 December 2026. The price was 27.53 TL for each share of 1 TL nominal value (KAP disclosure 1709535: the higher of 25.27 TL and the TL equivalent of 0.54026945 US dollars at the central bank's buying rate of 50.9550 TL on 8 December 2026); the offer ran from 9 to 22 December 2026 through Deniz Yatırım and was for the 22.273% of shares traded on the exchange. According to Finans Hattı's report of 22 December 2026, shares with a total nominal value of 117,355,090.32 TL were bought from 1,356 shareholders; this figure has not been separately verified against the result disclosure on KAP. The reference date of the offer list was 8 July 2026; the list was built from the holdings of shareholders on that day, less their later sales. CMB approval: bulletin 2026/87, 1 December 2026. Corex had acquired 77.727% of the shares on 8 July 2026.",
+  "tr": "Zorunlu pay alım teklifi 22 Aralık 2026'da sona erdi. Fiyat 1 TL nominal pay için 27,53 TL idi (KAP bildirimi 1709535: 25,27 TL ile 0,54026945 doların 8 Aralık 2026 TCMB döviz alış kuru 50,9550 TL ile karşılığından yüksek olanı); teklif 9 - 22 Aralık 2026 arasında Deniz Yatırım aracılığıyla yapıldı ve borsada işlem gören %22,273'lük paya yönelikti. Şirketin 23 Aralık 2026 tarihli KAP bildirimine (1715483) dayanan haberlere göre Corex'in payı %77,73'ten %93,2'ye çıktı; Finans Hattı ve Endeks24'e göre 1.356 pay sahibinden 117.355.090,32 TL nominal (yaklaşık 117,36 milyon) pay alındı. KAP bildiriminin kendisi açılamadı; rakamlar haberlerden alındı. Teklif listesinin baz tarihi 8 Temmuz 2026 idi; liste o günkü pay sahiplerinin paylarından sonraki satışlar düşülerek hazırlandı. SPK onayı: bülten 2026/87, 1 Aralık 2026. Corex, payların %77,727'sini 8 Temmuz 2026'da devralmıştı.",
+  "en": "The mandatory tender offer ended on 22 December 2026. The price was 27.53 TL for each share of 1 TL nominal value (KAP disclosure 1709535: the higher of 25.27 TL and the TL equivalent of 0.54026945 US dollars at the central bank's buying rate of 50.9550 TL on 8 December 2026); the offer ran from 9 to 22 December 2026 through Deniz Yatırım and was for the 22.273% of shares traded on the exchange. According to reports based on the company's KAP disclosure of 23 December 2026 (1715483), Corex's stake rose from 77.73% to 93.2%; Finans Hattı and Endeks24 report that shares with a nominal value of 117,355,090.32 TL (about 117.36 million) were bought from 1,356 shareholders. The KAP disclosure itself could not be opened; the figures come from the news reports. The reference date of the offer list was 8 July 2026; the list was built from the holdings of shareholders on that day, less their later sales. CMB approval: bulletin 2026/87, 1 December 2026. Corex had acquired 77.727% of the shares on 8 July 2026.",
   "sources": [
    {
     "t": "KAP: Polisan Holding, pay alım teklifi yoluyla pay toplanmasına ilişkin bildirim 1709535 (9 Aralık 2026)",
@@ -272,6 +272,18 @@
     "te": "KAP: Polisan Holding, material event disclosure 1704836 (1 December 2026)",
     "u": "https://kap.org.tr/tr/api/BildirimPdf/1704836",
     "primary": true
+   },
+   {
+    "t": "Endeks24: CoreX, Polisan'daki payını yüzde 93,2'ye çıkardı (23 Aralık 2026)",
+    "te": "Endeks24: CoreX raises its Polisan stake to 93.2% (23 December 2026)",
+    "u": "https://www.endeks24.com/corex-polisan-daki-payini-yuzde-93-2-ye-cikardi-ortaklara-cagri-bitti",
+    "primary": false
+   },
+   {
+    "t": "Borsatek: Polisan Holding'de (POLHO) CoreX'in pay oranı %93,2'ye yükseldi (23 Aralık 2026)",
+    "te": "Borsatek: CoreX's stake in Polisan Holding (POLHO) rises to 93.2% (23 December 2026)",
+    "u": "https://www.borsatek.com/polho-corex-pay-orani-artti/",
+    "primary": false
    },
    {
     "t": "Finans Hattı: POLHO, zorunlu pay alım teklifi sonuçlandı (22 Aralık 2026)",

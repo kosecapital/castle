@@ -215,6 +215,35 @@
     }
    ],
    "sev": "out"
+  },
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-22",
+   "until": null,
+   "per": null,
+   "tr": "SPK 22 Aralık 2026 tarihli 2026/92 sayılı bülteninde Peker GYO'ya dört ayrı kalemde toplam 1.310.418,41 TL idari para cezası verdi: yönetim kurulunda bağımsız üye bulunmaması, gayrimenkul yatırımlarının oranının sınırın altına düşmesi, Aralık 2023 ve Ekim 2025'teki bağlı ortaklık satışlarında değerlemenin yapılmaması ya da eksik açıklanması. Bülten doğrudan okunmadı; bilgi haberlerden alındı.",
+   "en": "In its bulletin 2026/92 of 22 December 2026 the CMB fined Peker GYO 1,310,418.41 TL in total under four heads: no independent board member, the share of real-estate investments falling below the limit, and missing or incompletely disclosed valuations in the subsidiary sales of December 2023 and October 2025. The bulletin was not read directly; the information comes from news reports.",
+   "sources": [
+    {
+     "t": "Para Ajansı: SPK'dan 4 şirkete ceza, Mia Teknoloji ve Birleşim Enerji'ye milyonluk yaptırım (23 Aralık 2026)",
+     "te": "Para Ajansı: CMB fines 4 companies, including Mia Teknoloji and Birleşim Enerji (23 December 2026)",
+     "u": "https://paraajansi.com.tr/sirket-haberleri/spkdan-4-sirkete-ceza-mia-teknoloji-ve-birlesim-enerjiye-milyonluk-yaptirim-22232879h",
+     "primary": false
+    },
+    {
+     "t": "Endeks24: SPK, Birleşim Grup Enerji'ye 13,65 milyon lira idari para cezası verdi (23 Aralık 2026)",
+     "te": "Endeks24: CMB fines Birleşim Grup Enerji 13.65 million TL (23 December 2026)",
+     "u": "https://www.endeks24.com/spk-birlesim-grup-enerji-bigen-idari-para-cezasi-verdi",
+     "primary": false
+    },
+    {
+     "t": "RayHaber: SPK'nın 22 Aralık 2026 tarihli 2026/92 sayılı bülteni (23 Aralık 2026)",
+     "te": "RayHaber: CMB bulletin 2026/92 of 22 December 2026 (23 December 2026)",
+     "u": "https://rayhaber.com/2026/12/spk-22-aralik-2026-92-bulteni-sermaye-artirimi-borclanma-cezalar/",
+     "primary": false
+    }
+   ]
   }
  ],
  "PRZMA": [
@@ -1146,6 +1175,29 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-22",
+   "until": null,
+   "per": null,
+   "tr": "SPK'nın 22 Aralık 2026 tarihli 2026/92 sayılı bültenine göre Koray GYO'nun bir yönetim kurulu üyesine 6 aylık geçici işlem yasağı getirildi ve üyeliği 15 Aralık itibarıyla sona erdi. Haberlerde yasağın nedeni yazmıyor. Bülten doğrudan okunmadı; bilgi haberlerden alındı.",
+   "en": "According to CMB bulletin 2026/92 of 22 December 2026, a board member of Koray GYO was given a 6-month temporary trading ban and the board seat ended as of 15 December. The reports do not state the reason for the ban. The bulletin was not read directly; the information comes from news reports.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, Birleşim Grup Enerji'ye 13,65 milyon lira idari para cezası verdi (23 Aralık 2026)",
+     "te": "Endeks24: CMB fines Birleşim Grup Enerji 13.65 million TL (23 December 2026)",
+     "u": "https://www.endeks24.com/spk-birlesim-grup-enerji-bigen-idari-para-cezasi-verdi",
+     "primary": false
+    },
+    {
+     "t": "Patronlar Dünyası: SPK'nın 2026/92 sayılı haftalık bülteni (23 Aralık 2026)",
+     "te": "Patronlar Dünyası: CMB weekly bulletin 2026/92 (23 December 2026)",
+     "u": "https://patronlardunyasi.com/spk-otokarin-koc-holdinge-tahsisli-ve-seker-gyonun-bedelli-sermaye-artirimini-onayladi-arcelike-40-milyar-liralik-borclanma-izni-verdi",
+     "primary": false
+    }
+   ]
   }
  ],
  "AZTEK": [
@@ -1802,6 +1854,35 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-22",
+   "until": null,
+   "per": null,
+   "tr": "SPK 22 Aralık 2026 tarihli 2026/92 sayılı bülteninde Birleşim Grup Enerji'ye 13.650.887,33 TL idari para cezası verdi: şirket rüzgâr santralinin kapasite artışı için EPDK'ya yaptığı başvuruları ve bunların reddini kamuya açıklamadı, Kurul'a başvurusunu da 8 gün geç yaptı. Bülten doğrudan okunmadı; bilgi haberlerden alındı.",
+   "en": "In its bulletin 2026/92 of 22 December 2026 the CMB fined Birleşim Grup Enerji 13,650,887.33 TL: the company did not publicly disclose its applications to the energy regulator (EPDK) for a wind plant capacity increase or their rejection, and filed its application to the CMB 8 days late. The bulletin was not read directly; the information comes from news reports.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, Birleşim Grup Enerji'ye 13,65 milyon lira idari para cezası verdi (23 Aralık 2026)",
+     "te": "Endeks24: CMB fines Birleşim Grup Enerji 13.65 million TL (23 December 2026)",
+     "u": "https://www.endeks24.com/spk-birlesim-grup-enerji-bigen-idari-para-cezasi-verdi",
+     "primary": false
+    },
+    {
+     "t": "Para Ajansı: SPK'dan 4 şirkete ceza, Mia Teknoloji ve Birleşim Enerji'ye milyonluk yaptırım (23 Aralık 2026)",
+     "te": "Para Ajansı: CMB fines 4 companies, including Mia Teknoloji and Birleşim Enerji (23 December 2026)",
+     "u": "https://paraajansi.com.tr/sirket-haberleri/spkdan-4-sirkete-ceza-mia-teknoloji-ve-birlesim-enerjiye-milyonluk-yaptirim-22232879h",
+     "primary": false
+    },
+    {
+     "t": "RayHaber: SPK'nın 22 Aralık 2026 tarihli 2026/92 sayılı bülteni (23 Aralık 2026)",
+     "te": "RayHaber: CMB bulletin 2026/92 of 22 December 2026 (23 December 2026)",
+     "u": "https://rayhaber.com/2026/12/spk-22-aralik-2026-92-bulteni-sermaye-artirimi-borclanma-cezalar/",
+     "primary": false
+    }
+   ]
   }
  ],
  "KLSYN": [
@@ -1938,6 +2019,29 @@
     }
    ],
    "sev": "warn"
+  },
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-22",
+   "until": null,
+   "per": null,
+   "tr": "SPK'nın 22 Aralık 2026 tarihli 2026/92 sayılı bültenine göre Bulls Girişim Sermayesi'nin bir yönetim kurulu üyesine 13 Kasım'da 2 yıl işlem yasağı getirildi ve üyeliği bu nedenle sona erdi. Haberlerde yasağın hangi paydaki işlemlerden doğduğu yazmıyor. Bülten doğrudan okunmadı; bilgi haberlerden alındı.",
+   "en": "According to CMB bulletin 2026/92 of 22 December 2026, a board member of Bulls Girişim Sermayesi was given a 2-year trading ban on 13 November and the board seat ended as a result. The reports do not say which share's trading the ban arose from. The bulletin was not read directly; the information comes from news reports.",
+   "sources": [
+    {
+     "t": "Endeks24: SPK, Birleşim Grup Enerji'ye 13,65 milyon lira idari para cezası verdi (23 Aralık 2026)",
+     "te": "Endeks24: CMB fines Birleşim Grup Enerji 13.65 million TL (23 December 2026)",
+     "u": "https://www.endeks24.com/spk-birlesim-grup-enerji-bigen-idari-para-cezasi-verdi",
+     "primary": false
+    },
+    {
+     "t": "Patronlar Dünyası: SPK'nın 2026/92 sayılı haftalık bülteni (23 Aralık 2026)",
+     "te": "Patronlar Dünyası: CMB weekly bulletin 2026/92 (23 December 2026)",
+     "u": "https://patronlardunyasi.com/spk-otokarin-koc-holdinge-tahsisli-ve-seker-gyonun-bedelli-sermaye-artirimini-onayladi-arcelike-40-milyar-liralik-borclanma-izni-verdi",
+     "primary": false
+    }
+   ]
   }
  ],
  "IHLGM": [
@@ -4717,6 +4821,99 @@
      "t": "Ekotürk: Borsa İstanbul'dan Özyaşar Tel hisselerine tedbir (22 Aralık 2026)",
      "te": "Ekotürk: Borsa Istanbul measure on Özyaşar Tel shares (22 December 2026)",
      "u": "https://www.ekoturk.com/borsa/borsa-istanbuldan-ozyasar-tel-hisselerine-tedbir",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "RTALB": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-24",
+   "until": "2027-01-22",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında RTA Laboratuvarları paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 24 Aralık 2026'da başladı, 22 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, RTA Laboratuvarları shares are under a short-selling and margin-trading ban; the measure started on 24 December 2026 and runs until the end of the session on 22 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: İki hisseye açığa satış ve kredili işlem yasağı getirildi (23 Aralık 2026)",
+     "te": "CNBC-e: short-selling and margin-trading ban on two shares (23 December 2026)",
+     "u": "https://www.cnbce.com/borsa/iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-getirildi-h44711",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul iki hisse için tedbir kararı aldı (23 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul decides measures on two shares (23 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbul-iki-hisse-icin-tedbir-karari-aldi-haber-182375",
+     "primary": false
+    },
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'dan 2 hisseye tedbir kararı (23 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measure on 2 shares (23 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbuldan-2-hisseye-tedbir-karari-66",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "NETGL": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-24",
+   "until": "2027-01-22",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Net Global paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 24 Aralık 2026'da başladı, 22 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Net Global shares are under a short-selling and margin-trading ban; the measure started on 24 December 2026 and runs until the end of the session on 22 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: İki hisseye açığa satış ve kredili işlem yasağı getirildi (23 Aralık 2026)",
+     "te": "CNBC-e: short-selling and margin-trading ban on two shares (23 December 2026)",
+     "u": "https://www.cnbce.com/borsa/iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-getirildi-h44711",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul iki hisse için tedbir kararı aldı (23 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul decides measures on two shares (23 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbul-iki-hisse-icin-tedbir-karari-aldi-haber-182375",
+     "primary": false
+    },
+    {
+     "t": "Borsa Gündem: Borsa İstanbul'dan 2 hisseye tedbir kararı (23 Aralık 2026)",
+     "te": "Borsa Gündem: Borsa Istanbul measure on 2 shares (23 December 2026)",
+     "u": "https://www.borsagundem.com.tr/borsa-istanbuldan-2-hisseye-tedbir-karari-66",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "MIATK": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-12-22",
+   "until": null,
+   "per": null,
+   "tr": "SPK 22 Aralık 2026 tarihli 2026/92 sayılı bülteninde Mia Teknoloji'ye 13.305.083,37 TL idari para cezası verdi: 10 Mayıs 2024 - 28 Şubat 2025 arasındaki yedi özel durum açıklaması eksiksiz ve zamanında yapılmadı. Bülten doğrudan okunmadı; bilgi haberlerden alındı.",
+   "en": "In its bulletin 2026/92 of 22 December 2026 the CMB fined Mia Teknoloji 13,305,083.37 TL: seven material event disclosures between 10 May 2024 and 28 February 2025 were not made completely and on time. The bulletin was not read directly; the information comes from news reports.",
+   "sources": [
+    {
+     "t": "Para Ajansı: SPK'dan 4 şirkete ceza, Mia Teknoloji ve Birleşim Enerji'ye milyonluk yaptırım (23 Aralık 2026)",
+     "te": "Para Ajansı: CMB fines 4 companies, including Mia Teknoloji and Birleşim Enerji (23 December 2026)",
+     "u": "https://paraajansi.com.tr/sirket-haberleri/spkdan-4-sirkete-ceza-mia-teknoloji-ve-birlesim-enerjiye-milyonluk-yaptirim-22232879h",
+     "primary": false
+    },
+    {
+     "t": "Endeks24: SPK, Birleşim Grup Enerji'ye 13,65 milyon lira idari para cezası verdi (23 Aralık 2026)",
+     "te": "Endeks24: CMB fines Birleşim Grup Enerji 13.65 million TL (23 December 2026)",
+     "u": "https://www.endeks24.com/spk-birlesim-grup-enerji-bigen-idari-para-cezasi-verdi",
+     "primary": false
+    },
+    {
+     "t": "RayHaber: SPK'nın 22 Aralık 2026 tarihli 2026/92 sayılı bülteni (23 Aralık 2026)",
+     "te": "RayHaber: CMB bulletin 2026/92 of 22 December 2026 (23 December 2026)",
+     "u": "https://rayhaber.com/2026/12/spk-22-aralik-2026-92-bulteni-sermaye-artirimi-borclanma-cezalar/",
      "primary": false
     }
    ]
