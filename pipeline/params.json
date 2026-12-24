@@ -1,15 +1,8 @@
 {
- "_note": "Genç Buffett yöntemi (Alper'in 24 Kasım 2026 kararı). Tutarlar milyon TL. Yalnız Alper değiştirir.",
+ "_note": "Üç soru yöntemi (Alper'in 24 Aralık 2026 kararı). Fiyat kuralı: aylık dolar RSI'ı rsiMax'ın altında. Tutarlar milyon TL. Yalnız Alper değiştirir.",
  "mcapMin": 500,
  "floatMin": 100,
- "nnBuy": 0.6667,
- "nnNear": 1.0,
- "grCurrent": 1.5,
- "grDebtWC": 1.1,
- "grYears": 5,
- "grPTB": 1.2,
- "r": 10.0,
- "bondMult": 2.0,
- "eyNear": 0.8,
- "wsMinDays": 7
+ "rsiMax": 40,
+ "rsiLen": 14,
+ "viewDays": 365
 }

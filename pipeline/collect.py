@@ -554,7 +554,7 @@ def fin_iy(uni, st, cache):
 # Ham ilk ve son satırlar `status.prices.sample` içinde saklanır: alan adları beklenenden farklıysa oradan görülür.
 HT = "https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/Data.aspx/HisseTekil"
 YH = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=15y&interval=1mo&events=div%2Csplit"
-PRICE_FROM = 2014
+PRICE_FROM = 2019                    # RSI (14 ay, Wilder) için yedi-sekiz yıl yeter; daha uzun aralık isteği ağırlaştırır
 
 
 def _fnum(x):
@@ -579,7 +579,7 @@ def px_iy(code, today):
     import requests
     q = dict(hisse=code, startdate=f"01-01-{PRICE_FROM}", enddate=today.strftime("%d-%m-%Y"))
     hdr = dict(UA, **{"x-requested-with": "XMLHttpRequest", "referer": "https://www.isyatirim.com.tr/tr-tr/analiz/hisse/Sayfalar/sirket-karti.aspx?hisse=" + code})
-    r = requests.get(HT, params=q, headers=hdr, timeout=60)
+    r = requests.get(HT, params=q, headers=hdr, timeout=25)
     if r.status_code != 200:
         raise RuntimeError(f"HisseTekil {r.status_code}")
     rows = (r.json() or {}).get("value") or []
@@ -604,7 +604,7 @@ def px_iy(code, today):
 
 def _yh(sym):
     import requests
-    r = requests.get(YH.format(sym=sym), headers={"user-agent": HEADERS["user-agent"]}, timeout=60)
+    r = requests.get(YH.format(sym=sym), headers={"user-agent": HEADERS["user-agent"]}, timeout=25)
     if r.status_code != 200:
         raise RuntimeError(f"Yahoo {r.status_code}")
     res = ((r.json().get("chart") or {}).get("result") or [None])[0]
@@ -623,11 +623,23 @@ def prices_tr(uni, st):
     """Her payın ay sonu dolar fiyatı (düzeltilmiş). Döner: {kod: {"m": [["2024-01", usd], ...], "d": son gün, "p": son TL kapanış, "src": kaynak}}."""
     today = now().date()
     out, fail, src, sample, fxm = {}, [], collections.Counter(), {}, None
+    t0, iy_bad, iy_off = time.time(), 0, False
     for u in sorted(uni, key=lambda u: -u["m"]):
         c = u["c"]
+        if time.time() - t0 > 75 * 60:                               # süre sınırı: kalanlar eksik yazılır, iş akışı zaman aşımına düşmez
+            fail.append([c, "süre sınırı"]); continue
         try:
             try:
-                rows, how, smp = px_iy(c, today)
+                if iy_off:
+                    raise RuntimeError("İş Yatırım kapalı (ilk istekler başarısız)")
+                try:
+                    rows, how, smp = px_iy(c, today)
+                    iy_bad = 0
+                except Exception:
+                    iy_bad += 1
+                    if iy_bad >= 8 and not src.get("isyatirim"):     # hiç yanıt vermiyorsa ısrar etme, yedeğe geç
+                        iy_off = True
+                    raise
                 mon = {}
                 for d, usd, tlp in rows:
                     mon[d[:7]] = (usd, d, tlp)                       # ayın son işlem günü
@@ -654,7 +666,9 @@ def prices_tr(uni, st):
             if len(fail) >= 25 and not out:                          # hiçbiri gelmiyorsa ısrar etme
                 break
         time.sleep(0.2 + random.random() * 0.15)
-    st["prices"] = dict(have=len(out), failed_n=len(fail), failed=fail[:40], src=dict(src), sample=sample, got=today.isoformat())
+        if (len(out) + len(fail)) % 25 == 0:                         # ilerleme: iş akışı kaydında nerede kaldığı görülsün
+            print(f"  fiyat geçmişi: {len(out)} tamam, {len(fail)} eksik, {round(time.time() - t0)} sn, kaynak {dict(src)}" + (f", son hata {fail[-1]}" if fail else ""), flush=True)
+    st["prices"] = dict(have=len(out), failed_n=len(fail), failed=fail[:40], src=dict(src), sample=sample, got=today.isoformat(), secs=round(time.time() - t0))
     return out
 
 
@@ -994,11 +1008,13 @@ def run_one(cc, budget):
             mac["rates"] = rates_tr(st)
             dump(mac, os.path.join(d, "macro.json"), indent=1)
             dump(uni, os.path.join(d, "universe.json"), indent=0)
+            print(f"  evren {len(uni)} şirket; mali tablolar başlıyor", flush=True)
             fin = fin_iy(uni, st, load(os.path.join(d, "fin.json"), {}) or load(J("data", cc, "fin.json"), {}))
             dump(fin, os.path.join(d, "fin.json"), indent=0)
             st["ok"] = st["fin"]["have"] >= 0.6 * sum(1 for u in uni if u.get("s") not in NO_SHEET)
             if not st["ok"]:
                 st["errors"].append(f"mali tablolar eksik: {st['fin']['have']} şirket")
+            print(f"  mali tablolar {st['fin']['have']}; fiyat geçmişi başlıyor", flush=True)
             try:                                           # aylık dolar fiyatları (fiyat kuralı); hata öbür veriyi düşürmez, accept.py ayrıca denetler
                 px = prices_tr(uni, st)
                 if px:

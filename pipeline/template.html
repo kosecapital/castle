@@ -2,8 +2,8 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Marcellus&display=swap">
 <style>
-/* Castle, genç Buffett yöntemi (24 Kasım 2026): Borsa İstanbul'un bütün şirketleri dört mercekle taranır.
-   Yerleşim: solda liste (özet, mercek sekmeleri, tablo), sağda şirket defteri. Telefonda defter listenin üstüne açılır.
+/* Castle, üç soru yöntemi (24 Aralık 2026): işin geleceği, yönetim ve ortaklık yapısı, fiyat kuralı (aylık dolar RSI'ı 40'ın altında).
+   Yerleşim: solda liste (özet, sekmeler, tablo), sağda şirket defteri. Telefonda defter listenin üstüne açılır.
    Renk: taş ve deniz yeşili zemin, tek vurgu pirinç sarısı. Yazı: Marcellus (başlık), IBM Plex Sans (metin ve rakam). */
 :root{
   --bg:#EDF1EE; --paper:#F7F9F6; --paper-2:#FFFFFF; --line:#C6D1CC;
@@ -117,6 +117,11 @@ button.kpi:hover{border-color:var(--ink-2)}
 .flag b{color:var(--bad)}
 .flag.warn{border-color:var(--steel)} .flag.warn b{color:var(--steel)}
 .rd{font-size:13.5px;color:var(--ink-2);border-left:3px solid var(--good);padding-left:10px}
+.vd{display:inline-block;border-radius:10px;padding:0 8px;font-size:12.5px;font-family:var(--f-body);white-space:nowrap;border:1px solid var(--line);color:var(--ink-2)}
+.vd.yes{border-color:var(--good);color:var(--good)} .vd.no{border-color:var(--bad);color:var(--bad)} .vd.unsure{border-color:var(--steel);color:var(--steel)}
+.spark{width:100%;height:84px;display:block}
+.spark path{fill:none;stroke:var(--steel);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.spark-x{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-2)}
 .empty{color:var(--ink-2);font-size:14.5px;display:flex;flex-direction:column;gap:10px}
 
 /* yöntem */
@@ -167,7 +172,7 @@ button.kpi:hover{border-color:var(--ink-2)}
 "use strict";
 var $ = function (s, r) { return (r || document).querySelector(s); };
 var D = JSON.parse($("#castle-data").textContent);
-var P = D.P, R = D.rates, META = D.meta, BY = {};
+var P = D.P, META = D.meta, BY = {};
 D.U.forEach(function (u) { BY[u.c] = u; });
 var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
 var LANG = (function () {
@@ -177,59 +182,54 @@ var LANG = (function () {
   return n.indexOf("tr") === 0 ? "tr" : "en";
 })();
 function L(tr, en) { return LANG === "en" ? en : tr; }
-function T(o, k) { if (!o) return ""; return LANG === "en" ? (o[(k || "") + "en"] != null ? o[(k || "") + "en"] : (o.en && o.en[k || ""] != null ? o.en[k] : o[k || "tr"])) : o[k || "tr"]; }
+function T(o) { if (!o) return ""; return LANG === "en" && o.en != null ? o.en : o.tr; }
 var NFC = {};
 var NF = function (d) { var k = LANG + d; return NFC[k] || (NFC[k] = new Intl.NumberFormat(LANG === "en" ? "en-US" : "tr-TR", { minimumFractionDigits: d, maximumFractionDigits: d })); };
 var num = function (x, d) { return x == null || isNaN(x) ? "–" : (x < 0 ? "−" : "") + NF(d == null ? 1 : d).format(Math.abs(x)); };
 var pct = function (x, d) { if (x == null || isNaN(x)) return "–"; var s = NF(d == null ? 1 : d).format(Math.abs(x)); return (x < 0 ? "−" : "") + (LANG === "en" ? s + "%" : "%" + s); };
 var tl = function (m) { if (m == null) return "–"; var a = Math.abs(m), s = m < 0 ? "−" : ""; return s + (a >= 1e6 ? NF(2).format(a / 1e6) + L(" trilyon", " trillion") : a >= 1e3 ? NF(1).format(a / 1e3) + L(" milyar", " billion") : NF(0).format(a) + L(" milyon", " million")) + " TL"; };
 var tlS = function (m) { if (m == null) return "–"; var a = Math.abs(m), s = m < 0 ? "−" : ""; return s + (a >= 1e3 ? NF(1).format(a / 1e3) + L(" mlr", " bn") : NF(0).format(a) + L(" mn", " m")); };
+var usd = function (x) { return x == null ? "–" : num(x, x >= 10 ? 2 : x >= 1 ? 3 : 4) + " $"; };
 var AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
 var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 var tarih = function (iso) { var p = String(iso || "").split("-"); return p.length === 3 ? (+p[2]) + " " + (LANG === "en" ? MONTHS : AYLAR)[+p[1] - 1] + " " + p[0] : (iso || "–"); };
+var ay = function (ym) { var p = String(ym || "").split("-"); return p.length === 2 ? (LANG === "en" ? MONTHS : AYLAR)[+p[1] - 1] + " " + p[0] : (ym || "–"); };
 var donem = function (s) { var m = /^(\d{1,2})\/(\d{4})$/.exec(s || ""); if (!m) return s || "–"; var mo = +m[1]; return mo === 12 ? L(m[2] + " yılı", "full year " + m[2]) : L(m[2] + "'nin ilk " + ({ 3: "üç", 6: "altı", 9: "dokuz" }[mo] || mo) + " ayı", "first " + ({ 3: "three", 6: "six", 9: "nine" }[mo] || mo) + " months of " + m[2]); };
 var fold = function (s) { return String(s).toLocaleLowerCase("tr").replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g").replace(/ç/g, "c").replace(/ö/g, "o").replace(/ü/g, "u"); };
 
 function isOut(u) { return (u.flags || []).some(function (f) { return (f.sev || "out") === "out"; }); }
 function flagKind(k) { return { trustee: L("kayyum", "trustee"), halt: L("işlem durdurma", "trading halt"), going: L("süreklilik şüphesi", "going-concern doubt"), audit: L("denetçi görüşü", "audit opinion"), related: L("ilişkili taraf işlemleri", "related-party dealings"), oneoff: L("kâr tek seferlik", "profit is one-off"), sanction: L("SPK yaptırımı", "CMB sanction"), manip: L("payda manipülasyon (SPK suç duyurusu)", "manipulation in the shares (CMB criminal complaint)"), measure: L("borsa tedbiri", "exchange measure"), other: L("diğer", "other") }[k] || k; }
-function lensName(k) { return { nn: L("Net-net", "Net-net"), gr: L("Graham ölçütleri", "Graham criteria"), ey: L("Kâr verimi", "Earnings yield"), ws: L("Özel durum", "Special situation") }[k]; }
-var TABS = ["any", "nn", "gr", "ey", "ws", "near", "out", "all"];
-function tabName(k) { return { any: L("Fırsatlar", "Opportunities"), near: L("Eşikte", "Near the line"), out: L("Kırmızı bayraklı", "Red-flagged"), all: L("Bütün şirketler", "All companies") }[k] || lensName(k); }
-var S = { tab: "any", sort: null, dir: -1, small: false, q: "", sel: null, n: 60 };
-var HAS_FIN = D.counts.fin > 0;
+var TABS = ["castle", "price", "unread", "fail", "watch", "out", "all"];
+function tabName(k) { return { castle: L("Kale", "Castle"), price: L("Fiyat kuralını sağlayan", "Meets the price rule"), unread: L("Okunmadı", "Not yet read"), fail: L("Elenen", "Did not pass"), watch: L("Fiyatı bekleyen", "Waiting on price"), out: L("Kırmızı bayraklı", "Red-flagged"), all: L("Bütün şirketler", "All companies") }[k]; }
+function vName(v) { return { yes: L("geçti", "passed"), no: L("geçemedi", "did not pass"), unsure: L("belirsiz", "unclear") }[v] || L("okunmadı", "not read"); }
+function vd(v) { return '<span class="vd ' + (v || "") + '">' + esc(vName(v)) + "</span>"; }
+var S = { tab: "castle", sort: null, dir: -1, small: false, q: "", sel: null, n: 60 };
 
 function inTab(u, t) {
   if (t === "all") return true;
-  if (t === "any") return u.L.length > 0;
-  if (t === "near") return u.near.length > 0;
   if (t === "out") return isOut(u);
-  return u.L.indexOf(t) >= 0 || (t === "ws" && !!u.ws && u.ws.st !== "closed");
+  if (t === "price") return u.q3 === true;
+  return u.st === t;
 }
-function wsType(t) { return { pat: L("Gönüllü pay alım teklifi", "Voluntary tender offer"), zpat: L("Zorunlu pay alım teklifi", "Mandatory tender offer"), squeeze: L("Ortaklıktan çıkarma", "Squeeze-out"), delist: L("Borsadan çıkma", "Delisting"), merger: L("Birleşme", "Merger"), exit: L("Ayrılma hakkı", "Exit right") }[t] || t; }
-function wsStat(w) { return { active: L("açık", "open"), pending: L("onay bekliyor", "awaiting approval"), done: L("bitti", "completed"), cancelled: L("iptal", "cancelled") }[w.status] || (w.status || "–"); }
-
-/* sütunlar: [başlık, değer, biçim, sınıf] */
-function cols(t) {
-  var base = [[L("Kod", "Code"), function (u) { return u.c; }, function (u) { return '<span class="tk">' + esc(u.c) + "</span>"; }],
-              [L("Şirket", "Company"), function (u) { return fold(u.n); }, function (u) { return esc(u.n) + chips(u); }, "nm"]];
-  var mc = [L("Piyasa değeri", "Market cap"), function (u) { return u.m; }, function (u) { return tlS(u.m); }, "hm"];
-  var pe = [L("F/K", "P/E"), function (u) { return u.pe == null ? 1e9 : u.pe; }, function (u) { return num(u.pe); }];
-  var pb = [L("PD/DD", "P/B"), function (u) { return u.pb == null ? 1e9 : u.pb; }, function (u) { return num(u.pb); }, "hm"];
-  var ey = [L("Kâr verimi", "Earnings yield"), function (u) { return u.ey == null ? -1e9 : u.ey; }, function (u) { return pct(u.ey) + (u.eyw ? ' <span class="chip bad" title="' + esc(L("F/K 2,5'in altında: kâr tek seferlik olabilir", "P/E below 2.5: profit may be one-off")) + '">!</span>' : ""); }];
-  var nnr = [L("Fiyat / NCAV", "Price / NCAV"), function (u) { return u.nn && u.nn.r != null ? u.nn.r : 1e9; }, function (u) { return u.nn && u.nn.r != null ? num(u.nn.r, 2) : "–"; }];
-  if (t === "nn") return base.concat([nnr, [L("NCAV", "NCAV"), function (u) { return u.nn ? u.nn.ncav : -1e12; }, function (u) { return u.nn ? tlS(u.nn.ncav) : "–"; }, "hm"], mc, [L("Net nakit", "Net cash"), function (u) { return u.nn ? u.nn.cash - u.nn.debt : -1e12; }, function (u) { return u.nn ? tlS(u.nn.cash - u.nn.debt) : "–"; }, "hm"]]);
-  if (t === "gr") return base.concat([[L("Ölçüt", "Tests"), function (u) { return u.gr ? u.gr.n : -1; }, function (u) { return u.gr ? u.gr.n + "/6" : "–"; }], [L("Cari oran", "Current ratio"), function (u) { return u.gr && u.gr.cr != null ? u.gr.cr : -1; }, function (u) { return u.gr ? num(u.gr.cr, 2) : "–"; }, "hm"], [L("Fiyat / maddi özsermaye", "Price / tangible book"), function (u) { return u.gr && u.gr.ptb != null ? u.gr.ptb : 1e9; }, function (u) { return u.gr ? num(u.gr.ptb, 2) : "–"; }], pe]);
-  if (t === "ey") return base.concat([ey, pe, pb, mc]);
-  if (t === "ws") return base.concat([[L("Teklif", "Offer"), function (u) { return u.ws && u.ws.offer || 0; }, function (u) { return u.ws && u.ws.offer != null ? num(u.ws.offer, 2) : "–"; }], [L("Fiyat", "Price"), function (u) { return u.p; }, function (u) { return num(u.p, 2); }, "hm"], [L("Fark", "Spread"), function (u) { return u.ws && u.ws.spread != null ? u.ws.spread : -1e9; }, function (u) { return u.ws ? pct(u.ws.spread) : "–"; }], [L("Durum", "Status"), function (u) { return u.ws ? u.ws.status : ""; }, function (u) { return u.ws ? esc(wsStat(u.ws)) : "–"; }, "hm"]]);
-  return base.concat([ey, pe, pb, nnr, mc]);
+function rsiCell(u) { return u.rsi == null ? "–" : '<span class="' + (u.q3 ? "ok" : "") + '">' + num(u.rsi, 1) + "</span>"; }
+function cols() {
+  return [[L("Kod", "Code"), function (u) { return u.c; }, function (u) { return '<span class="tk">' + esc(u.c) + "</span>"; }],
+    [L("Şirket", "Company"), function (u) { return fold(u.n); }, function (u) { return esc(u.n) + chips(u); }, "nm"],
+    [L("Aylık dolar RSI", "Monthly USD RSI"), function (u) { return u.rsi == null ? 1e9 : u.rsi; }, rsiCell],
+    [L("12 ay (dolar)", "12 months (USD)"), function (u) { return u.ch12 == null ? 1e9 : u.ch12; }, function (u) { return pct(u.ch12, 0); }, "hm"],
+    [L("Gelecek", "Future"), function (u) { return { yes: 0, unsure: 1, no: 2 }[u.q1] == null ? 3 : { yes: 0, unsure: 1, no: 2 }[u.q1]; }, function (u) { return vd(u.q1); }, "hm"],
+    [L("Yönetim", "Management"), function (u) { return { yes: 0, unsure: 1, no: 2 }[u.q2] == null ? 3 : { yes: 0, unsure: 1, no: 2 }[u.q2]; }, function (u) { return vd(u.q2); }, "hm"],
+    [L("Piyasa değeri", "Market cap"), function (u) { return u.m; }, function (u) { return tlS(u.m); }],
+    [L("F/K", "P/E"), function (u) { return u.pe == null ? 1e9 : u.pe; }, function (u) { return num(u.pe); }, "hm"],
+    [L("PD/DD", "P/B"), function (u) { return u.pb == null ? 1e9 : u.pb; }, function (u) { return num(u.pb); }, "hm"]];
 }
 function chips(u) {
   var s = "";
-  u.L.forEach(function (k) { s += '<span class="chip on">' + esc(lensName(k)) + "</span>"; });
-  u.near.forEach(function (k) { s += '<span class="chip nr">' + esc(lensName(k)) + "</span>"; });
+  if (u.st === "castle") s += '<span class="chip on">' + esc(L("kale", "castle")) + "</span>";
+  if (u.st === "watch") s += '<span class="chip nr">' + esc(L("fiyatı bekliyor", "waiting on price")) + "</span>";
   if (isOut(u)) s += '<span class="chip bad">' + esc(L("kırmızı bayrak", "red flag")) + "</span>";
   else if (u.flags) s += '<span class="chip nr">' + esc(L("uyarı", "warning")) + "</span>";
-  if (u.L.length && !u.rd && !isOut(u)) s += '<span class="chip" title="' + esc(L("Bu şirketin KAP bildirimleri ve gündemi henüz okunmadı", "This company's filings and news have not been read yet")) + '">' + esc(L("okunmadı", "not yet read")) + "</span>";
+  if (u.st === "unread") s += '<span class="chip" title="' + esc(L("Fiyat kuralını sağlıyor; işin geleceği ve yönetimi henüz okunmadı", "Meets the price rule; its future and management have not been read yet")) + '">' + esc(L("okunmadı", "not yet read")) + "</span>";
   return s;
 }
 function rowsFor(t) {
@@ -237,216 +237,168 @@ function rowsFor(t) {
   var xs = D.U.filter(function (u) {
     if (q) return fold(u.c).indexOf(q) === 0 || fold(u.n).indexOf(q) >= 0;
     if (!inTab(u, t)) return false;
-    if (t !== "ws" && t !== "all" && t !== "out" && !S.small && !u.big) return false;
+    if (t !== "all" && t !== "out" && !S.small && !u.big) return false;
     return true;
   });
-  var cs = cols(t), k = S.sort == null ? defaultSort(t) : S.sort, dir = S.sort == null ? defaultDir(t) : S.dir;
+  var cs = cols(), k = S.sort == null ? defaultSort(t) : S.sort, dir = S.sort == null ? defaultDir(t) : S.dir;
   var f = cs[k] ? cs[k][1] : cs[0][1];
   xs.sort(function (a, b) { var x = f(a), y = f(b); return (x < y ? -1 : x > y ? 1 : 0) * dir || (b.m - a.m); });
   return xs;
 }
-function defaultSort(t) { return t === "all" ? 6 : t === "ws" ? 4 : 2; }
-function defaultDir(t) { return t === "nn" ? 1 : -1; }
+function defaultSort(t) { return t === "all" || t === "out" ? 6 : 2; }
+function defaultDir(t) { return t === "all" || t === "out" ? -1 : 1; }
 
 function counts() {
-  var c = { any: 0, nn: 0, gr: 0, ey: 0, ws: 0, near: 0, out: 0, all: D.U.length };
+  var c = { castle: 0, price: 0, unread: 0, fail: 0, watch: 0, out: 0, all: D.U.length };
   D.U.forEach(function (u) {
     if (isOut(u)) c.out++;
-    if (!S.small && !u.big) { if (u.ws && u.ws.st !== "closed") c.ws++; return; }
-    if (u.L.length) c.any++; if (u.near.length) c.near++;
-    u.L.forEach(function (k) { if (k !== "ws") c[k]++; });
-    if (u.ws && u.ws.st !== "closed") c.ws++;
+    if (!S.small && !u.big) return;
+    if (u.q3 === true) c.price++;
+    if (u.st && c[u.st] != null) c[u.st]++;
   });
   return c;
 }
 
 function renderMain() {
   var c = counts(), m = $("#main");
-  var h = '<div><h1>' + esc(L("Borsa İstanbul'da fiyatı değerinin altında kalanlar", "Borsa İstanbul stocks priced below their value")) + '</h1></div>' +
-    '<p class="lead">' + esc(L("Buffett'ın küçük bir ortaklık yönettiği yıllardaki (1956-1969) gibi: hendek aranmaz, ucuzluk aranır. Bütün şirketler dört mercekle taranır: net-net, Graham ölçütleri, kâr verimi ve özel durumlar. Bir mercekten geçmek \"ölçütü geçti\" demektir; al-sat önerisi değildir.",
-      "As in the years when Buffett ran a small partnership (1956-1969): we look for cheapness, not moats. Every company is screened through four lenses: net-net, Graham criteria, earnings yield and special situations. Passing a lens means \"it met the criterion\"; it is not a recommendation.")) + '</p>';
-  h += '<div class="kpis">' + ["any", "nn", "gr", "ey", "ws"].map(function (k) {
-    return '<button class="kpi' + (k === "any" ? " hot" : "") + '" data-tab="' + k + '"><b>' + (HAS_FIN || (k !== "nn" && k !== "gr") ? c[k] : "…") + "</b><span>" + esc(tabName(k)) + "</span></button>";
-  }).join("") +
-    '<div class="kpi"><b>' + pct(R.hurdle, 1) + "</b><span>" + esc(L("kâr verimi eşiği", "earnings-yield hurdle")) + "</span></div>" +
-    '<div class="kpi"><b>' + pct(R.y10, 2) + "</b><span>" + esc(L("10 yıllık tahvil", "10-year bond")) + "</span></div></div>";
-  if (!HAS_FIN) h += '<p class="warn">' + esc(L("Bilanço verisi henüz gelmedi. Net-net ve Graham mercekleri, veri toplayıcının mali tabloları ilk getirdiği gün dolacak. Şimdilik kâr verimi ve özel durumlar çalışıyor.",
-    "Balance-sheet data has not arrived yet. The net-net and Graham lenses will fill in on the first day the collector brings the financial statements. For now the earnings-yield and special-situation lenses work.")) + "</p>";
+  var h = '<div><h1>' + esc(L("Borsa İstanbul'da üç soruyu geçen şirketler", "Borsa İstanbul companies that pass three questions")) + '</h1></div>' +
+    '<p class="lead">' + esc(L("Castle her şirkete üç soru sorar. İşin geleceği var mı, 10-20 yıl sonrası parlak mı? Yönetimi yetkin ve güvenilir, ortaklık yapısı düzgün mü? Fiyat kuralını sağlıyor mu (aylık dolar RSI'ı " + num(P.rsiMax, 0) + "'ın altında)? Üçünü de geçen şirket \"kale\"dir. Sonuç \"ölçütü geçti\" demektir; al-sat önerisi değildir.",
+      "Castle asks every company three questions. Does the business have a future, and is it bright 10-20 years out? Is management able and trustworthy, and the ownership structure sound? Does it meet the price rule (monthly US-dollar RSI below " + num(P.rsiMax, 0) + ")? A company that passes all three is a \"castle\". A result means \"it met the criterion\"; it is not a recommendation.")) + '</p>';
+  h += '<div class="kpis">' + ["castle", "price", "unread", "fail", "watch"].map(function (k) {
+    return '<button class="kpi' + (k === "castle" ? " hot" : "") + '" data-tab="' + k + '"><b>' + c[k] + "</b><span>" + esc(tabName(k)) + "</span></button>";
+  }).join("") + "</div>";
+  if (!D.counts.px) h += '<p class="warn">' + esc(L("Fiyat geçmişi henüz gelmedi; aylık dolar RSI'ı hesaplanamadığı için fiyat kuralı şu an ölçülemiyor.", "Price history has not arrived yet; the monthly US-dollar RSI cannot be computed, so the price rule cannot be measured for now.")) + "</p>";
+  else if (c.unread) h += '<p class="warn">' + esc(L("Fiyat kuralını sağlayan " + c.price + " şirketten " + c.unread + " tanesinin işi ve yönetimi henüz okunmadı. Okuma büyükten küçüğe, her gün sürüyor; kale listesi bu yüzden henüz tam değil.",
+    "Of the " + c.price + " companies that meet the price rule, " + c.unread + " have not had their business and management read yet. Reading goes on daily, largest first; the castle list is therefore not complete yet.")) + "</p>";
   h += '<div class="tabs" id="tabs" role="group">' + TABS.map(function (k) { return '<button data-tab="' + k + '" aria-pressed="' + (S.tab === k) + '">' + esc(tabName(k)) + " <i>" + c[k] + "</i></button>"; }).join("") + "</div>";
   h += '<div class="tools"><label><input type="checkbox" id="small"' + (S.small ? " checked" : "") + "> " + esc(L("küçük ve az işlem görenleri de göster", "include small and thinly traded")) + "</label><span>" +
-    esc(L("Küçük: piyasa değeri " + num(P.mcapMin, 0) + " milyon TL'nin ya da halka açık kısmı " + num(P.floatMin, 0) + " milyon TL'nin altında.", "Small: market cap below " + num(P.mcapMin, 0) + " million TL or free float below " + num(P.floatMin, 0) + " million TL.")) + "</span></div>";
+    esc(L("Küçük: piyasa değeri " + num(P.mcapMin, 0) + " milyon TL'nin ya da halka açık kısmı " + num(P.floatMin, 0) + " milyon TL'nin altında. Küçükler okunmaz.", "Small: market cap below " + num(P.mcapMin, 0) + " million TL or free float below " + num(P.floatMin, 0) + " million TL. Small companies are not read.")) + "</span></div>";
   h += '<p class="note">' + esc(tabNote(S.tab)) + "</p>";
-  var xs = rowsFor(S.tab), cs = cols(S.tab), k = S.sort == null ? defaultSort(S.tab) : S.sort, dir = S.sort == null ? defaultDir(S.tab) : S.dir;
-  if (!xs.length) h += '<p class="empty">' + esc(S.q ? L("Bu aramayla şirket bulunamadı.", "No company matches this search.") : L("Bu mercekten şu an geçen şirket yok.", "No company passes this lens right now.")) + "</p>";
+  var xs = rowsFor(S.tab), cs = cols(), k = S.sort == null ? defaultSort(S.tab) : S.sort, dir = S.sort == null ? defaultDir(S.tab) : S.dir;
+  if (!xs.length) h += '<p class="empty">' + esc(S.q ? L("Bu aramayla şirket bulunamadı.", "No company matches this search.") : L("Bu listede şu an şirket yok.", "No company is on this list right now.")) + "</p>";
   else {
     h += '<table class="tbl"><thead><tr>' + cs.map(function (c, i) { return '<th class="' + (c[3] || "") + '"' + (i === k ? ' aria-sort="' + (dir > 0 ? "ascending" : "descending") + '"' : "") + '><button data-sort="' + i + '">' + esc(c[0]) + "</button></th>"; }).join("") + "</tr></thead><tbody>" +
       xs.slice(0, S.n).map(function (u) { return '<tr data-c="' + esc(u.c) + '" aria-selected="' + (S.sel === u.c) + '">' + cs.map(function (c) { return '<td class="' + (c[3] || "") + '">' + c[2](u) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>";
     if (xs.length > S.n) h += '<button class="more" id="more">' + esc(L("Daha fazla göster (" + (xs.length - S.n) + " şirket daha)", "Show more (" + (xs.length - S.n) + " more)")) + "</button>";
   }
-  h += '<p class="note">' + esc(L("Veri: İş Yatırım (fiyat, F/K, PD/DD; " + tarih(META.asof) + " kapanışı) ve şirketlerin KAP'a gönderdiği mali tablolar. Özel durumlar KAP ve SPK bültenlerinden. Yatırım tavsiyesi değildir.",
-    "Data: İş Yatırım (price, P/E, P/B; close of " + tarih(META.asof) + ") and the financial statements companies file with KAP. Special situations from KAP and CMB bulletins. Not investment advice.")) + "</p>";
+  h += '<p class="note">' + esc(L("Veri: İş Yatırım (fiyat, piyasa değeri, F/K, PD/DD ve günlük fiyat geçmişi; " + tarih(META.asof) + " kapanışı). İlk iki sorunun yanıtı şirketlerin kendi belgelerinden ve haberlerden yazılır; kaynakları şirket sayfasındadır. Yatırım tavsiyesi değildir.",
+    "Data: İş Yatırım (price, market cap, P/E, P/B and daily price history; close of " + tarih(META.asof) + "). The answers to the first two questions are written from the companies' own documents and the news; sources are on the company page. Not investment advice.")) + "</p>";
   m.innerHTML = h;
 }
 function tabNote(t) {
   return {
-    any: L("En az bir mercekten geçen şirketler. Renkli etiket geçtiği merceği, çerçeveli etiket eşiğe yakın olduğu merceği gösterir.", "Companies that pass at least one lens. A filled tag shows a lens passed; an outlined tag a lens nearly passed."),
-    nn: L("Piyasa değeri, net dönen varlık değerinin (dönen varlıklar − bütün yükümlülükler − azınlık payları) üçte ikisinin altında. Şirket bugün kapansa ortaklara kalacak paranın altında fiyatlanıyor.", "Market value below two thirds of net current asset value (current assets − all liabilities − minority interests): priced below what shareholders would get if the company shut today."),
-    gr: L("Graham'ın girişimci yatırımcı için altı ölçütünün hepsini geçenler: güçlü bilanço, beş yıl zarar yok, temettü, kâr büyümesi ve maddi özsermayenin %120'si altında fiyat.", "Companies that pass all six of Graham's tests for the enterprising investor: strong balance sheet, no loss in five years, a dividend, earnings growth and a price below 120% of tangible book."),
-    ey: L("Reel kâr verimi " + pct(R.hurdle, 1) + " eşiğini geçenler. Eşik en az %" + num(P.r, 0) + "; reel tahvil getirisinin iki katı daha yüksekse o. Son 12 ay kârı son üç yılın ortalamasından yüksekse ortalama alınır.", "Real earnings yield at or above the " + pct(R.hurdle, 1) + " hurdle. The hurdle is at least " + num(P.r, 0) + "%, or twice the real bond yield if higher. If the last 12 months' profit is above the three-year average, the average is used."),
-    ws: L("Pay alım teklifi, ortaklıktan çıkarma, birleşme: ortaklara belli bir fiyat önerilen durumlar. Fark, teklif fiyatının bugünkü fiyata göre getirisidir; onay bekleyen teklif gerçekleşmeyebilir.", "Tender offers, squeeze-outs, mergers: situations where shareholders are offered a set price. The spread is the offer's return over today's price; an offer awaiting approval may not happen."),
-    out: L("Kaynağı belli bir sorun nedeniyle listelerden çıkarılan şirketler: kayyum, SPK yaptırımı, paylarda manipülasyon, süreklilik şüphesi, tek seferlik kâr. Nedeni ve kaynağı şirket sayfasında.", "Companies removed from the lists for a sourced problem: trustee, CMB sanction, manipulation in the shares, going-concern doubt, one-off profit. The reason and source are on the company page."),
-    near: L("Bir merceğin eşiğine yakın olanlar: NCAV'nin altında ama üçte ikisinin üstünde; Graham'ın altı ölçütünden beşini geçen; kâr verimi eşiğin %80'ini geçen; onay bekleyen teklif.", "Near a lens's line: below NCAV but above two thirds of it; five of Graham's six tests; earnings yield above 80% of the hurdle; an offer awaiting approval."),
+    castle: L("Üç soruyu da geçen şirketler: işin geleceği parlak, yönetim ve ortaklık yapısı sağlam, aylık dolar RSI'ı " + num(P.rsiMax, 0) + "'ın altında.", "Companies that pass all three questions: a bright future for the business, sound management and ownership, and a monthly US-dollar RSI below " + num(P.rsiMax, 0) + "."),
+    price: L("Aylık dolar RSI'ı " + num(P.rsiMax, 0) + "'ın altında olan şirketler. Yalnız bu şirketlerin işi ve yönetimi okunur.", "Companies whose monthly US-dollar RSI is below " + num(P.rsiMax, 0) + ". Only these companies have their business and management read."),
+    unread: L("Fiyat kuralını sağlayan ama işi ve yönetimi henüz okunmamış şirketler. Okuma büyükten küçüğe ilerler.", "Companies that meet the price rule but whose business and management have not been read yet. Reading proceeds from the largest down."),
+    fail: L("Fiyat kuralını sağlayan ama ilk iki sorudan birini geçemeyen şirketler; kırmızı bayraklılar da buradadır. Gerekçe şirket sayfasında.", "Companies that meet the price rule but fail one of the first two questions; red-flagged companies are here too. The reasoning is on the company page."),
+    watch: L("İşin geleceği ve yönetimi geçen, ama aylık dolar RSI'ı " + num(P.rsiMax, 0) + "'ın üstünde olan şirketler. RSI eşiğin altına inerse kale listesine girer.", "Companies whose future and management pass, but whose monthly US-dollar RSI is above " + num(P.rsiMax, 0) + ". If the RSI falls below the line they join the castle list."),
+    out: L("Kaynağı belli bir sorun nedeniyle ikinci soruyu geçemeyen şirketler: kayyum, SPK yaptırımı, paylarda manipülasyon, süreklilik şüphesi. Nedeni ve kaynağı şirket sayfasında.", "Companies that fail the second question for a sourced problem: trustee, CMB sanction, manipulation in the shares, going-concern doubt. The reason and source are on the company page."),
     all: L("Borsa İstanbul'daki bütün paylar.", "Every share on Borsa İstanbul.")
   }[t];
 }
 
 /* ---------- şirket defteri ---------- */
-function yes(b) { return b ? '<span class="ok" aria-label="' + L("geçti", "passed") + '">✓</span>' : '<span class="no" aria-label="' + L("geçemedi", "failed") + '">✗</span>'; }
+function spark(u) {
+  var h = u.h || [];
+  if (h.length < 3) return "";
+  var lo = Math.min.apply(null, h), hi = Math.max.apply(null, h), W = 300, H = 70, n = h.length;
+  var pts = h.map(function (v, i) { return (i ? "L" : "M") + (i * W / (n - 1)).toFixed(1) + " " + (H - 4 - (hi > lo ? (v - lo) / (hi - lo) : 0.5) * (H - 8)).toFixed(1); }).join(" ");
+  var p = String(u.hm || "").split("-"), y0 = p.length === 2 ? new Date(+p[0], +p[1] - 1 - (n - 1), 1) : null;
+  var first = y0 ? y0.getFullYear() + "-" + ("0" + (y0.getMonth() + 1)).slice(-2) : "";
+  return '<p class="note">' + esc(L("Ay sonu dolar fiyatı, son beş yıl", "Month-end price in US dollars, last five years")) + '</p><svg class="spark" viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="none" role="img" aria-label="' + esc(L("Ay sonu dolar fiyatı", "Month-end price in US dollars")) + '"><path d="' + pts + '"/></svg>' +
+    '<div class="spark-x"><span>' + esc(ay(first)) + " · " + usd(h[0]) + "</span><span>" + esc(ay(u.hm)) + " · " + usd(h[n - 1]) + "</span></div>";
+}
+function statusLine(u) {
+  if (u.st === "castle") return L("Üç soruyu da geçti: kale.", "Passes all three questions: a castle.");
+  if (u.st === "unread") return L("Fiyat kuralını sağlıyor; işin geleceği ve yönetimi henüz okunmadı.", "Meets the price rule; its future and management have not been read yet.");
+  if (u.st === "fail") return L("Fiyat kuralını sağlıyor, ama ilk iki sorudan en az birini geçemedi.", "Meets the price rule, but fails at least one of the first two questions.");
+  if (u.st === "watch") return L("İşin geleceği ve yönetimi geçti; fiyat kuralı şu an sağlanmıyor.", "Its future and management pass; the price rule is not met right now.");
+  if (u.rsi == null) return L("Aylık dolar RSI'ı hesaplanamadı; fiyat kuralı ölçülemiyor.", "The monthly US-dollar RSI could not be computed; the price rule cannot be measured.");
+  return L("Fiyat kuralını sağlamıyor; bu yüzden işi ve yönetimi okunmadı.", "Does not meet the price rule, so its business and management have not been read.");
+}
+function qCard(title, v, body, on) { return '<section class="lens' + (on ? " on" : "") + '"><h3>' + esc(title) + "<small>" + vd(v) + "</small></h3>" + body + "</section>"; }
 function renderPanel() {
   var p = $("#panel"), u = BY[S.sel];
   if (!u) { $("#side").hidden = window.innerWidth <= 860; p.innerHTML = intro(); return; }
   $("#side").hidden = false;
+  var w = u.view, out = isOut(u);
   var h = '<button class="back" id="close">' + esc(L("← Listeye dön", "← Back to the list")) + "</button>";
   h += '<div class="head"><h2><span class="tk">' + esc(u.c) + "</span> " + esc(u.n) + '</h2><p class="sec">' + esc(u.s) + " · " + esc(L("son bilanço: ", "latest accounts: ") + donem(u.per)) + "</p></div>";
+  h += '<p class="rd"' + (u.st === "castle" ? "" : ' style="border-color:var(--line)"') + ">" + esc(statusLine(u)) + "</p>";
+  var unread = '<p class="note">' + esc(u.q3 ? L("Henüz okunmadı. Okuma büyükten küçüğe ilerliyor.", "Not read yet. Reading proceeds from the largest down.") : L("Yalnız fiyat kuralını sağlayan şirketler okunur.", "Only companies that meet the price rule are read.")) + "</p>";
+  var old = w && w.old ? '<p class="note">' + esc(L("Bu görüş " + tarih(w.date) + " tarihli ve süresi doldu; yeniden okunacak.", "This view is dated " + tarih(w.date) + " and has expired; it will be read again.")) + "</p>" : "";
+  // 1
+  h += qCard(L("1. İşin geleceği", "1. The future of the business"), u.q1, w ? '<p class="txt">' + esc(T(w.future)) + "</p>" + old : unread, u.q1 === "yes");
+  // 2
+  var b2 = "";
+  if (out) b2 += '<p class="note">' + esc(L("Kırmızı bayrak nedeniyle geçemedi; ayrıntı aşağıda.", "Fails because of a red flag; details below.")) + "</p>";
+  b2 += w ? '<p class="txt">' + esc(T(w.mgmt)) + "</p>" + old : (out ? "" : unread);
+  h += qCard(L("2. Yönetim ve ortaklık yapısı", "2. Management and ownership"), u.q2, b2, u.q2 === "yes");
+  // 3
+  var b3 = u.rsi == null ? '<p class="note">' + esc(L("RSI için en az " + (P.rsiLen + 1) + " aylık fiyat geçmişi gerekir" + (u.mo ? "; bu payın " + u.mo + " ayı var." : "; bu payın fiyat geçmişi gelmedi."), "The RSI needs at least " + (P.rsiLen + 1) + " months of price history" + (u.mo ? "; this share has " + u.mo + "." : "; no price history arrived for this share."))) + "</p>" :
+    '<dl class="kv"><dt>' + L("Aylık dolar RSI (" + P.rsiLen + " ay)", "Monthly US-dollar RSI (" + P.rsiLen + " months)") + "</dt><dd>" + num(u.rsi, 1) + "</dd>" +
+    "<dt>" + L("Eşik", "Line") + "</dt><dd>" + L(num(P.rsiMax, 0) + "'ın altı", "below " + num(P.rsiMax, 0)) + "</dd>" +
+    "<dt>" + L("Dolar fiyatı", "Price in US dollars") + "</dt><dd>" + usd(u.usd) + "</dd>" +
+    "<dt>" + L("Son 12 ayda dolar değişimi", "Change in US dollars over 12 months") + "</dt><dd>" + pct(u.ch12, 0) + "</dd>" +
+    "<dt>" + L("Son beş yılın ay sonu zirvesine uzaklık", "Distance from the five-year month-end high") + "</dt><dd>" + pct(u.dd, 0) + "</dd></dl>";
+  b3 += spark(u);
+  h += qCard(L("3. Fiyat kuralı", "3. The price rule"), u.q3 == null ? null : (u.q3 ? "yes" : "no"), b3, u.q3 === true);
+  if (w) h += '<p class="note">' + esc(L("İlk iki soru " + tarih(w.date) + " tarihinde okundu. Bunlar yargıdır; gerekçesi yukarıda, kaynakları aşağıda.", "The first two questions were read on " + tarih(w.date) + ". They are judgements; the reasoning is above and the sources below.")) + "</p>" + srcList(w.sources);
   (u.flags || []).forEach(function (f) {
-    var out = (f.sev || "out") === "out";
-    h += '<div class="flag' + (out ? "" : " warn") + '"><p><b>' + esc(out ? L("Kırmızı bayrak: listelerden çıkarıldı", "Red flag: removed from the lists") : L("Uyarı", "Warning")) + "</b> · " + esc(flagKind(f.k)) + (f.date ? " · " + tarih(f.date) : "") + (f.until ? L(" (geçerlilik: " + tarih(f.until) + "'e kadar)", " (in force until " + tarih(f.until) + ")") : "") + "</p><p>" + esc(T(f)) + "</p>" + srcList(f.sources) + "</div>";
+    var o = (f.sev || "out") === "out";
+    h += '<div class="flag' + (o ? "" : " warn") + '"><p><b>' + esc(o ? L("Kırmızı bayrak: ikinci soruyu geçemez", "Red flag: fails the second question") : L("Uyarı", "Warning")) + "</b> · " + esc(flagKind(f.k)) + (f.date ? " · " + tarih(f.date) : "") + (f.until ? L(" (geçerlilik: " + tarih(f.until) + "'e kadar)", " (in force until " + tarih(f.until) + ")") : "") + "</p><p>" + esc(T(f)) + "</p>" + srcList(f.sources) + "</div>";
   });
-  if (u.out && u.out.length) h += '<p class="note">' + esc(L("Bayrak olmasaydı geçeceği mercek: ", "Lens it would pass without the flag: ")) + u.out.map(lensName).join(", ") + "</p>";
-  if (u.rd) h += '<p class="rd">' + esc(L("Okundu (" + tarih(u.rd.date) + "): ", "Read (" + tarih(u.rd.date) + "): ")) + esc(LANG === "en" && u.rd.en ? u.rd.en : u.rd.tr) + "</p>";
-  else if (u.L.length) h += '<p class="rd" style="border-color:var(--line)">' + esc(L("Bu şirketin KAP bildirimleri ve gündemi henüz okunmadı; kırmızı bayrak olup olmadığı bilinmiyor.", "This company's filings and news have not been read yet; whether it carries a red flag is unknown.")) + "</p>";
-  h += '<p>' + (u.L.length ? esc(L("Geçtiği mercek: ", "Lenses passed: ")) + u.L.map(function (k) { return '<span class="chip on">' + esc(lensName(k)) + "</span>"; }).join("") : esc(L("Hiçbir mercekten geçmedi.", "Passes no lens."))) +
-       (u.near.length ? " " + esc(L("Eşikte: ", "Near: ")) + u.near.map(function (k) { return '<span class="chip nr">' + esc(lensName(k)) + "</span>"; }).join("") : "") + "</p>";
   h += '<dl class="facts"><div><dt>' + L("Fiyat", "Price") + "</dt><dd>" + num(u.p, 2) + " TL</dd></div><div><dt>" + L("Piyasa değeri", "Market cap") + "</dt><dd>" + tl(u.m) + (u.f != null ? "<small>" + L("halka açık ", "free float ") + pct(u.f, 0) + "</small>" : "") + "</dd></div>" +
        "<div><dt>" + L("F/K", "P/E") + "</dt><dd>" + num(u.pe) + "</dd></div><div><dt>" + L("PD/DD", "P/B") + "</dt><dd>" + num(u.pb) + "</dd></div></dl>";
-  if (!u.big) h += '<p class="note">' + esc(L("Küçük ya da az işlem gören bir pay: alırken ve satarken fiyat çok oynayabilir.", "A small or thinly traded share: the price can move a lot on buying or selling.")) + "</p>";
-  // net-net
-  if (u.nn) {
-    var nn = u.nn;
-    h += '<section class="lens' + (u.L.indexOf("nn") >= 0 ? " on" : "") + '"><h3>' + esc(lensName("nn")) + "<small>" + (nn.r != null ? L("fiyat / NCAV ", "price / NCAV ") + num(nn.r, 2) : L("NCAV eksi", "NCAV negative")) + "</small></h3>" +
-      '<dl class="kv"><dt>' + L("Dönen varlıklar", "Current assets") + "</dt><dd>" + tl(nn.ca) + "</dd><dt>" + L("− Bütün yükümlülükler", "− Total liabilities") + "</dt><dd>" + tl(nn.tl) + "</dd>" +
-      (nn.mi ? "<dt>" + L("− Azınlık payları", "− Minority interests") + "</dt><dd>" + tl(nn.mi) + "</dd>" : "") +
-      '<dt class="sum">' + L("Net dönen varlık değeri (NCAV)", "Net current asset value (NCAV)") + '</dt><dd class="sum">' + tl(nn.ncav) + "</dd>" +
-      "<dt>" + L("Alım çizgisi (NCAV'nin üçte ikisi)", "Buy line (two thirds of NCAV)") + "</dt><dd>" + (nn.ncav > 0 ? tl(nn.ncav * P.nnBuy) : "–") + "</dd>" +
-      "<dt>" + L("Piyasa değeri", "Market cap") + "</dt><dd>" + tl(u.m) + "</dd>" +
-      "<dt>" + L("Nakit ve finansal yatırımlar", "Cash and financial investments") + "</dt><dd>" + tl(nn.cash) + "</dd><dt>" + L("Finansal borç", "Financial debt") + "</dt><dd>" + tl(nn.debt) + "</dd></dl>" +
-      '<p class="note">' + esc(nnNote(u)) + "</p></section>";
-  } else if (HAS_FIN) h += '<section class="lens"><h3>' + esc(lensName("nn")) + '</h3><p class="note">' + esc(u.fin_old ? L("Mali tablo eski dönemden (" + donem(u.fin_old) + "); yeni bilanço gelince hesaplanır.", "Financial statements are from an older period (" + donem(u.fin_old) + "); recalculated when the new balance sheet arrives.") : L("Bu şirkette ölçülmez (banka, sigorta, aracı kurum ya da mali tablosu gelmedi).", "Not measured for this company (bank, insurer, broker, or no statements yet).")) + "</p></section>";
-  // Graham
-  if (u.gr) {
-    var g = u.gr, ok = g.ok;
-    var lines = [
-      [ok.cr, L("Cari oran en az " + num(P.grCurrent, 1), "Current ratio at least " + num(P.grCurrent, 1)), L("Cari oran ", "Current ratio ") + num(g.cr, 2)],
-      [ok.debt, L("Uzun vadeli borç, net işletme sermayesinin %" + num(P.grDebtWC * 100, 0) + "'unu geçmiyor", "Long-term debt within " + num(P.grDebtWC * 100, 0) + "% of net working capital"), L("Uzun vadeli finansal borç ", "Long-term financial debt ") + tl(g.ltd) + L(", net işletme sermayesi ", ", net working capital ") + tl(g.wc)],
-      [ok.stable, L("Son " + P.grYears + " mali yılda zarar yok, son 12 ay kârda", "No loss in the last " + P.grYears + " fiscal years; profitable over the last 12 months"), g.loss.length ? L("Zarar yılı: ", "Loss years: ") + g.loss.join(", ") : L(g.yrs + " yılın verisi var", g.yrs + " years of data")],
-      [ok.div, L("Temettü ödüyor", "Pays a dividend"), g.div ? L("Son mali yılda ya da bu yıl temettü ödendi", "Dividend paid in the last fiscal year or this year") : L("Son mali yılda temettü ödenmedi", "No dividend paid in the last fiscal year")],
-      [ok.growth, L("Son yılın reel kârı dört yıl öncekinden yüksek", "Last year's real profit above four years earlier"), L("Reel değişim ", "Real change ") + pct(g.g, 0)],
-      [ok.ptb, L("Fiyat, maddi özsermayenin %" + num(P.grPTB * 100, 0) + "'sinin altında", "Price below " + num(P.grPTB * 100, 0) + "% of tangible book"), L("Fiyat / maddi özsermaye ", "Price / tangible book ") + num(g.ptb, 2) + L(" (maddi özsermaye ", " (tangible book ") + tl(g.tang) + ")"]
-    ];
-    h += '<section class="lens' + (u.L.indexOf("gr") >= 0 ? " on" : "") + '"><h3>' + esc(lensName("gr")) + "<small>" + g.n + "/6</small></h3><ul class=\"chk\">" +
-      lines.map(function (l) { return "<li>" + yes(l[0]) + "<span>" + esc(l[1]) + "<small>" + esc(l[2]) + "</small></span></li>"; }).join("") + "</ul>" + npTable(g) + "</section>";
-  }
-  // kâr verimi
-  if (u.ey != null) {
-    h += '<section class="lens' + (u.L.indexOf("ey") >= 0 ? " on" : "") + '"><h3>' + esc(lensName("ey")) + "<small>" + pct(u.ey) + L(" / eşik ", " / hurdle ") + pct(R.hurdle) + "</small></h3>" +
-      '<dl class="kv"><dt>' + L("Son 12 ay kârı (piyasa değeri ÷ F/K)", "Last 12 months' profit (market cap ÷ P/E)") + "</dt><dd>" + tl(u.pe ? u.m / u.pe : null) + "</dd>" +
-      (u.e3 != null ? "<dt>" + L("Son üç mali yılın reel ortalaması", "Real average of the last three fiscal years") + "</dt><dd>" + tl(u.e3) + "</dd>" : "") +
-      "<dt>" + L("Reel kâr verimi", "Real earnings yield") + "</dt><dd>" + pct(u.ey) + "</dd>" +
-      "<dt>" + L("Eşik", "Hurdle") + "</dt><dd>" + pct(R.hurdle) + "</dd>" +
-      "<dt>" + L("Hissenin enflasyon dahil beklenen getirisi", "Stock's expected return including inflation") + "</dt><dd>" + (R.pi != null ? pct(((1 + u.ey / 100) * (1 + R.pi / 100) - 1) * 100) : "–") + "</dd>" +
-      "<dt>" + L("10 yıllık devlet tahvili", "10-year government bond") + "</dt><dd>" + pct(R.y10, 2) + "</dd></dl>" +
-      '<p class="note">' + esc((u.eavg ? L("Son 12 ayın kârı üç yıllık ortalamanın üstünde; ortalama kullanıldı. ", "The last 12 months' profit is above the three-year average; the average was used. ") : "") +
-        (u.nom ? L("Bu şirket enflasyon muhasebesi uygulamıyor: kârından, özsermayesini enflasyona karşı korumak için gereken pay düşüldü. ", "This company does not use inflation accounting: the part of profit needed to keep its equity whole against inflation was deducted. ") : "") +
-        (u.eyw ? L("F/K 2,5'in altında: kârın büyük kısmı tek seferlik bir kazanç olabilir; bilançonun dipnotlarına bakılmalı.", "P/E below 2.5: much of the profit may be a one-off gain; the notes to the accounts need checking.") : "")) + "</p></section>";
-  } else if (u.veh) h += '<section class="lens"><h3>' + esc(lensName("ey")) + '</h3><p class="note">' + esc(L("GYO ve yatırım ortaklıklarında kâr çoğunlukla değerleme kazancıdır; kâr verimi ve Graham ölçütleri uygulanmaz. Net-net (varlıklarının değeri) bakılır.", "For REITs and investment trusts profit is mostly revaluation gains; the earnings-yield and Graham lenses do not apply. Net-net (asset value) does.")) + "</p></section>";
-  // özel durum
-  if (u.ws) {
-    var w = u.ws;
-    h += '<section class="lens' + (u.L.indexOf("ws") >= 0 ? " on" : "") + '"><h3>' + esc(lensName("ws")) + "<small>" + esc(wsType(w.type)) + "</small></h3>" +
-      '<dl class="kv"><dt>' + L("Teklif fiyatı", "Offer price") + "</dt><dd>" + (w.offer != null ? num(w.offer, 2) + " TL" : L("belli değil", "not set")) + "</dd>" +
-      "<dt>" + L("Bugünkü fiyat", "Today's price") + "</dt><dd>" + num(u.p, 2) + " TL</dd>" +
-      "<dt>" + L("Fark", "Spread") + "</dt><dd>" + pct(w.spread) + "</dd>" +
-      (w.ann != null ? "<dt>" + L("Yıllık getiri (ödeme tarihine göre)", "Annualised return (to payment date)") + "</dt><dd>" + pct(w.ann) + "</dd>" : "") +
-      "<dt>" + L("Teklif eden", "Offerer") + "</dt><dd>" + esc(w.offerer || "–") + "</dd>" +
-      "<dt>" + L("Durum", "Status") + "</dt><dd>" + esc(wsStat(w)) + "</dd>" +
-      (w.end ? "<dt>" + L("Son gün", "Ends") + "</dt><dd>" + tarih(w.end) + "</dd>" : "") + "</dl>" +
-      '<p class="txt">' + esc(T(w)) + "</p>" + srcList(w.sources) + "</section>";
-  }
-  // eski rapor
-  var r = D.R[u.c];
-  if (r) {
-    h += "<h3>" + esc(L("Şirket notları", "Company notes")) + '</h3><p class="note">' + esc(L("Castle'ın önceki (hendek) yöntemiyle " + donem(r.per) + " bilançosuna göre yazıldı; puanlar artık kullanılmıyor.", "Written under Castle's earlier (moat) method, on the " + donem(r.per) + " accounts; the scores are no longer used.")) + "</p>";
-    ["business", "latest"].forEach(function (k) { var t = LANG === "en" && r.en ? r.en[k] : r[k]; if (t) h += '<p class="txt">' + esc(t) + "</p>"; });
-    var rs = LANG === "en" && r.en && r.en.risks ? r.en.risks : r.risks;
-    if (rs && rs.length) h += "<h3>" + esc(L("Riskler", "Risks")) + '</h3><ul class="ul">' + rs.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
-    h += srcList(r.sources);
-  }
+  if (!u.big) h += '<p class="note">' + esc(L("Küçük ya da az işlem gören bir pay: büyüklük süzgecinin altında kaldığı için okunmaz.", "A small or thinly traded share: below the size filter, so it is not read.")) + "</p>";
   p.innerHTML = h;
   $("#side").scrollTop = 0;
-}
-function nnNote(u) {
-  var nn = u.nn;
-  if (nn.r == null) return L("Yükümlülükler dönen varlıkları aşıyor: net-net değil.", "Liabilities exceed current assets: not a net-net.");
-  var s = nn.r <= P.nnBuy ? L("Piyasa değeri NCAV'nin üçte ikisinin altında: Graham'ın net-net alım çizgisi. ", "Market cap below two thirds of NCAV: Graham's net-net buy line. ") : nn.r <= 1 ? L("Piyasa değeri NCAV'nin altında ama üçte ikisinin üstünde. ", "Market cap below NCAV but above two thirds of it. ") : L("Piyasa değeri NCAV'nin üstünde. ", "Market cap above NCAV. ");
-  if (u.pe == null || u.pe <= 0) s += L("Şirket zarar ediyor: zarar sürerse NCAV eriyebilir. ", "The company is loss-making: NCAV can shrink if losses continue. ");
-  if (nn.inv != null && nn.ca) s += L("Dönen varlıkların " + pct(100 * nn.inv / nn.ca, 0) + "'i stok; stok tasfiyede defter değerinin altında satılabilir.", pct(100 * nn.inv / nn.ca, 0) + " of current assets is inventory, which can sell below book value in a liquidation.");
-  return s;
-}
-function npTable(g) {
-  var ys = Object.keys(g.np || {}).sort();
-  if (!ys.length) return "";
-  return '<dl class="kv">' + ys.map(function (y) { return "<dt>" + esc(L(y + " net kârı (ana ortaklık)", y + " net profit (parent)")) + "</dt><dd>" + tl(g.np[y]) + "</dd>"; }).join("") + "</dl>";
 }
 function srcList(s) {
   if (!s || !s.length) return "";
   return '<ul class="src">' + s.map(function (x) { return '<li><a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(LANG === "en" && x.te ? x.te : x.t) + "</a></li>"; }).join("") + "</ul>";
 }
 function intro() {
-  return "<h2>" + esc(L("Nasıl okunur", "How to read this")) + '</h2><p class="txt">' + esc(L("Listeden bir şirket seçince hesabı burada açılır: hangi mercekten neden geçtiği, rakamlarıyla.", "Pick a company from the list to see its workings here: which lens it passes and why, with the numbers.")) +
-    '</p><p class="txt">' + esc(L("Ucuz bir payın çoğu zaman bir nedeni vardır. Buffett ortaklık yıllarında bu yüzden tek bir paya değil, birçok ucuz paya küçük tutarlarla yayılırdı. Mercekler bir başlangıç listesidir; şirketin KAP bildirimleri ve dipnotları okunmadan karar verilmez.",
-      "A cheap share usually has a reason. That is why in his partnership years Buffett spread small amounts across many cheap shares rather than one. The lenses give a starting list; no decision should be made before reading the company's KAP filings and notes.")) +
-    '</p><p class="note">' + esc(L("Faiz: 10 yıllık devlet tahvili " + pct(R.y10, 2) + (R.y10_date ? " (" + tarih(R.y10_date) + ")" : "") + ", politika faizi " + pct(R.policy, 0) + ", yıllık enflasyon " + pct(R.pi, 2) + ". Reel tahvil getirisi " + pct(R.real) + ".",
-      "Rates: 10-year government bond " + pct(R.y10, 2) + (R.y10_date ? " (" + tarih(R.y10_date) + ")" : "") + ", policy rate " + pct(R.policy, 0) + ", annual inflation " + pct(R.pi, 2) + ". Real bond yield " + pct(R.real) + ".")) + "</p>" +
+  return "<h2>" + esc(L("Nasıl okunur", "How to read this")) + '</h2><p class="txt">' + esc(L("Listeden bir şirket seçince üç sorunun yanıtı burada açılır: işin geleceği, yönetim ve ortaklık yapısı, fiyat kuralı.", "Pick a company from the list to see the three answers here: the future of the business, management and ownership, and the price rule.")) +
+    '</p><p class="txt">' + esc(L("Önce fiyat kuralı süzer: aylık dolar RSI'ı " + num(P.rsiMax, 0) + "'ın altına inen şirketler ayrılır. Sonra yalnız bu şirketlerin işi ve yönetimi okunur. İlk iki soru rakam değil yargıdır; gerekçesi ve kaynakları şirket sayfasında yazar.",
+      "The price rule screens first: companies whose monthly US-dollar RSI has fallen below " + num(P.rsiMax, 0) + " are set apart. Then only those companies have their business and management read. The first two questions are judgements, not figures; the reasoning and sources are on the company page.")) +
+    '</p><p class="note">' + esc(L("Fiyat verisi: " + tarih(META.asof) + " kapanışı. RSI hesaplanan şirket: " + D.counts.px + " / " + D.counts.n + ".", "Price data: close of " + tarih(META.asof) + ". Companies with an RSI: " + D.counts.px + " / " + D.counts.n + ".")) + "</p>" +
     '<button class="ghost" id="method2">' + esc(L("Yöntemi oku", "Read the method")) + "</button>";
 }
 
 /* ---------- yöntem ---------- */
 function renderMethod() {
   var items = [
-    [L("Neden genç Buffett?", "Why young Buffett?"), L("Büyük paranın yatırımcısı yalnız büyük ve kaliteli şirketlere girebilir. Küçük parayla çalışan yatırımcının üstünlüğü başkadır: küçük, ilgi görmeyen, geçici olarak ucuz kalmış paylara girebilir. Buffett 1956-1969 arasındaki ortaklığında bunu yaptı ve yatırımlarını üçe ayırdı: değerinin altındaki paylar (\"generals\"), sonucu bir şirket olayına bağlı özel durumlar (\"workouts\") ve kontrol payları. Castle ilk ikisini tarar.",
-      "An investor with a lot of money can only buy large, high-quality companies. A small investor has a different edge: small, ignored, temporarily cheap shares. Buffett did this in his 1956-1969 partnership and split his investments into three: undervalued shares (\"generals\"), special situations whose outcome hangs on a corporate event (\"workouts\") and controlling stakes. Castle screens for the first two."), [], [["Buffett Partnership mektupları (1957-1970)", "Buffett Partnership letters (1957-1970)", "https://www.berkshirehathaway.com/"]]],
-    [lensName("nn"), L("Şirketin dönen varlıklarından (nakit, alacak, stok) bütün borçları ve azınlık paylarını düşünce kalan para NCAV'dir. Duran varlıklara (fabrika, arsa) sıfır değer verilir. Piyasa değeri bunun üçte ikisinin altındaysa şirket net-net'tir: Graham'ın en sevdiği, Buffett'ın ilk yıllarında en çok kazandırdığı av.", "NCAV is what is left of current assets (cash, receivables, inventory) after all debts and minority interests. Fixed assets (plant, land) count for nothing. If market value is below two thirds of that, the company is a net-net: Graham's favourite hunt and Buffett's biggest early earner."),
-      [L("Banka, sigorta, aracı kurum ve finansal kiralama şirketlerinde ölçülmez.", "Not measured for banks, insurers, brokers and leasing companies."), L("Zarar eden net-net'te NCAV eriyebilir; sayfa bunu yazar.", "In a loss-making net-net NCAV can shrink; the page says so.")], [["Graham, Akıllı Yatırımcı, 15. bölüm", "Graham, The Intelligent Investor, ch. 15", ""]]],
-    [lensName("gr"), L("Graham'ın girişimci yatırımcı için önerdiği altı ölçüt. Hepsi geçilmeli.", "Graham's six tests for the enterprising investor. All six must pass."),
-      [L("Cari oran (dönen varlıklar ÷ kısa vadeli yükümlülükler) en az " + num(P.grCurrent, 1) + ".", "Current ratio (current assets ÷ current liabilities) at least " + num(P.grCurrent, 1) + "."),
-       L("Uzun vadeli finansal borç, net işletme sermayesinin %" + num(P.grDebtWC * 100, 0) + "'unu geçmez.", "Long-term financial debt no more than " + num(P.grDebtWC * 100, 0) + "% of net working capital."),
-       L("Son " + P.grYears + " mali yılda zarar yok ve son 12 ay kârda.", "No loss in the last " + P.grYears + " fiscal years and profitable over the last 12 months."),
-       L("Temettü ödüyor.", "Pays a dividend."),
-       L("Son yılın kârı, enflasyondan arındırılınca, dört yıl öncekinden yüksek.", "Last year's profit, adjusted for inflation, above four years earlier."),
-       L("Piyasa değeri, maddi özsermayenin (ana ortaklık özsermayesi − maddi olmayan varlıklar − şerefiye) %" + num(P.grPTB * 100, 0) + "'sinin altında.", "Market value below " + num(P.grPTB * 100, 0) + "% of tangible book (parent equity − intangibles − goodwill).")], [["Graham, Akıllı Yatırımcı, 15. bölüm", "Graham, The Intelligent Investor, ch. 15", ""]]],
-    [lensName("ey"), L("Kâr verimi, F/K'nın tersidir: 100 TL'lik pay için yılda kaç TL kâr. Graham, kâr veriminin en az yüksek notlu tahvil faizinin iki katı olmasını isterdi. Türkiye'de şirketler enflasyon muhasebesi uyguladığı için kâr reeldir; bu yüzden tahvilin de reel getirisiyle karşılaştırılır. Eşik en az %" + num(P.r, 0) + ".",
-      "Earnings yield is the inverse of P/E: profit per year for every 100 TL of share price. Graham wanted it to be at least twice the yield on high-grade bonds. Turkish companies use inflation accounting, so profit is real; it is therefore compared with the real bond yield. The hurdle is at least " + num(P.r, 0) + "%."),
-      [L("Şu an: 10 yıllık tahvil " + pct(R.y10, 2) + ", enflasyon " + pct(R.pi, 2) + ", reel getiri " + pct(R.real) + ", eşik " + pct(R.hurdle) + ".", "Now: 10-year bond " + pct(R.y10, 2) + ", inflation " + pct(R.pi, 2) + ", real yield " + pct(R.real) + ", hurdle " + pct(R.hurdle) + "."),
-       L("Tek bir iyi yıl yanıltmasın diye, son 12 ayın kârı son üç mali yılın reel ortalamasından yüksekse ortalama alınır.", "So that one good year does not mislead, the three-year real average is used when it is below the last 12 months' profit."),
-       L("Enflasyon muhasebesi uygulamayan şirkette (banka, sigorta, kiralama) kârdan, özsermayeyi enflasyona karşı korumak için gereken pay düşülür.", "For companies without inflation accounting (banks, insurers, leasing) the part of profit needed to keep equity whole against inflation is deducted."),
-       L("GYO ve yatırım ortaklıklarına uygulanmaz.", "Not applied to REITs and investment trusts.")], []],
-    [lensName("ws"), L("Bir şirket olayı ortaklara belli bir fiyat önerdiğinde (pay alım teklifi, ortaklıktan çıkarma, birleşme, ayrılma hakkı) getiri borsanın genel gidişinden çok olayın gerçekleşmesine bağlıdır. Teklif açıksa ve ödeme tarihine göre yıllık getiri 10 yıllık tahvil faizini geçiyorsa listeye girer; onay bekleyen teklif \"eşikte\" görünür.",
-      "When a corporate event offers shareholders a set price (tender offer, squeeze-out, merger, exit right), the return depends on the event happening more than on the market. If the offer is open and its annualised return to the payment date beats the 10-year bond yield, it is listed; an offer awaiting approval shows as \"near\"."),
-      [L("Kayıtlar KAP bildirimlerinden ve SPK bültenlerinden elle tutulur; her birinin kaynağı şirket sayfasındadır.", "Entries are kept by hand from KAP filings and CMB bulletins; each one's sources are on the company page.")], []],
-    [L("Kırmızı bayrak", "Red flag"), L("Ucuz görünen bir pay çoğu zaman bir tuzaktır. Mercekten geçen her şirketin KAP bildirimleri ve gündemi okunur. Kaynağı belli şu olaylardan biri varsa şirket listelerden çıkarılır: kayyum ya da TMSF yönetimi; şirkete ya da yöneticilerine SPK yaptırımı; paylarında manipülasyon nedeniyle SPK suç duyurusu (bir yıl); işlem durdurma ya da Yakın İzleme Pazarı; denetçinin olumsuz görüşü ya da süreklilik şüphesi; ilişkili taraflara aktarılan para; kârın yarıdan fazlasının tek seferlik olması (varlık satışı, değerleme kazancı, vergi oranı değişikliğinden doğan ertelenmiş vergi geliri; o bilanço dönemi için). Geçici borsa tedbirleri (açığa satış ve kredili işlem yasağı) yalnız uyarıdır. Henüz okunmamış şirket \"okunmadı\" etiketiyle görünür.",
-      "A share that looks cheap is often a trap. The filings and news of every company that passes a lens are read. If one of these sourced events is found, the company is removed from the lists: a trustee or TMSF management; a CMB sanction on the company or its managers; a CMB criminal complaint for manipulation in its shares (for a year); a trading halt or the Close Monitoring Market; an adverse audit opinion or going-concern doubt; money moved to related parties; more than half of profit being one-off (an asset sale, a revaluation gain, deferred tax income from a tax-rate change; for that reporting period). Temporary exchange measures (short-selling and margin bans) are only a warning. A company not yet read shows a \"not yet read\" tag."), [], []],
-    [L("Ne değildir", "What it is not"), L("Bu bir süzgeçtir, yatırım tavsiyesi değildir. Sayfa \"ölçütü geçti\" der; \"al\" ya da \"sat\" demez.", "This is a screen, not investment advice. The page says \"met the criterion\"; it never says \"buy\" or \"sell\"."), [], []]
+    [L("Neden üç soru?", "Why three questions?"), L("Castle artık ucuzluk ölçütleriyle taramıyor. Uzun vadeli yatırımcının sorduğu üç soruya bakıyor: iş iyi mi ve iyi kalacak mı, başındakilere güvenilir mi, fiyat makul bir yerde mi. İlk ikisi şirketi tanımayı gerektirir ve rakamla ölçülmez; bu yüzden her şirket için yazılı bir gerekçe tutulur. Üçüncüsü tek bir sayıdır.",
+      "Castle no longer screens on cheapness measures. It looks at the three questions a long-term investor asks: is the business good and will it stay good, can the people running it be trusted, and is the price in a reasonable place. The first two take knowing the company and cannot be measured with a figure, so a written case is kept for each company. The third is a single number."), []],
+    [L("1. İşin geleceği", "1. The future of the business"), L("Şirketin işi 10-20 yıl sonra da var olacak mı, bugünkünden güçlü mü olacak? Bakılanlar:", "Will the company's business still exist in 10-20 years, and be stronger than today? What is looked at:"),
+      [L("Ürün ya da hizmete talep kalıcı mı, büyüyor mu?", "Is demand for the product or service lasting, and growing?"),
+       L("Rakiplerin kolay kopyalayamayacağı bir üstünlük var mı: marka, ölçek, maliyet, lisans, dağıtım ağı, müşterinin vazgeçme zorluğu?", "Is there an edge rivals cannot easily copy: brand, scale, cost, licence, distribution, switching costs?"),
+       L("Geçmişte sermayesi üzerinden iyi kazanmış mı, bunu borçsuz yapabilmiş mi?", "Has it earned well on its capital in the past, and done so without heavy debt?"),
+       L("İşi bozabilecek belli bir tehdit var mı: teknoloji, düzenleme, tek müşteriye ya da tek ürüne bağımlılık?", "Is there a clear threat to the business: technology, regulation, dependence on one customer or one product?"),
+       L("Yanıt \"geçti\", \"belirsiz\" ya da \"geçemedi\" olur. Yalnız \"geçti\" sayılır; emin olunamayan iş \"belirsiz\" kalır.", "The answer is \"passed\", \"unclear\" or \"did not pass\". Only \"passed\" counts; a business one cannot be sure of stays \"unclear\".")]],
+    [L("2. Yönetim ve ortaklık yapısı", "2. Management and ownership"), L("Şirketi yönetenler işini biliyor mu ve küçük ortağa dürüst davranıyor mu? Bakılanlar:", "Do the people running the company know their business and treat minority shareholders honestly? What is looked at:"),
+      [L("Kontrol kimde, halka açıklık ne kadar, imtiyazlı pay var mı?", "Who controls it, how much is free float, are there privileged shares?"),
+       L("Kâr nereye gidiyor: temettü, geri alım, yatırım; ilişkili taraflara para aktarılıyor mu?", "Where does profit go: dividends, buybacks, investment; is money moved to related parties?"),
+       L("Sermaye artırımları ve satın almalar küçük ortağın lehine mi oldu?", "Have capital increases and acquisitions worked for minority shareholders?"),
+       L("Denetçi görüşü temiz mi; SPK yaptırımı, kayyum, manipülasyon soruşturması var mı?", "Is the audit opinion clean; is there a CMB sanction, a trustee, a manipulation inquiry?"),
+       L("Kırmızı bayraklı şirket bu soruyu geçemez: kayyum ya da TMSF yönetimi; şirkete ya da yöneticilerine SPK yaptırımı; paylarında manipülasyon nedeniyle SPK suç duyurusu (bir yıl); işlem durdurma ya da Yakın İzleme Pazarı; olumsuz denetçi görüşü ya da süreklilik şüphesi; ilişkili taraflara aktarılan para. Geçici borsa tedbirleri yalnız uyarıdır.",
+         "A red-flagged company fails this question: a trustee or TMSF management; a CMB sanction on the company or its managers; a CMB criminal complaint for manipulation in its shares (for a year); a trading halt or the Close Monitoring Market; an adverse audit opinion or going-concern doubt; money moved to related parties. Temporary exchange measures are only a warning.")]],
+    [L("3. Fiyat kuralı", "3. The price rule"), L("Payın aylık dolar RSI'ı " + num(P.rsiMax, 0) + "'ın altındaysa fiyat kuralı sağlanır. RSI (göreli güç endeksi) 0 ile 100 arasında bir sayıdır; son aylardaki düşüşler yükselişlere ağır bastıkça küçülür.",
+      "The price rule is met when the share's monthly US-dollar RSI is below " + num(P.rsiMax, 0) + ". The RSI (relative strength index) runs from 0 to 100; it falls as declines in recent months outweigh the rises."),
+      [L("Fiyat dolara çevrilir: her ayın son işlem günündeki düzeltilmiş kapanış (bedelli, bedelsiz ve temettüye göre) o günün dolar kuruna bölünür. Böylece enflasyon ve kur etkisi ayıklanır.", "The price is converted to US dollars: the adjusted close (for rights issues, bonus issues and dividends) on the last trading day of each month is divided by that day's dollar rate. This strips out inflation and the exchange rate."),
+       L("RSI " + P.rsiLen + " aylıktır ve Wilder yöntemiyle hesaplanır; içinde bulunulan ay, son kapanışıyla hesaba girer.", "The RSI is over " + P.rsiLen + " months, computed by Wilder's method; the current month enters with its latest close."),
+       L("En az " + (P.rsiLen + 1) + " aylık fiyat geçmişi gerekir; yeni halka arz edilen şirketlerde hesaplanmaz.", "At least " + (P.rsiLen + 1) + " months of price history are needed; it is not computed for newly listed companies."),
+       L("Kural yalnız fiyatın nerede durduğunu söyler; şirketin değeri hakkında bir şey söylemez. Değer sorusu ilk iki sorudadır.", "The rule only says where the price stands; it says nothing about what the company is worth. The question of worth sits in the first two.")]],
+    [L("Sıra ve kapsam", "Order and coverage"), L("Önce fiyat kuralı süzer; yalnız onu sağlayan şirketlerin işi ve yönetimi okunur. Okuma büyükten küçüğe ilerler; henüz okunmamış şirket \"okunmadı\" etiketiyle görünür. Bir görüş bir yıl geçerlidir. İlk iki soruyu geçip fiyatı eşiğin üstüne çıkan şirket \"fiyatı bekleyen\" listesinde kalır.",
+      "The price rule screens first; only companies that meet it have their business and management read. Reading goes from the largest down; a company not yet read shows a \"not yet read\" tag. A view holds for a year. A company that passes the first two questions but whose price rises above the line stays on the \"waiting on price\" list."),
+      [L("Büyüklük süzgeci: piyasa değeri " + num(P.mcapMin, 0) + " milyon TL'nin ya da halka açık kısmı " + num(P.floatMin, 0) + " milyon TL'nin altındaki şirketler okunmaz.", "Size filter: companies with a market cap below " + num(P.mcapMin, 0) + " million TL or a free float below " + num(P.floatMin, 0) + " million TL are not read.")]],
+    [L("Ne değildir", "What it is not"), L("Bu bir süzgeçtir, yatırım tavsiyesi değildir. Sayfa \"ölçütü geçti\" der; \"al\" ya da \"sat\" demez. İlk iki sorunun yanıtı bir okumaya dayanan yargıdır ve yanlış olabilir.", "This is a screen, not investment advice. The page says \"met the criterion\"; it never says \"buy\" or \"sell\". The answers to the first two questions are judgements based on a reading and can be wrong."), []]
   ];
   var h = '<div class="sheet-top"><h2>' + esc(L("Yöntem", "Method")) + '</h2><button class="ghost" id="shut">' + esc(L("Kapat", "Close")) + '</button></div><ol class="mlist">' +
-    items.map(function (it) { return "<li><b>" + esc(it[0]) + "</b>" + esc(it[1]) + (it[2].length ? "<ul>" + it[2].map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") +
-      it[3].map(function (s) { return "<small>" + (s[2] ? '<a href="' + esc(s[2]) + '" target="_blank" rel="noopener">' + esc(L(s[0], s[1])) + "</a>" : esc(L(s[0], s[1]))) + "</small>"; }).join("") + "</li>"; }).join("") + "</ol>";
+    items.map(function (it) { return "<li><b>" + esc(it[0]) + "</b>" + esc(it[1]) + (it[2].length ? "<ul>" + it[2].map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") + "</li>"; }).join("") + "</ol>";
   var dn = LANG === "en" && META.en && META.en.data_notes ? META.en.data_notes : META.data_notes;
   if (dn && dn.length) h += "<h3>" + esc(L("Veri notları", "Data notes")) + '</h3><ul class="ul">' + dn.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
-  var rs = [];
-  if (R.y10_src) rs.push({ t: L("10 yıllık tahvil: ", "10-year bond: ") + R.y10_src, u: R.y10_url });
-  if (R.policy_src) rs.push({ t: L("Politika faizi: ", "Policy rate: ") + R.policy_src, u: R.policy_url });
-  if (R.pi_src) rs.push({ t: L("Enflasyon: ", "Inflation: ") + R.pi_src, u: R.pi_url });
-  if (rs.length) h += "<h3>" + esc(L("Faiz kaynakları", "Rate sources")) + '</h3><ul class="src">' + rs.map(function (x) { return "<li>" + (x.u ? '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t) + "</a>" : esc(x.t)) + "</li>"; }).join("") + "</ul>";
   $("#sheetin").innerHTML = h;
 }
 
@@ -466,7 +418,7 @@ function select(c) { S.sel = c; renderPanel(); renderMain(); setHash(c ? c.toLow
 function applyStatic() {
   document.documentElement.lang = LANG; $("#app").lang = LANG;
   if (window.CASTLE_HEAD) { try { document.title = L(CASTLE_HEAD.title.tr, CASTLE_HEAD.title.en); var md = document.querySelector('meta[name="description"]'); if (md) md.content = L(CASTLE_HEAD.desc.tr, CASTLE_HEAD.desc.en); } catch (e) {} }
-  $("#sub").textContent = L("Borsa İstanbul · genç Buffett · veri ", "Borsa İstanbul · young Buffett · data ") + tarih(META.asof);
+  $("#sub").textContent = L("Borsa İstanbul · üç soru · veri ", "Borsa İstanbul · three questions · data ") + tarih(META.asof);
   $("#q").placeholder = L("Hisse ara", "Find a stock"); $("#q").setAttribute("aria-label", L("Hisse kodu ya da şirket adı", "Ticker or company name"));
   $("#method").textContent = L("Yöntem", "Method");
   $("#sheetin").setAttribute("aria-label", L("Yöntem", "Method"));
@@ -478,12 +430,12 @@ document.addEventListener("click", function (ev) {
   var t = ev.target.closest("button, tr[data-c]");
   if (!t) return;
   if (t.dataset.tab) { S.tab = t.dataset.tab; S.sort = null; S.n = 60; S.q = ""; $("#q").value = ""; renderMain(); return; }
-  if (t.dataset.sort != null) { var k = +t.dataset.sort; if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = k < 2 ? 1 : -1; } renderMain(); return; }
+  if (t.dataset.sort != null) { var k = +t.dataset.sort; if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = k < 6 ? 1 : -1; } renderMain(); return; }
   if (t.dataset.c) { select(t.dataset.c); return; }
   if (t.dataset.lang) { LANG = t.dataset.lang; try { localStorage.setItem("castle.lang", LANG); } catch (e) {} NFC = {}; all(); return; }
   if (t.id === "more") { S.n += 120; renderMain(); return; }
   if (t.id === "close") { select(null); return; }
-  if (t.id === "home") { S.tab = "any"; S.q = ""; $("#q").value = ""; select(null); $("#list").scrollTop = 0; return; }
+  if (t.id === "home") { S.tab = "castle"; S.q = ""; $("#q").value = ""; select(null); $("#list").scrollTop = 0; return; }
   if (t.id === "method" || t.id === "method2") { renderMethod(); $("#sheet").hidden = false; hit("m", "method"); return; }
   if (t.id === "shut") { $("#sheet").hidden = true; return; }
 });
@@ -496,6 +448,7 @@ window.addEventListener("resize", function () { if (!S.sel) $("#side").hidden = 
 
 var h0 = (location.hash || "").replace(/^#/, "").toUpperCase();
 if (BY[h0]) S.sel = h0;
+if (!D.counts.castle) S.tab = D.counts.p3 ? "price" : "all";
 all();
 hit("v", h0 ? h0.toLowerCase() : "");
 })();

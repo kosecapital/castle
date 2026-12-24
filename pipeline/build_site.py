@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Castle sitesini derler (genç Buffett yöntemi, yalnız Türkiye; Alper'in 24 Kasım 2026 kararı).
+"""Castle sitesini derler (üç soru yöntemi, yalnız Türkiye; Alper'in 24 Aralık 2026 kararı).
 
 Girdi : data/TR/{meta,core}.json (önce funnel.py çalışmış olmalı), pipeline/params.json, pipeline/site.json, pipeline/template.html
 Çıktı : docs/index.html (veri gömülü), docs/data/TR.json, docs/data/summary.json  -> GitHub Pages bu klasörü yayımlar
@@ -18,9 +18,9 @@ CC = "TR"
 
 # Arama ve paylaşım (Alper'in 15 Kasım 2026 onayıyla): başlık seçilen dile döner; her dil adresi kendini asıl sayfa gösterir.
 SITE_URL = "https://www.kosecapital.com/castle/"
-TITLE = {"tr": "Castle · Borsa İstanbul değer taraması · Kose Capital", "en": "Castle · Borsa İstanbul value screen · Kose Capital"}
-DESC = {"tr": "Castle: Borsa İstanbul'un bütün paylarını genç Buffett'ın yöntemiyle tarar: net-net, Graham ölçütleri, kâr verimi ve özel durumlar.",
-        "en": "Castle screens every Borsa İstanbul share the way young Buffett did: net-nets, Graham's criteria, earnings yield and special situations."}
+TITLE = {"tr": "Castle · Borsa İstanbul'da üç soru · Kose Capital", "en": "Castle · Three questions for Borsa İstanbul · Kose Capital"}
+DESC = {"tr": "Castle, Borsa İstanbul şirketlerine üç soru sorar: işin geleceği parlak mı, yönetim ve ortaklık yapısı sağlam mı, aylık dolar RSI'ı 40'ın altında mı.",
+        "en": "Castle asks Borsa İstanbul companies three questions: is the future of the business bright, are management and ownership sound, and is the monthly US-dollar RSI below 40."}
 META_KEYS = ["cc", "name", "exchange", "cur", "asof", "data_notes", "en"]
 
 
@@ -36,23 +36,24 @@ def seo_head():
             '<meta property="og:url" content="%s"><meta property="og:image" content="https://www.kosecapital.com/og.png">'
             '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
             '<meta name="twitter:card" content="summary_large_image">'
-            % (e("Castle · Borsa İstanbul değer taraması / value screen"), e(DESC["tr"] + " / " + DESC["en"]), SITE_URL))
+            % (e("Castle · Borsa İstanbul'da üç soru / Three questions for Borsa İstanbul"), e(DESC["tr"] + " / " + DESC["en"]), SITE_URL))
 
 
 def main():
     meta, core = load(J("data", CC, "meta.json")), load(J("data", CC, "core.json"))
     m = {k: meta[k] for k in META_KEYS if k in meta}
-    doc = dict(v=3, cc=CC, built=datetime.date.today().isoformat(), meta=m, P=core["P"], rates=core["rates"], counts=core["counts"],
-               U=core["U"], R=core["R"], counter=SITE.get("counter") or None)
+    doc = dict(v=4, cc=CC, built=datetime.date.today().isoformat(), meta=m, P=core["P"], counts=core["counts"],
+               U=core["U"], counter=SITE.get("counter") or None)
     os.makedirs(J("docs", "data"), exist_ok=True)
     for f in os.listdir(J("docs", "data")):                # eski yöntemin dosyaları (öbür ülkeler, dünya haritası, arama dizini)
         if f not in ("TR.json", "summary.json"):
             os.remove(J("docs", "data", f))
     open(J("docs", "data", "TR.json"), "w", encoding="utf-8").write(dump(doc))
     k = core["counts"]
-    # Kose Capital ana sayfasının okuduğu özet. `castles` eski adıyla durur: en az bir mercekten geçen şirket sayısı.
-    summary = dict(built=doc["built"], asof=meta.get("asof"), countries=1, companies=k["n"], castles=k["any"], opportunities=k["any"],
-                   lenses=dict(netnet=k["nn"], graham=k["gr"], earnings_yield=k["ey"], special=k["ws"]), queue=0)
+    # Kose Capital ana sayfasının okuduğu özet. `castles` = üç soruyu da geçen şirket sayısı; `opportunities` = fiyat kuralını sağlayan;
+    # `queue` = fiyat kuralını sağlayıp henüz okunmamış. `lenses` eski yöntemin alanıdır (ana sayfa bozulmasın diye boş durur).
+    summary = dict(built=doc["built"], asof=meta.get("asof"), countries=1, companies=k["n"], castles=k["castle"], opportunities=k["p3"],
+                   price=k["p3"], watch=k["watch"], failed=k["fail"], queue=k["unread"], lenses={})
     open(J("docs", "data", "summary.json"), "w", encoding="utf-8").write(dump(summary))
     open(J("docs", ".nojekyll"), "w").write("")
     tpl = open(J("pipeline", "template.html"), encoding="utf-8").read()
@@ -69,7 +70,7 @@ def main():
     open(J("dist", "castle.html"), "w", encoding="utf-8").write(body)
     os.makedirs(J(".preview"), exist_ok=True)
     open(J(".preview", "index.html"), "w", encoding="utf-8").write(head + site_body + "</body></html>")
-    print(f'TR: {k["n"]} şirket | net-net {k["nn"]} | Graham {k["gr"]} | kâr verimi {k["ey"]} | özel durum {k["ws"]} | fırsat {k["any"]}')
+    print(f'TR: {k["n"]} şirket | fiyat kuralı {k["p3"]} | kale {k["castle"]} | okunmamış {k["unread"]} | elenen {k["fail"]} | fiyatı bekleyen {k["watch"]}')
     for f in ["docs/index.html", "dist/castle.html", "docs/data/TR.json", "docs/data/summary.json"]:
         print(f"  {f:24} {os.path.getsize(J(*f.split('/'))):>9,} bayt")
 

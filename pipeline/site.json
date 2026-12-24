@@ -1,8 +1,8 @@
 {
  "focus": "TR",
  "cadence": {
-  "tr": "Castle Borsa İstanbul'u genç Buffett'ın yöntemiyle tarar; veri her gün yenilenir.",
-  "en": "Castle screens Borsa İstanbul the way young Buffett did; the data is refreshed daily."
+  "tr": "Castle Borsa İstanbul şirketlerine üç soru sorar: işin geleceği, yönetim ve ortaklık yapısı, fiyat kuralı. Fiyat verisi haftada bir yenilenir; okuma her gün sürer.",
+  "en": "Castle asks Borsa İstanbul companies three questions: the future of the business, management and ownership, and the price rule. Price data is refreshed weekly; reading goes on daily."
  },
  "artifact": "https://claude.ai/artifact/5fysJtUP4cGS1TFpGZvs2T",
  "counter": "https://kose-sayac.falling-flower-8099.workers.dev"

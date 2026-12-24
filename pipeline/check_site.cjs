@@ -1,4 +1,4 @@
-// Yayından önce sayfa denemesi (genç Buffett yöntemi). Kullanım: node pipeline/check_site.cjs   (önce python3 pipeline/build_site.py)
+// Yayından önce sayfa denemesi (üç soru yöntemi). Kullanım: node pipeline/check_site.cjs   (önce python3 pipeline/build_site.py)
 // Bakılanlar: sayfa açılıyor mu, her sekme geziliyor mu, şirket defteri iki dilde açılıyor mu, yöntem açılıyor mu,
 // sayfada "undefined" ya da "NaN" var mı, telefonda yatay taşma var mı, konsolda hata var mı. Bir denetim tutmazsa 1 koduyla çıkar.
 const { chromium } = require('playwright');
@@ -21,8 +21,8 @@ const URL0 = 'file://' + path.join(__dirname, '..', '.preview', 'index.html');
   const clean = async (page, tag) => { const t = await text(page, '#app'); const m = t.match(/.{0,50}(undefined|NaN|\[object).{0,50}/); ok(!m, tag + ': sayfada bozuk metin: ' + (m ? m[0] : '')); };
 
   const page = await open(1280, 800, '?lang=tr');
-  ok(/genç Buffett/.test(await text(page, '#sub')), 'üst şerit yüklenmedi');
-  for (const t of ['any', 'nn', 'gr', 'ey', 'ws', 'near', 'all']) {
+  ok(/üç soru/.test(await text(page, '#sub')), 'üst şerit yüklenmedi');
+  for (const t of ['castle', 'price', 'unread', 'fail', 'watch', 'out', 'all']) {
     await page.click('#tabs button[data-tab="' + t + '"]'); await page.waitForTimeout(150);
     ok((await page.getAttribute('#tabs button[data-tab="' + t + '"]', 'aria-pressed')) === 'true', t + ' sekmesine geçilemedi');
     await clean(page, 'sekme ' + t);
@@ -35,13 +35,13 @@ const URL0 = 'file://' + path.join(__dirname, '..', '.preview', 'index.html');
   }
   await page.click('#lang button[data-lang="en"]'); await page.waitForTimeout(200);
   const e = await text(page, '#panel');
-  ok(/Back to the list/.test(e) && !/Listeye dön|Piyasa değeri|Kâr verimi/.test(e), 'şirket defteri İngilizceye geçmedi');
+  ok(/Back to the list/.test(e) && !/Listeye dön|Piyasa değeri|Fiyat kuralı/.test(e), 'şirket defteri İngilizceye geçmedi');
   await clean(page, 'EN');
   await page.click('#method'); await page.waitForTimeout(200);
-  ok(/Why young Buffett/.test(await text(page, '#sheetin')), 'yöntem açılmadı (EN)');
+  ok(/Why three questions/.test(await text(page, '#sheetin')), 'yöntem açılmadı (EN)');
   await page.click('#shut');
   await page.click('#lang button[data-lang="tr"]'); await page.waitForTimeout(200);
-  await page.click('#method'); ok(/Neden genç Buffett/.test(await text(page, '#sheetin')), 'yöntem açılmadı (TR)');
+  await page.click('#method'); ok(/Neden üç soru/.test(await text(page, '#sheetin')), 'yöntem açılmadı (TR)');
 
   const ph = await open(390, 844, '?lang=tr');
   ok(!(await ph.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)), 'telefonda yatay taşma (liste)');
