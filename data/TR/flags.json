@@ -4514,6 +4514,35 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-09-21",
+   "until": "2027-09-21",
+   "per": null,
+   "tr": "Fon soruşturmasında savcılık 21 Eylül 2026'da Hedef Holding ve Hedef Portföy Yönetimi ile bağlantılı yönetici ve yetkililerin para ve malvarlığı hareketlerini dondurdu; aynı kararda Tera, Pusula, Bulls ve Ufuk Yatırım da var. Hedef Yatırım Bankası'nın yönetimi TMSF'ye devredildi ve Hedef Holding'in bankadaki %41 payından doğan, kâr payı dışındaki ortaklık haklarını TMSF kullanıyor (30 Eylül 2026 haberi). Şirketlere ve fonlara yönelik malvarlığı tedbirleri sonradan kaldırıldı (27 Eylül 2026 haberi).",
+   "en": "In the fund investigation, prosecutors froze the money and asset movements of managers and officials linked to Hedef Holding and Hedef Portföy Yönetimi on 21 September 2026; the same decision covers Tera, Pusula, Bulls and Ufuk Yatırım. The management of Hedef Yatırım Bankası was transferred to the TMSF, which exercises the shareholder rights other than dividends attached to Hedef Holding's 41% stake in the bank (news report of 30 September 2026). The asset measures on companies and funds were later lifted (news report of 27 September 2026).",
+   "sources": [
+    {
+     "t": "NTV: Fon soruşturmasında 9 şirketin yöneticilerinin mal varlığı donduruldu (21 Eylül 2026)",
+     "te": "NTV: assets of managers of 9 companies frozen in the fund investigation (21 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/fon-sorusturmasi-genisletiliyor-15-supheli-daha-gozaltinda-1742788",
+     "primary": false
+    },
+    {
+     "t": "NTV: Fon soruşturmasında 5 fon şirketi TMSF'ye devredildi (30 Eylül 2026)",
+     "te": "NTV: five companies transferred to the TMSF in the fund investigation (30 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/3-banka-ve-2-faktoring-tmsfye-devredildi-1744226",
+     "primary": false
+    },
+    {
+     "t": "NTV: Fon soruşturması: şirketlere yönelik tedbir kararı kaldırıldı (27 Eylül 2026)",
+     "te": "NTV: fund investigation: measure on companies lifted (27 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/fon-sorusturmasi-tedbir-karari-kaldirildi-1743776",
+     "primary": false
+    }
+   ]
   }
  ],
  "CEMZY": [
@@ -5493,6 +5522,56 @@
      "t": "Cumhuriyet: SPK'den iki şirkete milyonluk ceza (23 Nisan 2026)",
      "te": "Cumhuriyet: CMB fines two companies millions of lira (23 April 2026)",
      "u": "https://www.cumhuriyet.com.tr/ekonomi/spk-den-iki-sirkete-milyonluk-ceza-sermaye-piyasasi-ihlalleri-tespit-edildi-2497747",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "UFUK": [
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-09-21",
+   "until": "2027-09-21",
+   "per": null,
+   "tr": "Fon soruşturmasında savcılık 21 Eylül 2026'da Ufuk Yatırım Yönetim ve Gayrimenkul ile bağlantılı yönetici ve yetkililerin para ve malvarlığı hareketlerini dondurdu; aynı kararda Tera, Pusula, Hedef ve Bulls kuruluşları da var. Şirketlere ve fonlara yönelik malvarlığı tedbirleri sonradan kaldırıldı (27 Eylül 2026 haberi); haberde gerçek kişilere ilişkin bir kaldırma hükmü yok.",
+   "en": "In the fund investigation, prosecutors froze the money and asset movements of managers and officials linked to Ufuk Yatırım Yönetim ve Gayrimenkul on 21 September 2026; the same decision covers Tera, Pusula, Hedef and Bulls entities. The asset measures on companies and funds were later lifted (news report of 27 September 2026); the report mentions no lifting for natural persons.",
+   "sources": [
+    {
+     "t": "NTV: Fon soruşturmasında 9 şirketin yöneticilerinin mal varlığı donduruldu (21 Eylül 2026)",
+     "te": "NTV: assets of managers of 9 companies frozen in the fund investigation (21 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/fon-sorusturmasi-genisletiliyor-15-supheli-daha-gozaltinda-1742788",
+     "primary": false
+    },
+    {
+     "t": "NTV: Fon soruşturması: şirketlere yönelik tedbir kararı kaldırıldı (27 Eylül 2026)",
+     "te": "NTV: fund investigation: measure on companies lifted (27 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/fon-sorusturmasi-tedbir-karari-kaldirildi-1743776",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "HDFGS": [
+  {
+   "k": "other",
+   "sev": "out",
+   "date": "2026-09-30",
+   "until": null,
+   "per": null,
+   "tr": "Fon soruşturması sürerken Hedef Yatırım Bankası'nın yönetimi TMSF'ye devredildi; bankada %30 payı olan Hedef Girişim Sermayesi'nin kâr payı dışındaki ortaklık haklarını TMSF kullanıyor (30 Eylül 2026 haberi). Aynı soruşturmada Hedef Holding ile bağlantılı yönetici ve yetkililerin malvarlığı 21 Eylül 2026'da dondurulmuştu.",
+   "en": "While the fund investigation was under way, the management of Hedef Yatırım Bankası was transferred to the TMSF, which exercises the shareholder rights other than dividends attached to Hedef Girişim Sermayesi's 30% stake in the bank (news report of 30 September 2026). In the same investigation the assets of managers and officials linked to Hedef Holding had been frozen on 21 September 2026.",
+   "sources": [
+    {
+     "t": "NTV: Fon soruşturmasında 5 fon şirketi TMSF'ye devredildi (30 Eylül 2026)",
+     "te": "NTV: five companies transferred to the TMSF in the fund investigation (30 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/3-banka-ve-2-faktoring-tmsfye-devredildi-1744226",
+     "primary": false
+    },
+    {
+     "t": "NTV: Fon soruşturmasında 9 şirketin yöneticilerinin mal varlığı donduruldu (21 Eylül 2026)",
+     "te": "NTV: assets of managers of 9 companies frozen in the fund investigation (21 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/fon-sorusturmasi-genisletiliyor-15-supheli-daha-gozaltinda-1742788",
      "primary": false
     }
    ]
