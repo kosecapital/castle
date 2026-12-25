@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T07:45:13Z",
+ "fetched": "2026-12-25T04:36:22Z",
  "cur": "TRY",
  "pcur": "TRY",
  "years": [
@@ -9,7 +9,7 @@
   "2024",
   "2025"
  ],
- "fx": 51.3543,
+ "fx": 51.6109,
  "mcapMin": 3000,
  "cpi_cur": 30.08,
  "cpi_cur_src": "TradingView ECONOMICS:TRIRYY (son açıklanan yıllık TÜFE)",
@@ -17,23 +17,18 @@
   "2021": 36.08,
   "2022": 64.27,
   "2023": 64.77,
-  "2024": 44.38
+  "2024": 44.38,
+  "2025": 34.88
  },
  "cpi_src": {
   "2021": "IMF WEO 2025-04 (dönem sonu)",
   "2022": "IMF WEO 2025-04 (dönem sonu)",
   "2023": "IMF WEO 2025-04 (dönem sonu)",
-  "2024": "IMF WEO 2025-04 (dönem sonu)"
+  "2024": "IMF WEO 2025-04 (dönem sonu)",
+  "2025": "Dünya Bankası FP.CPI.TOTL.ZG (yıllık ortalama)"
  },
- "cpi_missing": [
-  "2025"
- ],
- "cpi_errors": [
-  "Dünya Bankası: JSONDecodeError Expecting value: line 1 column 1 (char 0)",
-  "Dünya Bankası: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
- ],
  "rates": {
-  "y10": 34.74,
+  "y10": 34.63,
   "y10_src": "TradingView TVC:TR10Y (global)",
   "policy": 36,
   "policy_src": "TradingView ECONOMICS:TRINTR"

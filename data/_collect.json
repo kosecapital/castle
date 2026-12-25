@@ -1,8 +1,19 @@
 {
- "when": "2026-12-25T02:44:22Z",
+ "when": "2026-12-25T05:07:57Z",
  "args": [
-  "--new",
-  "2"
+  "TR"
  ],
- "results": []
+ "results": [
+  {
+   "cc": "TR",
+   "ok": true,
+   "fetched": "2026-12-25T04:36:20Z",
+   "n": 629,
+   "candidates": null,
+   "pages": null,
+   "missing": null,
+   "blocked": null,
+   "errors": []
+  }
+ ]
 }

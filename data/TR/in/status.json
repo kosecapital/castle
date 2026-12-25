@@ -1,6 +1,6 @@
 {
  "cc": "TR",
- "fetched": "2026-12-19T07:45:11Z",
+ "fetched": "2026-12-25T04:36:20Z",
  "errors": [],
  "source": "İş Yatırım: temel değerler ve oranlar",
  "market": "turkey",
@@ -9,38 +9,38 @@
  "excluded": {},
  "cur": "TRY",
  "pcur": "TRY",
- "price_date": "2026-12-18",
+ "price_date": "2026-12-24",
  "periods": {
   "9/2026": 596,
-  "6/2026": 25,
-  "3/2026": 8
+  "6/2026": 26,
+  "3/2026": 7
  },
- "implied_fx": 51.324,
- "pe_filled_pct": 45.6,
+ "implied_fx": 51.507,
+ "pe_filled_pct": 45.8,
  "top5": [
   {
    "c": "ASELS",
    "n": "Aselsan",
-   "p": 354.25,
-   "m": 1615380.0,
-   "pe": 33.2,
-   "pb": 4.8,
+   "p": 365.25,
+   "m": 1665540.0,
+   "pe": 34.3,
+   "pb": 5.0,
    "per": "9/2026"
   },
   {
    "c": "QNBTR",
    "n": "QNB Bank",
-   "p": 132.0,
-   "m": 726000.0,
-   "pe": 12.6,
+   "p": 132.4,
+   "m": 728200.0,
+   "pe": 12.7,
    "pb": 3.4,
    "per": "9/2026"
   },
   {
    "c": "TUPRS",
    "n": "Tüpraş",
-   "p": 347.5,
-   "m": 669561.5,
+   "p": 348.25,
+   "m": 671006.6,
    "pe": 5.2,
    "pb": 1.3,
    "per": "9/2026"
@@ -48,19 +48,19 @@
   {
    "c": "GARAN",
    "n": "Garanti Bankası",
-   "p": 139.8,
-   "m": 587160.0,
-   "pe": 4.7,
+   "p": 140.7,
+   "m": 590940.0,
+   "pe": 4.8,
    "pb": 1.1,
    "per": "9/2026"
   },
   {
-   "c": "ENPRA",
-   "n": "Enpara",
-   "p": 38.0,
-   "m": 474061.0,
-   "pe": null,
-   "pb": 18.9,
+   "c": "ENKAI",
+   "n": "Enka İnşaat",
+   "p": 79.0,
+   "m": 474000.0,
+   "pe": 11.7,
+   "pb": 1.1,
    "per": "9/2026"
   }
  ],
@@ -80,7 +80,7 @@
   "failed_n": 2
  },
  "fin_sample": {
-  "ALVES": [
+  "KAYSE": [
    [
     "1A",
     "Dönen Varlıklar"
@@ -671,5 +671,189 @@
    ]
   ]
  },
- "ok": true
+ "ok": true,
+ "warnings": [
+  "Yahoo USDTRY: RuntimeError('Yahoo 429')"
+ ],
+ "prices": {
+  "have": 626,
+  "failed_n": 3,
+  "failed": [
+   [
+    "CITAS",
+    "RuntimeError('boş yanıt')"
+   ],
+   [
+    "LYDHO",
+    "RuntimeError('boş yanıt')"
+   ],
+   [
+    "LRSHO",
+    "RuntimeError('boş yanıt')"
+   ]
+  ],
+  "src": {
+   "isyatirim": 626
+  },
+  "sample": {
+   "ASELS": {
+    "how": {
+     "adj/fx": 1997
+    },
+    "keys": [
+     "DD_DEGER",
+     "DD_DOVIZ_KODU",
+     "DD_DT_KODU",
+     "DD_TARIH",
+     "DOLAR_BAZLI_AOF",
+     "DOLAR_BAZLI_FIYAT",
+     "DOLAR_BAZLI_MAX",
+     "DOLAR_BAZLI_MIN",
+     "DOLAR_HACIM",
+     "ENDEKS_BAZLI_FIYAT",
+     "END_DEGER",
+     "END_ENDEKS_KODU",
+     "END_SEANS",
+     "END_TARIH",
+     "HAO_PD",
+     "HAO_PD_USD",
+     "HGDG_AOF",
+     "HGDG_HACIM",
+     "HGDG_HS_KODU",
+     "HGDG_KAPANIS",
+     "HGDG_MAX",
+     "HGDG_MIN",
+     "HGDG_TARIH",
+     "HG_AOF",
+     "HG_HACIM",
+     "HG_KAPANIS",
+     "HG_MAX",
+     "HG_MIN",
+     "PD",
+     "PD_USD",
+     "SERMAYE"
+    ],
+    "first": {
+     "HGDG_TARIH": "02-01-2019",
+     "HGDG_KAPANIS": 5.6622,
+     "HG_KAPANIS": 23.5,
+     "DD_DEGER": 5.3412,
+     "DOLAR_BAZLI_FIYAT": 1.0601
+    },
+    "last": {
+     "HGDG_TARIH": "24-12-2026",
+     "HGDG_KAPANIS": 365.25,
+     "HG_KAPANIS": 365.25,
+     "DD_DEGER": 51.5072,
+     "DOLAR_BAZLI_FIYAT": 7.0912
+    }
+   },
+   "QNBTR": {
+    "how": {
+     "adj/fx": 1997
+    },
+    "keys": [
+     "DD_DEGER",
+     "DD_DOVIZ_KODU",
+     "DD_DT_KODU",
+     "DD_TARIH",
+     "DOLAR_BAZLI_AOF",
+     "DOLAR_BAZLI_FIYAT",
+     "DOLAR_BAZLI_MAX",
+     "DOLAR_BAZLI_MIN",
+     "DOLAR_HACIM",
+     "ENDEKS_BAZLI_FIYAT",
+     "END_DEGER",
+     "END_ENDEKS_KODU",
+     "END_SEANS",
+     "END_TARIH",
+     "HAO_PD",
+     "HAO_PD_USD",
+     "HGDG_AOF",
+     "HGDG_HACIM",
+     "HGDG_HS_KODU",
+     "HGDG_KAPANIS",
+     "HGDG_MAX",
+     "HGDG_MIN",
+     "HGDG_TARIH",
+     "HG_AOF",
+     "HG_HACIM",
+     "HG_KAPANIS",
+     "HG_MAX",
+     "HG_MIN",
+     "PD",
+     "PD_USD",
+     "SERMAYE"
+    ],
+    "first": {
+     "HGDG_TARIH": "02-01-2019",
+     "HGDG_KAPANIS": 5.8168,
+     "HG_KAPANIS": 9.55,
+     "DD_DEGER": 5.3412,
+     "DOLAR_BAZLI_FIYAT": 1.089
+    },
+    "last": {
+     "HGDG_TARIH": "24-12-2026",
+     "HGDG_KAPANIS": 132.4,
+     "HG_KAPANIS": 132.4,
+     "DD_DEGER": 51.5072,
+     "DOLAR_BAZLI_FIYAT": 2.5705
+    }
+   },
+   "TUPRS": {
+    "how": {
+     "adj/fx": 1997
+    },
+    "keys": [
+     "DD_DEGER",
+     "DD_DOVIZ_KODU",
+     "DD_DT_KODU",
+     "DD_TARIH",
+     "DOLAR_BAZLI_AOF",
+     "DOLAR_BAZLI_FIYAT",
+     "DOLAR_BAZLI_MAX",
+     "DOLAR_BAZLI_MIN",
+     "DOLAR_HACIM",
+     "ENDEKS_BAZLI_FIYAT",
+     "END_DEGER",
+     "END_ENDEKS_KODU",
+     "END_SEANS",
+     "END_TARIH",
+     "HAO_PD",
+     "HAO_PD_USD",
+     "HGDG_AOF",
+     "HGDG_HACIM",
+     "HGDG_HS_KODU",
+     "HGDG_KAPANIS",
+     "HGDG_MAX",
+     "HGDG_MIN",
+     "HGDG_TARIH",
+     "HG_AOF",
+     "HG_HACIM",
+     "HG_KAPANIS",
+     "HG_MAX",
+     "HG_MIN",
+     "PD",
+     "PD_USD",
+     "SERMAYE"
+    ],
+    "first": {
+     "HGDG_TARIH": "02-01-2019",
+     "HGDG_KAPANIS": 9.7271,
+     "HG_KAPANIS": 114.5,
+     "DD_DEGER": 5.3412,
+     "DOLAR_BAZLI_FIYAT": 1.8212
+    },
+    "last": {
+     "HGDG_TARIH": "24-12-2026",
+     "HGDG_KAPANIS": 348.25,
+     "HG_KAPANIS": 348.25,
+     "DD_DEGER": 51.5072,
+     "DOLAR_BAZLI_FIYAT": 6.7612
+    }
+   }
+  },
+  "got": "2026-12-25",
+  "secs": 1884
+ }
 }
