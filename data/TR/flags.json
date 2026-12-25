@@ -1969,6 +1969,29 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-06-17",
+   "until": null,
+   "per": null,
+   "tr": "SPK 17 Haziran 2026 tarihli 2026/39 sayılı bülteninde, Margün Enerji paylarını pay satış bilgi formu hazırlamadan ve ilan etmeden borsada sattıkları için Yusuf Şenel'e ve Naturel Holding'e 6.168.483,34'er TL idari para cezası verdi; aynı bültende Esenboğa Elektrik ve Naturel Yenilenebilir Enerji payları için de aynı kişilere aynı tutarda ceza var. Bülten kişilerin görevini yazmıyor; şirket 21 Aralık 2026 tarihli KAP açıklamasında Yusuf Şenel'i hâkim ortağı olarak anıyor.",
+   "en": "In its bulletin 2026/39 of 17 June 2026 the CMB fined Yusuf Şenel and Naturel Holding 6,168,483.34 TL each for selling Margün Enerji shares on the exchange without preparing and publishing a share sale information form; the same bulletin fines the same parties the same amount over Esenboğa Elektrik and Naturel Yenilenebilir Enerji shares. The bulletin does not state their roles; in its KAP disclosure of 21 December 2026 the company refers to Yusuf Şenel as its controlling shareholder.",
+   "sources": [
+    {
+     "t": "SPK Haftalık Bülteni 2026/39 (17 Haziran 2026)",
+     "te": "CMB Weekly Bulletin 2026/39 (17 June 2026)",
+     "u": "https://spk.gov.tr/data/6a3300ca8f95db19fcfc205f/2026-39.pdf",
+     "primary": true
+    },
+    {
+     "t": "Borsacoo: Margün Enerji özel durum açıklaması, KAP 1714024 (21 Aralık 2026)",
+     "te": "Borsacoo: Margün Enerji material event disclosure, KAP 1714024 (21 December 2026)",
+     "u": "https://borsacoo.com/bildirim/115373",
+     "primary": false
+    }
+   ]
   }
  ],
  "LYDYE": [
@@ -5275,6 +5298,201 @@
      "t": "Rota Borsa: SPK'dan 4 şirket ve 6 kişiye ceza kararı (15 Mayıs 2026)",
      "te": "Rota Borsa: CMB fines 4 companies and 6 individuals (15 May 2026)",
      "u": "https://rotaborsa.com/spkdan-4-sirket-ve-6-kisiye-ceza-karari/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "BIOEN": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-03-11",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (KPMG) 11 Mart 2026 tarihli raporunda 31 Aralık 2025 konsolide finansal tablolarına sınırlı olumlu (şartlı) görüş verdi; dayanak, maddi ve maddi olmayan duran varlıklarda değer düşüklüğü göstergeleri bulunmasına karşın yönetimin geri kazanılabilir tutarı tahmin etmemesi ve denetçinin yeterli denetim kanıtı elde edememesi.",
+   "en": "In its report of 11 March 2026 the independent auditor (KPMG) gave a qualified opinion on the consolidated financial statements at 31 December 2025; the basis is that management did not estimate the recoverable amount of tangible and intangible assets despite indicators of impairment, and the auditor could not obtain sufficient audit evidence.",
+   "sources": [
+    {
+     "t": "KAP: Biotrend 2025 yıllık konsolide finansal rapor ve bağımsız denetçi raporu (11 Mart 2026)",
+     "te": "KAP: Biotrend 2025 annual consolidated financial report and independent auditor's report (11 March 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1570921",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "ZOREN": [
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-08-13",
+   "until": null,
+   "per": null,
+   "tr": "30 Haziran 2026 konsolide finansal tablolarına göre şirketin ilişkili taraflardan ticari olmayan alacağı 24,3 milyar TL (kısa vadeli 2,2 milyar TL, uzun vadeli 22,0 milyar TL); aynı tarihte toplam özkaynak 63,4 milyar TL. Dipnota göre bunun 19,4 milyar TL'si ana ortak Zorlu Holding'den, 4,3 milyar TL'si Zorlu O&M'den ve alacaklara dolar bazında %9 faiz işletiliyor. Alacak faizlidir; yine de şirketin parası kontrol eden ortağa ve grup şirketlerine aktarılmıştır.",
+   "en": "According to the consolidated financial statements at 30 June 2026 the company's non-trade receivables from related parties are 24.3 billion TL (2.2 billion TL current, 22.0 billion TL non-current); total equity at the same date is 63.4 billion TL. According to the note, 19.4 billion TL of this is due from the main shareholder, Zorlu Holding, and 4.3 billion TL from Zorlu O&M, and interest of 9% in dollar terms is charged. The receivable bears interest; even so, company money has been moved to the controlling shareholder and group companies.",
+   "sources": [
+    {
+     "t": "KAP: Zorlu Enerji 30 Haziran 2026 konsolide finansal tabloları ve sınırlı denetim raporu (13 Ağustos 2026)",
+     "te": "KAP: Zorlu Enerji consolidated financial statements and limited review report at 30 June 2026 (13 August 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019ffcc77c4d66b3",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "BESLR": [
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-08-19",
+   "until": null,
+   "per": null,
+   "tr": "30 Haziran 2026 finansal tablolarına göre şirketin ilişkili taraflardan diğer (ticari olmayan) alacağı 10,8 milyar TL: 6,8 milyar TL'si hâkim ortak Yıldız Holding'den, 4,0 milyar TL'si Maia International B.V.'den. Dipnota göre bakiyeler finansman amacıyla kullandırılıyor, belirli bir vadesi yok ve faiz her ay yeniden belirleniyor (TL için %39,02 - %45,14); aynı tarihte toplam özkaynak 21,0 milyar TL. Alacak faizlidir; yine de şirketin parası kontrol eden ortağa aktarılmıştır.",
+   "en": "According to the financial statements at 30 June 2026 the company's other (non-trade) receivables from related parties are 10.8 billion TL: 6.8 billion TL from the controlling shareholder, Yıldız Holding, and 4.0 billion TL from Maia International B.V. According to the note the balances are used for financing, have no fixed maturity and bear interest reset monthly (39.02% - 45.14% for TL); total equity at the same date is 21.0 billion TL. The receivable bears interest; even so, company money has been moved to the controlling shareholder.",
+   "sources": [
+    {
+     "t": "KAP: Besler Gıda ve Kimya 30 Haziran 2026 finansal tabloları ve sınırlı denetim raporu (19 Ağustos 2026)",
+     "te": "KAP: Besler Gıda ve Kimya financial statements and limited review report at 30 June 2026 (19 August 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a01adaaa766ab7",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "AYEN": [
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-03-06",
+   "until": null,
+   "per": null,
+   "tr": "31 Aralık 2025 konsolide finansal tablolarına göre şirketin %83,03 paylı ana ortağı Aydıner İnşaat'tan grup içi borçlanmaya ilişkin ticari olmayan alacağı 4,12 milyar TL (kısa vadeli 0,21 milyar TL, uzun vadeli 3,90 milyar TL; bir yıl önce 3,33 milyar TL); aynı tarihte toplam özkaynak 18,10 milyar TL. TL alacaklara 2025'te yıllık ortalama %53,96 faiz işletildi. Alacak faizlidir; yine de şirketin parası kontrol eden ortağa aktarılmıştır.",
+   "en": "According to the consolidated financial statements at 31 December 2025 the company's non-trade receivables relating to intra-group borrowing from Aydıner İnşaat, its main shareholder with 83.03%, are 4.12 billion TL (0.21 billion TL current, 3.90 billion TL non-current; 3.33 billion TL a year earlier); total equity at the same date is 18.10 billion TL. An annual average interest rate of 53.96% was charged on the TL receivables in 2025. The receivable bears interest; even so, company money has been moved to the controlling shareholder.",
+   "sources": [
+    {
+     "t": "Ayen Enerji: 2025 faaliyet raporu ve konsolide finansal tablolar (6 Mart 2026)",
+     "te": "Ayen Enerji: 2025 annual report and consolidated financial statements (6 March 2026)",
+     "u": "https://ayen.com.tr/uploads/__dokuman/faaliyetraporlari/ayen-enerji-2025-yk-faaliyet-raporu.pdf",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "OFSYM": [
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-08-17",
+   "until": null,
+   "per": null,
+   "tr": "30 Haziran 2026 finansal tablolarına göre şirketin ilişkili taraflardan diğer (ticari olmayan) alacağı 1,02 milyar TL, ilişkili taraflara verdiği avans 0,89 milyar TL; aynı tarihte toplam özkaynak 5,33 milyar TL. Dipnotta karşı taraflar Ofis Hayvancılık, Agron Tarım ve BT Agro olarak geçiyor.",
+   "en": "According to the financial statements at 30 June 2026 the company's other (non-trade) receivables from related parties are 1.02 billion TL and its prepayments to related parties 0.89 billion TL; total equity at the same date is 5.33 billion TL. The note names the counterparties as Ofis Hayvancılık, Agron Tarım and BT Agro.",
+   "sources": [
+    {
+     "t": "KAP: Ofis Yem Gıda 30 Haziran 2026 finansal raporu ve sınırlı denetim raporu (18 Ağustos 2026)",
+     "te": "KAP: Ofis Yem Gıda financial report and limited review report at 30 June 2026 (18 August 2026)",
+     "u": "https://kap.org.tr/en/api/BildirimPdf/1651774",
+     "primary": true
+    },
+    {
+     "t": "KAP: Ofis Yem Gıda 30 Haziran 2026 finansal tabloları ve dipnotları (18 Ağustos 2026)",
+     "te": "KAP: Ofis Yem Gıda financial statements and notes at 30 June 2026 (18 August 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc4001a01182a6645f89",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "GLYHO": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-05-08",
+   "until": null,
+   "per": null,
+   "tr": "SPK, Mayıs 2026'da yayımlanan haftalık bülteninde Global Yatırım Holding'in yönetim kurulu başkanı ve hâkim ortağı Mehmet Kutman'a 26.634.894,21 TL idari para cezası verdi: şirket payları, pay satış bilgi formu hazırlanmadan ve Kurulca onaylanmış form ilan edilmeden borsada satışa konu edildi. Bülten doğrudan okunmadı; bilgi iki haberden alındı (haberlerden biri Kutman'ın görevini icra kurulu başkanı olarak yazıyor).",
+   "en": "In a weekly bulletin published in May 2026 the CMB fined Mehmet Kutman, chairman and controlling shareholder of Global Yatırım Holding, 26,634,894.21 TL: company shares were offered for sale on the exchange without a share sale information form being prepared and an approved form being published. The bulletin was not read directly; the information comes from two news reports (one of them gives Kutman's title as chief executive).",
+   "sources": [
+    {
+     "t": "Paratic: SPK'dan Mehmet Kutman'a bilgi vermeden pay satışı cezası (8 Mayıs 2026)",
+     "te": "Paratic: SPK fines Mehmet Kutman over share sale without disclosure (8 May 2026)",
+     "u": "https://paratic.com/spkdan-mehmet-kutmana-bilgi-vermeden-pay-satisi-cezasi/",
+     "primary": false
+    },
+    {
+     "t": "Halk TV: Ünlü iş insanına 'gizli hisse sattın' cezası (Mayıs 2026)",
+     "te": "Halk TV: businessman fined over undisclosed share sale (May 2026)",
+     "u": "https://halktv.com.tr/ekonomi/unlu-is-insanina-gizli-hisse-sattin-cezasi-1028015h",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "NTGAZ": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-05-08",
+   "until": null,
+   "per": null,
+   "tr": "SPK, Mayıs 2026'da yayımlanan haftalık bülteninde Naturelgaz'ın yönetim kurulu başkanı Mehmet Kutman'a 26.634.894,21 TL idari para cezası verdi. Haberlere göre ceza, ana ortak Global Yatırım Holding'in paylarının pay satış bilgi formu hazırlanmadan borsada satışa konu edilmesiyle ilgili; Naturelgaz paylarıyla ilgili değil. Kutman'ın Naturelgaz yönetim kurulu başkanı olduğu şirketin dokuz aylık faaliyet raporunda yazıyor. Bülten doğrudan okunmadı; bilgi iki haberden alındı.",
+   "en": "In a weekly bulletin published in May 2026 the CMB fined Mehmet Kutman, chairman of Naturelgaz, 26,634,894.21 TL. According to news reports the fine concerns shares of the main shareholder, Global Yatırım Holding, being offered for sale on the exchange without a share sale information form; it does not concern Naturelgaz shares. Kutman's position as chairman of Naturelgaz is stated in the company's nine-month activity report. The bulletin was not read directly; the information comes from two news reports.",
+   "sources": [
+    {
+     "t": "Paratic: SPK'dan Mehmet Kutman'a bilgi vermeden pay satışı cezası (8 Mayıs 2026)",
+     "te": "Paratic: SPK fines Mehmet Kutman over share sale without disclosure (8 May 2026)",
+     "u": "https://paratic.com/spkdan-mehmet-kutmana-bilgi-vermeden-pay-satisi-cezasi/",
+     "primary": false
+    },
+    {
+     "t": "Halk TV: Ünlü iş insanına 'gizli hisse sattın' cezası (Mayıs 2026)",
+     "te": "Halk TV: businessman fined over undisclosed share sale (May 2026)",
+     "u": "https://halktv.com.tr/ekonomi/unlu-is-insanina-gizli-hisse-sattin-cezasi-1028015h",
+     "primary": false
+    },
+    {
+     "t": "Naturelgaz: 1 Ocak - 30 Eylül 2026 ara dönem faaliyet raporu (Kasım 2026)",
+     "te": "Naturelgaz: interim activity report for 1 January - 30 September 2026 (November 2026)",
+     "u": "https://kap.org.tr/en/api/file/download/4028328ca17e4f5e01a1a1a69c4717c1",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "DAPGM": [
+  {
+   "k": "sanction",
+   "sev": "warn",
+   "date": "2024-03-14",
+   "until": null,
+   "per": null,
+   "tr": "SPK, Mart 2024'te yayımlanan bülteninde DAP Gayrimenkul yönetim kurulu başkanı Ziya Yılmaz'a ve başkan yardımcısı Rafet Yılmaz'a 155.567'şer TL idari para cezası verdi: şirket sermayesinin %3'ünü aşan paylar pay satış bilgi formu hazırlanmadan borsada satışa konu edildi. Ceza şirkete değil yöneticilere verildi ve küçük; bu yüzden uyarı olarak kaydedildi. Bülten doğrudan okunmadı; bilgi haberden alındı.",
+   "en": "In a bulletin published in March 2024 the CMB fined Ziya Yılmaz, chairman of DAP Gayrimenkul, and Rafet Yılmaz, deputy chairman, 155,567 TL each: shares exceeding 3% of the company's capital were offered for sale on the exchange without a share sale information form. The fine was imposed on the directors, not the company, and is small; it is therefore recorded as a warning. The bulletin was not read directly; the information comes from a news report.",
+   "sources": [
+    {
+     "t": "Borsatek: SPK'dan gizli hisse satan DAP Yapı'nın patronuna ceza (15 Mart 2024)",
+     "te": "Borsatek: CMB fines the owner of DAP Yapı over undisclosed share sale (15 March 2024)",
+     "u": "https://www.borsatek.com/spkdan-gizli-hisse-satan-dap-yapinin-patronuna-ceza-106956h/",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "SNICA": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-04-23",
+   "until": null,
+   "per": null,
+   "tr": "SPK, Nisan 2026'da yayımlanan bülteninde Sanica Isı Sanayi'ye iki idari para cezası verdi: halka arz gelirinin fon kullanım planına uygun kullanılmaması nedeniyle 1.944.578 TL ve halka arz gelirinin kullanımına ilişkin yönetim kurulu raporlarında gerçeğe aykırı beyanlara yer verilmesi nedeniyle 5.833.734 TL. Aynı kararlarda şirket yöneticilerine de ceza verildi. Bülten doğrudan okunmadı; bilgi haberden alındı.",
+   "en": "In a bulletin published in April 2026 the CMB imposed two fines on Sanica Isı Sanayi: 1,944,578 TL because the proceeds of its public offering were not used in line with the use-of-proceeds plan, and 5,833,734 TL because board reports on the use of the proceeds contained false statements. Company directors were fined in the same decisions. The bulletin was not read directly; the information comes from a news report.",
+   "sources": [
+    {
+     "t": "Cumhuriyet: SPK'den iki şirkete milyonluk ceza (23 Nisan 2026)",
+     "te": "Cumhuriyet: CMB fines two companies millions of lira (23 April 2026)",
+     "u": "https://www.cumhuriyet.com.tr/ekonomi/spk-den-iki-sirkete-milyonluk-ceza-sermaye-piyasasi-ihlalleri-tespit-edildi-2497747",
      "primary": false
     }
    ]

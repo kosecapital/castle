@@ -4423,5 +4423,1295 @@
     "primary": false
    }
   ]
+ },
+ "YYLGD": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: temel gıdaya talep kalıcı ve hasılat büyüyor, ancak iş tarım emtiasına dayanıyor ve borç yükü ağır. Şirket bakliyat, pirinç ve hububat işleyip paketliyor, ürünlerini 81 ilde 60 binden fazla satış noktasına ulaştırıyor ve 2026 başında Niğde'deki hazır yemek ve donuk ürün tesisinde seri üretime geçti. 2025'te hasılat 22,5 milyar TL oldu (2024: aynı satın alma gücüyle 15,5 milyar TL), fakat 3,7 milyar TL'lik finansman gideri 2,4 milyar TL'lik esas faaliyet kârını aştı ve 903 milyon TL'lik net kârın 593 milyon TL'si vergi gelirinden geldi. Haziran 2026 sonunda borçlanmalar 16,9 milyar TL, özkaynak 18,1 milyar TL idi.",
+   "en": "Unclear: demand for staple food is durable and revenue is growing, but the business rests on agricultural commodities and the debt load is heavy. The company processes and packs pulses, rice and grains, reaches more than 60,000 points of sale across 81 provinces, and began serial production at its ready-meal and frozen-food plant in Niğde in early 2026. Revenue was 22.5 billion TL in 2025 (2024: 15.5 billion TL in the same purchasing power), but finance costs of 3.7 billion TL exceeded operating profit of 2.4 billion TL, and 593 million TL of the 903 million TL net profit came from tax income. At the end of June 2026 borrowings stood at 16.9 billion TL against equity of 18.1 billion TL."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: denetçi görüşü olumlu, ancak kontrol oy imtiyazıyla tek kişide toplanmış ve yönetimin sicili doğrulanamadı. Hasan Gümüş sermayenin %68,98'ine ve oy haklarının %83,76'sına sahip, hem yönetim kurulu başkanı hem genel müdür; A grubu payların her biri 5, B grubu payların her biri 2 oy taşıyor. 2025 tablolarına Eren Bağımsız Denetim olumlu görüş verdi, 2025 sonunda ilişkili taraflardan ticari alacak 59 milyon TL idi, 2024 ve 2025'te temettü dağıtılmadı. Şirket 23 Kasım 2026'da, mal varlığına tedbir konulan 108 kişilik bir listede adı geçen Hasan Gümüş'ün şirketin yönetim kurulu başkanı olmadığını KAP'ta açıkladı.",
+   "en": "Unclear: the auditor's opinion is clean, but control sits with one person through voting privileges and management's record could not be verified. Hasan Gümüş holds 68.98% of the capital and 83.76% of the votes and is both chairman and general manager; Group A shares carry 5 votes each and Group B shares 2 votes each. Eren Bağımsız Denetim gave an unqualified opinion on the 2025 statements, trade receivables from related parties were 59 million TL at the end of 2025, and no dividend was paid in 2024 or 2025. On 23 November 2026 the company stated on KAP that the Hasan Gümüş named on a list of 108 persons whose assets were placed under a precautionary measure is not the company's chairman."
+  },
+  "sources": [
+   {
+    "t": "Yayla Agro Gıda: 2025 finansal tabloları ve bağımsız denetçi raporu (17 Şubat 2026)",
+    "te": "Yayla Agro Gıda: 2025 financial statements and independent auditor's report (17 February 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9c4c12ca019c6b4635676813",
+    "primary": true
+   },
+   {
+    "t": "Yayla Agro Gıda: 2026 altı aylık finansal rapor, sınırlı denetim (10 Ağustos 2026)",
+    "te": "Yayla Agro Gıda: 2026 half-year financial report, limited review (10 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1647185",
+    "primary": true
+   },
+   {
+    "t": "SAHA: Yayla Agro Gıda kurumsal yönetim derecelendirme raporu, KAP eki (17 Temmuz 2026)",
+    "te": "SAHA: Yayla Agro Gıda corporate governance rating report, KAP attachment (17 July 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019f7e782f9e2f43",
+    "primary": true
+   },
+   {
+    "t": "Yayla Agro Gıda: 2025 TSRS uyumlu sürdürülebilirlik raporu (10 Ağustos 2026)",
+    "te": "Yayla Agro Gıda: 2025 TSRS-compliant sustainability report (10 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019fecb90ba232e4",
+    "primary": true
+   },
+   {
+    "t": "YatırımX: Yayla Agro'dan 108 kişilik liste açıklaması (23 Kasım 2026)",
+    "te": "YatırımX: Yayla Agro's statement on the 108-person list (23 November 2026)",
+    "u": "https://www.yatirimx.com.tr/sirket-haberleri/yayla-agrodan-108-kisilik-liste-aciklamasi-hasan-gumus-detayi/28598",
+    "primary": false
+   }
+  ]
+ },
+ "SONME": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: şirketin bugün görünür bir üretim işi yok ve varlıklarının 10-20 yıl sonra daha güçlü bir işe dönüşeceğini gösteren kanıt okunan belgelerde yok. 2026'nın ilk altı ayında ortalama 4 çalışanla 30,2 milyon TL hasılat yazdı (bir yıl önce 35,1 milyon TL), hasılatın karşısında maliyet göstermedi ve esas faaliyetlerinden 5,9 milyon TL zarar etti. 5,88 milyar TL'lik varlığın 4,09 milyar TL'si yatırım amaçlı gayrimenkul, 1,60 milyar TL'si Sönmez Çimento (%15) ve Sönmez Pamuklu (%5,33) payları. Banka borcu görünmüyor, ama rakibin kopyalayamayacağı bir üstünlük ya da gayrimenkuller için açıklanmış bir plan da görülmedi.",
+   "en": "Unclear: the company has no visible manufacturing business today, and the documents read hold no evidence that its assets will turn into a stronger business in 10-20 years. In the first half of 2026 it booked revenue of 30.2 million TL with an average of 4 employees (35.1 million TL a year earlier), showed no cost against that revenue and made an operating loss of 5.9 million TL. Of 5.88 billion TL in total assets, 4.09 billion TL is investment property and 1.60 billion TL is its stakes in Sönmez Çimento (15%) and Sönmez Pamuklu (5.33%). No bank debt is visible, but neither is an advantage that a rival could not copy or an announced plan for the real estate."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: kontrol Sönmez ailesinde, halka açıklık çok düşük ve grup içi bağlar yoğun; küçük ortağın nasıl gözetildiği okunan belgelerle doğrulanamadı. Aile doğrudan %51,13, bağlı şirketleriyle birlikte %93,65 paya sahip, fiili dolaşımdaki pay oranı %5,73 ve Sönmez Pamuklu ile karşılıklı iştirak var (şirket onun %5,33'üne, o da şirketin %6'sına sahip). İlişkili taraf dipnotunda Cas Antrepo ve Sönmez Bustaş Soğuk Depo ile 2026'nın ilk altı ayında 18,0 milyon TL'lik işlem görünüyor, aynı dönemin hasılatı ise 30,2 milyon TL. Altı aylık tabloların sınırlı denetim sonucu olumlu (Güreli), ancak 2025 yıllık denetçi görüşü, kâr payı geçmişi, imtiyazlı pay ve yönetim kurulu bilgisi okunamadı.",
+   "en": "Unclear: control is with the Sönmez family, the free float is very small and intra-group ties are dense; how minority shareholders are looked after could not be verified from the documents read. The family holds 51.13% directly and 93.65% together with affiliated companies, the free float is 5.73% and there is a cross-holding with Sönmez Pamuklu (the company owns 5.33% of it, and it owns 6% of the company). The related-party note shows 18.0 million TL of transactions with Cas Antrepo and Sönmez Bustaş Soğuk Depo in the first half of 2026, while revenue for the same period was 30.2 million TL. The limited review of the half-year statements was clean (Güreli), but the 2025 annual audit opinion, dividend history, privileged shares and board information could not be read."
+  },
+  "sources": [
+   {
+    "t": "KAP: Sönmez Filament 2026 altı aylık finansal rapor bildirimi (10 Ağustos 2026)",
+    "te": "KAP: Sönmez Filament financial report for the first half of 2026 (10 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1646897",
+    "primary": true
+   },
+   {
+    "t": "Sönmez Filament: 30 Haziran 2026 ara dönem finansal tabloları ve dipnotları (10 Ağustos 2026)",
+    "te": "Sönmez Filament: interim financial statements and notes as of 30 June 2026 (10 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc3f019feb44cfc3289a",
+    "primary": true
+   },
+   {
+    "t": "KAP: Sönmez Filament şirket genel bilgileri (Aralık 2026)",
+    "te": "KAP: Sönmez Filament company general information (December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/1074-sonmez-filament-sentetik-iplik-ve-elyaf-sanayi-a-s",
+    "primary": true
+   }
+  ]
+ },
+ "VAKKO": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Vakko 1934'ten beri lüks giyim satan köklü bir marka, ama satışlar reel olarak büyümüyor ve zarar büyüdü. 2026'nın ilk dokuz ayında satış geliri 16,6 milyar TL ile bir yıl önceki 16,9 milyar TL'nin altında kaldı, dönem zararı 20,8 milyon TL'den 108,6 milyon TL'ye çıktı. Borç yükü hafif: 30 Eylül 2026'da banka kredisi 446,8 milyon TL, kiralama yükümlülüğü 1,9 milyar TL, özkaynak 10,9 milyar TL. Lüks harcama döngüsel, varlıkların yaklaşık yarısı (8,6 milyar TL) stokta ve kârın ne zaman döneceği belgelerden görülemiyor.",
+   "en": "Unclear: Vakko is a long-established brand that has sold luxury clothing since 1934, but sales are not growing in real terms and the loss has widened. In the first nine months of 2026 revenue was 16.6 billion TL, below 16.9 billion TL a year earlier, and the loss for the period rose from 20.8 million TL to 108.6 million TL. The debt load is light: on 30 September 2026 bank loans were 446.8 million TL, lease liabilities 1.9 billion TL and equity 10.9 billion TL. Luxury spending is cyclical, about half of assets (8.6 billion TL) sit in inventory and the documents do not show when profit will return."
+  },
+  "mgmt": {
+   "v": "yes",
+   "tr": "Geçti: Kontrol yapısı açık, imtiyazlı pay yok ve küçük ortağa zarar veren bir işlem görülmedi. Vakko Holding A.Ş. sermayenin %84,53'üne sahip, kalan %15,47 payı %10'un altındaki ortaklarda; yönetim kurulu başkanı Cem Hakko 1981'den beri kurulda ve genel müdür ayrı bir kişi. İlişkili taraflardan mal alımı 2026'nın ilk dokuz ayında 510,1 milyon TL ile satış gelirinin yaklaşık %3'ü, denetçinin 30 Haziran 2026 tablolarına ilişkin sınırlı denetim sonucu olumlu. Kâr temettüyle dağıtılıyor: Nisan 2026'da 1,0 milyar TL ödendi, ancak dönem zararla kapandı ve nakit 2025 sonundaki 1,2 milyar TL'den 30 Eylül 2026'da 158,7 milyon TL'ye indi.",
+   "en": "Passes: The control structure is clear, there are no privileged shares and no transaction harming minority shareholders was seen. Vakko Holding A.Ş. owns 84.53% of the capital and the remaining 15.47% is with holders below 10% each; chairman Cem Hakko has been on the board since 1981 and the chief executive is a separate person. Goods purchased from related parties were 510.1 million TL in the first nine months of 2026, about 3% of revenue, and the auditor's limited review of the 30 June 2026 statements was unqualified. Profit goes out as dividends: 1.0 billion TL was paid in April 2026, but the period closed with a loss and cash fell from 1.2 billion TL at the end of 2025 to 158.7 million TL on 30 September 2026."
+  },
+  "sources": [
+   {
+    "t": "Vakko: 1 Ocak - 30 Eylül 2026 yönetim kurulu faaliyet raporu, KAP (5 Kasım 2026)",
+    "te": "Vakko: board of directors' report for 1 January - 30 September 2026, KAP (5 November 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a1ac5c5063327f",
+    "primary": true
+   },
+   {
+    "t": "Vakko: 30 Eylül 2026 özet konsolide finansal tablolar, KAP (5 Kasım 2026)",
+    "te": "Vakko: condensed consolidated financial statements at 30 September 2026, KAP (5 November 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a1ac53982831f9",
+    "primary": true
+   },
+   {
+    "t": "Vakko: 30 Haziran 2026 özet konsolide finansal tablolar ve sınırlı denetim raporu, KAP (17 Ağustos 2026)",
+    "te": "Vakko: condensed consolidated financial statements at 30 June 2026 and limited review report, KAP (17 August 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328d9f52dddc01a010c438fe537a",
+    "primary": true
+   },
+   {
+    "t": "Vakko: 2026 altı aylık finansal rapor bildirimi, denetim türü ve sonucu, KAP (17 Ağustos 2026)",
+    "te": "Vakko: 2026 half-year financial report filing, audit type and result, KAP (17 August 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1651616",
+    "primary": true
+   },
+   {
+    "t": "Vakko: kurumsal yönetim bilgi formu, KAP (2025 dönemi)",
+    "te": "Vakko: corporate governance information form, KAP (2025 period)",
+    "u": "https://kap.org.tr/tr/cgif/1119-vakko-tekstil-ve-hazir-giyim-sanayi-isletmeleri-a-s",
+    "primary": true
+   },
+   {
+    "t": "Fintables: Vakko analist toplantısı notları 2026/06 (25 Ağustos 2026)",
+    "te": "Fintables: Vakko analyst meeting notes 2026/06 (25 August 2026)",
+    "u": "https://fintables.com/arastirma/yazilar/sirket-notlari/vakko-analist-toplantisi-notlari-2026-06.md",
+    "primary": false
+   }
+  ]
+ },
+ "AKGRT": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Sigortaya talep kalıcı ve şirketin 3.500'den fazla acente ile 700'e yakın Akbank şubesinden oluşan geniş bir dağıtım ağı var, ama rakiplerine karşı kalıcı bir üstünlüğü belgelerde görülmüyor. Pazar payı 2025 sonunda %3,4'tü ve prim üretimi o yıl 34,9 milyar TL'den 35,1 milyar TL'ye çıkarak neredeyse yerinde saydı. Aynı yıl net bileşik oran %120 oldu, yani hasar ve giderler kazanılan primi aştı ve 2,5 milyar TL'lik net kâr yatırım gelirine dayandı; banka borcu yok, sermaye yeterliliği %166. 2026'nın ilk dokuz ayında prim %38 artarken net kâr %6,9 geriledi ve yönetim Ekim 2026'da analistlere oto branşında sert fiyat rekabetinin sürdüğünü söyledi.",
+   "en": "Unclear: Demand for insurance is lasting and the company has a wide distribution network of more than 3,500 agencies and close to 700 Akbank branches, but the documents show no durable edge over rivals. Market share was 3.4% at the end of 2025, and premium production that year was nearly flat, moving from 34.9 billion TL to 35.1 billion TL. In the same year the net combined ratio was 120%, meaning claims and expenses exceeded earned premiums and the 2.5 billion TL net profit rested on investment income; there is no bank debt and the capital adequacy ratio is 166%. In the first nine months of 2026 premiums grew 38% while net profit fell 6.9%, and in October 2026 management told analysts that fierce price competition in motor insurance continues."
+  },
+  "mgmt": {
+   "v": "yes",
+   "tr": "Geçti: Kontrol yapısı belli, denetim görüşü olumlu ve küçük ortağa zarar veren bir işlem görülmedi. Sabancı Holding ile Ageas %36'şar paya sahip, %28 halka açık ve imtiyazlı pay yok; genel müdür Fırat Kuruca, AgeSA'daki görevine ek olarak Haziran 2024'te atandı. Deloitte üyesi DRT 2025 tabloları için olumlu görüş verdi, faaliyet raporuna göre 2025'te şirkete ya da yöneticilerine önemli bir yaptırım uygulanmadı ve grup şirketleriyle işlemlerde uygun karşılık sağlandı. 2024 kârı dağıtılmadı ve yönetim kurulu 2025 kârının da şirkette kalmasını önerdi; Rekabet Kurulu Şubat 2026'da Aksigorta'nın da aralarında olduğu 26 şirkete iş gücü piyasası soruşturması açtı, ancak bu karar ihlal tespiti anlamına gelmiyor.",
+   "en": "Passes: The control structure is clear, the audit opinion is unqualified, and no dealing that harms minority shareholders was seen. Sabancı Holding and Ageas each hold 36%, 28% is free float and there are no privileged shares; chief executive Fırat Kuruca was appointed in June 2024 in addition to his role at AgeSA. DRT, a Deloitte member firm, gave an unqualified opinion on the 2025 statements, the annual report says no significant sanction was imposed on the company or its managers in 2025, and dealings with group companies received appropriate consideration. The 2024 profit was not distributed and the board proposed keeping the 2025 profit in the company as well; in February 2026 the Competition Board opened a labour market investigation into 26 companies including Aksigorta, but that decision does not mean an infringement was found."
+  },
+  "sources": [
+   {
+    "t": "Aksigorta: 2025 faaliyet raporu (Şubat 2026)",
+    "te": "Aksigorta: 2025 annual report (February 2026)",
+    "u": "https://www.aksigorta.com.tr/uploads/1/567/31d4ed02-a2a0-4356-977b-f3a433542dbe.pdf?v=1.0.0",
+    "primary": true
+   },
+   {
+    "t": "KAP: Aksigorta 2025 yıllık finansal rapor bildirimi, bağımsız denetim görüşü olumlu (5 Şubat 2026)",
+    "te": "KAP: Aksigorta 2025 annual financial report filing, unqualified audit opinion (5 February 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1553232",
+    "primary": true
+   },
+   {
+    "t": "KAP: Aksigorta şirket genel bilgileri, fiili dolaşım ve üst yönetim (Aralık 2026)",
+    "te": "KAP: Aksigorta company general information, free float and senior management (December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/841-aksigorta-a-s",
+    "primary": true
+   },
+   {
+    "t": "Foreks: Aksigorta'nın prim üretimi yüzde 38 artarken net kâr geriledi (23 Ekim 2026)",
+    "te": "Foreks: Aksigorta's premium production rose 38% while net profit fell (23 October 2026)",
+    "u": "https://www.foreks.com/haber/detay/6adae35858b1b941c208fa3c/PICNEWS/tr/aksigorta-nin-prim-uretimi-yuzde-38-artarken-net-kar-geriledi-23-10-26/",
+    "primary": false
+   },
+   {
+    "t": "Fintables: Aksigorta analist toplantısı notları, 2026 üçüncü çeyrek (26 Ekim 2026)",
+    "te": "Fintables: Aksigorta analyst meeting notes, third quarter 2026 (26 October 2026)",
+    "u": "https://fintables.com/borsa-haber-akisi/bd6ff078-6631-4990-b360-cbe4d7136525/akgrt-ak-sigorta-analist-toplantisi-notlari-20269",
+    "primary": false
+   },
+   {
+    "t": "Milliyet: Rekabet Kurulu'ndan bankacılık, sigortacılık ve bilişim sektörlerindeki 26 şirkete soruşturma (24 Şubat 2026)",
+    "te": "Milliyet: Competition Board opens investigation into 26 companies in banking, insurance and IT (24 February 2026)",
+    "u": "https://www.milliyet.com.tr/ekonomi/rekabet-kurulundan-bankacilik-sigortacilik-ve-bilisim-sektorlerindeki-26-sirkete-sorusturma-7543901",
+    "primary": false
+   },
+   {
+    "t": "USC Markets: Aksigorta ortaklık yapısı değişti, Ageas'ın %36 payı Ageas Finance NV'ye geçti (29 Ekim 2026)",
+    "te": "USC Markets: Aksigorta shareholding changed, Ageas's 36% stake passed to Ageas Finance NV (29 October 2026)",
+    "u": "https://www.uscmarkets.com/haberler/akgrt-ageas-finance-pay-devri",
+    "primary": false
+   }
+  ]
+ },
+ "KOTON": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: giyime talep kalıcı, ancak okunan belgeler Koton'un işinin güçlendiğini göstermiyor ve rakiplerine karşı kalıcı bir üstünlüğü kanıtlamıyor. Satışlar 2025'te 32,9 milyar TL ile reel olarak yatay kaldı, 2026'nın ilk dokuz ayında %4,8 geriledi ve FAVÖK marjı %24,9'dan %21,1'e indi. Şirket 2024'te 516,9 milyon TL, 2025'te 958,7 milyon TL, 2026'nın ilk dokuz ayında 940,3 milyon TL net zarar yazdı ve 2026 satış beklentisini iki kez düşürdü. Öte yandan Ekim 2026 sonunda 470 mağazası vardı, satışların %28'i yurt dışından geliyor ve Eylül 2026 sonunda kira yükümlülükleri hariç net borç FAVÖK'ün 0,6 katıydı.",
+   "en": "Unclear: demand for clothing is lasting, but the documents read do not show Koton's business getting stronger or prove a lasting edge over competitors. Sales were flat in real terms in 2025 at 32.9 billion TL, fell 4.8% in the first nine months of 2026, and the EBITDA margin dropped from 24.9% to 21.1%. The company posted net losses of 516.9 million TL in 2024, 958.7 million TL in 2025 and 940.3 million TL in the first nine months of 2026, and cut its 2026 sales outlook twice. On the other hand it had 470 stores at the end of October 2026, 28% of sales come from abroad, and at the end of September 2026 net debt excluding lease liabilities was 0.6 times EBITDA."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: kontrol yapısı belli ve denetçi görüşü olumlu, ancak oy imtiyazı, düşük halka açıklık ve halka arzdan sonraki zararlar küçük ortak açısından soru bırakıyor. 2025 sonunda kurucular Yılmaz Yılmaz ve Şükriye Gülden Yılmaz sermayenin %47,2'sine, Turkven'in fonu Nemo Apparel B.V. %39,6'sına sahipti, halka açık pay %13,2 idi ve kurucuların A grubu payları yönetim kurulu seçiminde beşer oy taşıyor. Denetçi DRT 2025 tabloları için olumlu görüş verdi ve 2025 faaliyet raporu şirkete ve yönetim kurulu üyelerine idari ya da adli yaptırım uygulanmadığını yazıyor. İlişkili taraflardan alımlar 2024'teki 111,8 milyon TL'den 2025'te 170,9 milyon TL'ye çıktı, şirket Mayıs 2024'teki halka arzdan sonra 2024 ve 2025'i zararla kapattı ve 2024 sonucundan kâr dağıtmadı.",
+   "en": "Unclear: the control structure is clear and the audit opinion is clean, but the voting privilege, the low free float and the losses since the IPO leave questions for minority shareholders. At the end of 2025 founders Yılmaz Yılmaz and Şükriye Gülden Yılmaz owned 47.2% of the capital and Turkven's fund Nemo Apparel B.V. owned 39.6%, the free float was 13.2%, and the founders' Group A shares carry five votes each in board elections. The auditor DRT gave a clean opinion on the 2025 statements, and the 2025 annual report states that no administrative or judicial sanction was imposed on the company or its board members. Purchases from related parties rose from 111.8 million TL in 2024 to 170.9 million TL in 2025, and after its IPO in May 2024 the company closed both 2024 and 2025 with a loss and distributed no profit from the 2024 result."
+  },
+  "sources": [
+   {
+    "t": "Koton: 2025 faaliyet raporu ve ekli konsolide finansal tablolar (10 Mart 2026)",
+    "te": "Koton: 2025 annual report with the consolidated financial statements attached (10 March 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9cc9d32c019cd7ccafe90c4b",
+    "primary": true
+   },
+   {
+    "t": "Koton: 2025 faaliyet raporunun kurumsal yönetim bölümü, İngilizce (10 Mart 2026)",
+    "te": "Koton: corporate governance section of the 2025 annual report, in English (10 March 2026)",
+    "u": "https://kurumsal.koton.com.tr/wp-content/uploads/2026/07/KOTON_2025-Corporate-Governance-Report.pdf",
+    "primary": true
+   },
+   {
+    "t": "USC Markets: Koton 9 ayda 940,3 milyon TL net zarar açıkladı, 2026 satış ve marj beklentilerini düşürdü (6 Kasım 2026)",
+    "te": "USC Markets: Koton reports a 940.3 million TL net loss for nine months and lowers its 2026 sales and margin outlook (6 November 2026)",
+    "u": "https://www.uscmarkets.com/haberler/koton-2026-9-aylik-finansal-sonuclar",
+    "primary": false
+   },
+   {
+    "t": "Capital: Koton 2026 yılı 9 aylık finansal sonuçlarını açıkladı (6 Kasım 2026)",
+    "te": "Capital: Koton announces its financial results for the first nine months of 2026 (6 November 2026)",
+    "u": "https://www.capital.com.tr/sirket-panosu/sirket-panosu-haberleri/koton-2026-yili-9-aylik-finansal-sonuclarini-acikladi",
+    "primary": false
+   }
+  ]
+ },
+ "BUCIM": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Şirket çimento, hazır beton ve bağlı ortaklığı Çemtaş üzerinden çelik üretiyor; talep kalıcı ama döngüsel ve okunan belgelerde rakibin kopyalayamayacağı bir üstünlük gösterilmiyor. Şirket 2026 ilk yarı faaliyet raporunda pazarda tam rekabet şartlarının hüküm sürdüğünü, en temel riskin talep daralması olduğunu ve enerji fiyatlarındaki dalgalanmanın kârlılığı önemli ölçüde etkileyebileceğini yazıyor. 2025'te hasılat enflasyona göre düzeltilmiş rakamlarla 15,5 milyar TL'den 12,1 milyar TL'ye indi ve ana ortaklık payına 802,9 milyon TL zarar düştü; 2026'nın ilk dokuz ayında hasılat 11,0 milyar TL, ana ortaklık payına düşen kâr 675,1 milyon TL oldu. 30 Eylül 2026'da finansal borç yaklaşık 7,4 milyar TL, nakit 953 milyon TL, özkaynak 23,6 milyar TL idi.",
+   "en": "Unclear: The company produces cement, ready-mixed concrete and, through its subsidiary Çemtaş, steel; demand is lasting but cyclical, and the documents read show no advantage that a rival could not copy. In its activity report for the first half of 2026 the company writes that full competition prevails in the market, that a contraction in demand is its most basic risk and that swings in energy prices can significantly affect profitability. In 2025 revenue fell in inflation-adjusted figures from 15.5 billion TL to 12.1 billion TL and the loss attributable to the parent was 802.9 million TL; in the first nine months of 2026 revenue was 11.0 billion TL and profit attributable to the parent was 675.1 million TL. On 30 September 2026 financial debt was about 7.4 billion TL, cash 953 million TL and equity 23.6 billion TL."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Kontrol yapısı açık, ancak 2026'daki bedelli sermaye artırımının koşulları ve sonucu ile yaptırım ve soruşturma sicili bu okumada doğrulanamadı. Yönetim kurulu başkanı İsmail Tarman doğrudan ve dolaylı %45,42 paya sahip, imtiyazlı pay yok; sekiz üyeli kurulda üç üye Tarman soyadlı, üç üye bağımsız. 2025 tabloları olumlu denetim görüşü aldı, o yıl ilişkili taraflardan mal ve hizmet alımı 10,6 milyon TL'de kaldı, Haziran 2025'te 116,9 milyon TL temettü ödendi ve zararla kapanan 2025 için temettü dağıtılmadı. Yönetim kurulu 26 Ocak 2026'da sermayeyi 1,5 milyar TL'den 6,5 milyar TL'ye çıkarmaya karar verdi (2,5 milyar TL bedelsiz, 2,5 milyar TL bedelli); KAP'taki şirket sayfası ödenmiş sermayeyi 4,5 milyar TL gösteriyor.",
+   "en": "Unclear: The control structure is clear, but the terms and outcome of the 2026 rights issue and the record on sanctions and investigations could not be verified in this reading. Chairman İsmail Tarman holds 45.42% directly and indirectly and there are no privileged shares; on the eight-member board three members carry the Tarman surname and three are independent. The 2025 statements received an unqualified audit opinion, purchases of goods and services from related parties that year stayed at 10.6 million TL, a dividend of 116.9 million TL was paid in June 2025 and no dividend was distributed for loss-making 2025. On 26 January 2026 the board decided to raise capital from 1.5 billion TL to 6.5 billion TL (2.5 billion TL bonus issue, 2.5 billion TL rights issue); the company's page on KAP shows paid-in capital of 4.5 billion TL."
+  },
+  "sources": [
+   {
+    "t": "Bursa Çimento: 31 Aralık 2025 konsolide finansal tablolar ve bağımsız denetçi raporu (9 Mart 2026)",
+    "te": "Bursa Çimento: consolidated financial statements at 31 December 2025 and independent auditor's report (9 March 2026)",
+    "u": "https://www.bursacimento.com.tr/investfiles/20260310135428-38859.pdf",
+    "primary": true
+   },
+   {
+    "t": "KAP: Bursa Çimento 2026 dokuz aylık konsolide finansal rapor (9 Kasım 2026)",
+    "te": "KAP: Bursa Çimento consolidated financial report for the first nine months of 2026 (9 November 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1695463",
+    "primary": true
+   },
+   {
+    "t": "Bursa Çimento: 1 Ocak-30 Haziran 2026 yönetim kurulu faaliyet raporu, KAP (Ağustos 2026)",
+    "te": "Bursa Çimento: board of directors' activity report for 1 January-30 June 2026, KAP (August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddc01a01a848d0b7efb",
+    "primary": true
+   },
+   {
+    "t": "KAP: Bursa Çimento kurumsal yönetim bilgi formu, 31 Mart 2026 genel kurulu sonrası (sayfa Aralık 2026'da okundu)",
+    "te": "KAP: Bursa Çimento corporate governance information form, after the general assembly of 31 March 2026 (page read in December 2026)",
+    "u": "https://kap.org.tr/tr/cgif/895-bursa-cimento-fabrikasi-a-s",
+    "primary": true
+   },
+   {
+    "t": "KAP: Bursa Çimento şirket genel bilgileri, sermaye ve imtiyaz bilgisi (sayfa Aralık 2026'da okundu)",
+    "te": "KAP: Bursa Çimento company general information, capital and share privileges (page read in December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/895-bursa-cimento-fabrikasi-a-s",
+    "primary": true
+   }
+  ]
+ },
+ "VKGYO": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Gelir proje satışlarına ve tek bir büyük kiracıya dayanıyor, rakibin kopyalayamayacağı bir üstünlük belgelerde gösterilemedi. Hasılat yıldan yıla sert oynuyor: 2025 sonu parasıyla 2024'te 7,96 milyar TL, 2025'te 2,67 milyar TL. 2025'teki 665,2 milyon TL kira gelirinin 620,3 milyon TL'si İstanbul Finans Merkezi'nden geldi, oradaki B kulesinin kiracısı ana ortak VakıfBank. Borç yükü hafif: 2025 sonunda banka kredisi yoktu, 30 Eylül 2026'da 40,8 milyar TL varlığın 30,8 milyar TL'si özkaynaktı.",
+   "en": "Unclear: Income rests on project sales and one large tenant, and the documents show no advantage that a rival could not copy. Revenue swings sharply from year to year: in end-2025 money it was 7.96 billion TL in 2024 and 2.67 billion TL in 2025. Of the 665.2 million TL of rental income in 2025, 620.3 million TL came from the Istanbul Finance Center, where the tenant of Tower B is the parent VakıfBank. Debt is light: there were no bank loans at the end of 2025, and on 30 September 2026 equity made up 30.8 billion TL of 40.8 billion TL in assets."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Kontrol yapısı belli ve denetim görüşleri olumlu, ama büyük işlemler ana ortak kamu bankası VakıfBank'la yapılıyor ve küçük ortağın çıkarının gözetildiği bu okumada doğrulanamadı. VakıfBank'ın payı 31 Aralık 2025'te %56,12 idi, A grubu paylar yönetim kurulu seçiminde 15 oy hakkı veriyor ve 2025 raporuna göre yönetim kurulu üyelerinden dördü bankada görevli. Şirket İstanbul Finans Merkezi'ndeki A bloğu bankaya sattı, B kulesinde bankaya yer kiraladı ve 29 Ocak 2026'da bankadan 900 milyon TL'ye peşin 24 bağımsız bölüm aldı; bağlılık raporu 2025 işlemlerinin emsallerine uygun olduğunu yazıyor, ancak bu alımın değerleme raporu görülemedi. Denetçi 2025 için olumlu görüş, 2026'nın ilk yarısı için olumlu sınırlı denetim sonucu verdi; şirket 2026'nın ilk yarısında 361,6 milyon TL temettü ödedi ve 2025 raporunda idari ya da adli yaptırım bulunmadığını yazıyor.",
+   "en": "Unclear: The control structure is clear and the audit opinions are unqualified, but the large transactions are with the parent, the state bank VakıfBank, and this reading could not confirm that the minority shareholder's interest is protected. VakıfBank held 56.12% on 31 December 2025, Group A shares carry 15 votes each in board elections, and according to the 2025 report four board members work at the bank. The company sold Block A at the Istanbul Finance Center to the bank, leased space in Tower B to the bank, and on 29 January 2026 bought 24 units from the bank for 900 million TL in cash; the affiliation report says the 2025 transactions were at arm's length, but the valuation report for this purchase could not be seen. The auditor gave an unqualified opinion for 2025 and an unqualified limited review conclusion for the first half of 2026; the company paid 361.6 million TL in dividends in the first half of 2026, and its 2025 report states there are no administrative or judicial sanctions."
+  },
+  "sources": [
+   {
+    "t": "Vakıf GYO: 2025 faaliyet raporu (13 Şubat 2026)",
+    "te": "Vakıf GYO: 2025 annual report (13 February 2026)",
+    "u": "https://kapatt.matriksdata.com/4028328c9c4c12c4019c57dac9027284",
+    "primary": true
+   },
+   {
+    "t": "KAP: Vakıf GYO 2025 yıllık faaliyet raporu bildirimi, denetçi Güney Bağımsız Denetim (13 Şubat 2026)",
+    "te": "KAP: Vakıf GYO 2025 annual report disclosure, auditor Güney Bağımsız Denetim (13 February 2026)",
+    "u": "https://kap.org.tr/en/Bildirim/1556740",
+    "primary": true
+   },
+   {
+    "t": "KAP: Vakıf GYO 30 Haziran 2026 ara dönem finansal raporu, sınırlı denetim sonucu olumlu (6 Ağustos 2026)",
+    "te": "KAP: Vakıf GYO interim financial report for 30 June 2026, limited review result positive (6 August 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1644805",
+    "primary": true
+   },
+   {
+    "t": "KAP: Vakıf GYO şirket genel bilgileri, pay grupları ve Türkiye Varlık Fonu'nun payı (erişim 25 Aralık 2026)",
+    "te": "KAP: Vakıf GYO company general information, share groups and the stake of Türkiye Varlık Fonu (accessed 25 December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/1116-vakif-gayrimenkul-yatirim-ortakligi-a-s",
+    "primary": true
+   },
+   {
+    "t": "Borsatek: Vakıf GYO dokuz aylık finansal sonuçları, 30 Eylül 2026 bilançosu (30 Ekim 2026)",
+    "te": "Borsatek: Vakıf GYO nine-month financial results, balance sheet of 30 September 2026 (30 October 2026)",
+    "u": "https://www.borsatek.com/vkgyo-9-ay-net-kar/",
+    "primary": false
+   }
+  ]
+ },
+ "SDTTR": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: şirket yeni sözleşme almayı sürdürüyor, ama kalıcı bir üstünlük ve istikrarlı kâr okunan belgelerle gösterilemiyor. SDT hava muharebe eğitim sistemi, aviyonik, güdüm kiti ve elektronik harp gibi ürünleri proje bazında SSB, TUSAŞ ve ASELSAN gibi kurumlara satıyor: 2026'nın ilk dokuz ayında dört müşterinin her biri hasılatın %10'undan fazlasını oluşturdu, satışların yaklaşık %2'si yurt dışına yapıldı. Aynı dönemde hasılat enflasyona göre düzeltilmiş rakamlarla 1,76 milyar TL'den 1,65 milyar TL'ye, brüt kâr 661 milyon TL'den 388 milyon TL'ye indi ve ana ortaklık payına 291 milyon TL zarar yazıldı (bir yıl önce 6 milyon TL kâr). 30 Eylül 2026'da finansal borç 821 milyon TL, nakit 107 milyon TL, özkaynak 2,73 milyar TL idi.",
+   "en": "Unclear: the company keeps winning new contracts, but a durable advantage and steady profits cannot be shown from the documents read. SDT supplies products such as air combat training systems, avionics, guidance kits and electronic warfare systems on a project basis to institutions such as SSB, TUSAŞ and ASELSAN: in the first nine months of 2026 four customers each made up more than 10% of revenue, and about 2% of sales went abroad. In the same period revenue fell in inflation-adjusted terms from 1.76 billion TL to 1.65 billion TL, gross profit fell from 661 million TL to 388 million TL, and the loss attributable to the parent was 291 million TL (a profit of 6 million TL a year earlier). On 30 September 2026 financial debt was 821 million TL, cash 107 million TL and equity 2.73 billion TL."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: kontrol kimde belli, ama imtiyazlı paylar ve başkanın kendi şirketiyle yapılan büyük hacimli ticaret küçük ortak açısından soru işareti bırakıyor. Yönetim kurulu başkanı Mehmet Dora sermayenin %63,11'ine ve A grubu payların tamamına sahip (her A payı 5 oy veriyor, kurulun yarısı A grubunun adaylarından seçiliyor). Şirket 2026'nın ilk dokuz ayında, faaliyet raporuna göre tamamı Mehmet Dora'ya ait olan Dormak'a 216 milyon TL satış yaptı (hasılatın %13'ü) ve ondan 104 milyon TL alım yaptı, aynı faaliyet raporu iç kontrol sisteminin bulunmadığını da yazıyor. 2026 ilk yarı sınırlı denetiminin sonucu olumlu ve şirket 2025 kârından 10,6 milyon TL brüt temettü dağıttı, ancak 2025 yıllık denetçi görüşü bu okumada görülemedi.",
+   "en": "Unclear: it is clear who controls the company, but privileged shares and large-volume trade with the chairman's own company leave a question mark for minority shareholders. Chairman Mehmet Dora owns 63.11% of the capital and all Group A shares (each A share carries 5 votes, and half of the board is elected from Group A nominees). In the first nine months of 2026 the company made sales of 216 million TL to Dormak, which according to the activity report is wholly owned by Mehmet Dora (13% of revenue), and bought 104 million TL from it, and the same activity report also states that there is no internal control system. The limited review of the 2026 half-year accounts had a clean result and the company distributed a gross dividend of 10.6 million TL from 2025 profit, but the 2025 annual audit opinion was not seen in this reading."
+  },
+  "sources": [
+   {
+    "t": "KAP: SDT Uzay ve Savunma 2026 dokuz aylık finansal rapor bildirimi (9 Kasım 2026)",
+    "te": "KAP: SDT Uzay ve Savunma financial report for the first nine months of 2026 (9 November 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1695573",
+    "primary": true
+   },
+   {
+    "t": "SDT Uzay ve Savunma: 30 Eylül 2026 konsolide finansal tablolar ve dipnotlar (9 Kasım 2026)",
+    "te": "SDT Uzay ve Savunma: consolidated financial statements and notes as of 30 September 2026 (9 November 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1c0f39d9d7787",
+    "primary": true
+   },
+   {
+    "t": "SDT Uzay ve Savunma: 2026 ilk yarı faaliyet raporu (Ağustos 2026)",
+    "te": "SDT Uzay ve Savunma: activity report for the first half of 2026 (August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddc01a011c5603760b0",
+    "primary": true
+   },
+   {
+    "t": "KAP: SDT Uzay ve Savunma 2026 ilk yarı finansal rapor bildirimi, sınırlı denetim sonucu (18 Ağustos 2026)",
+    "te": "KAP: SDT Uzay ve Savunma financial report for the first half of 2026, limited review result (18 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1651800",
+    "primary": true
+   },
+   {
+    "t": "KAP: SDT Uzay ve Savunma kâr payı dağıtım bildirimi (3 Eylül 2026)",
+    "te": "KAP: SDT Uzay ve Savunma notification regarding dividend payment (3 September 2026)",
+    "u": "https://kap.org.tr/en/Bildirim/1658687",
+    "primary": true
+   },
+   {
+    "t": "Foreks: SDT 2026 yılı 9 aylık konsolide net dönem zararı (9 Kasım 2026)",
+    "te": "Foreks: SDT consolidated net loss for the first nine months of 2026 (9 November 2026)",
+    "u": "https://www.foreks.com/haber/detay/6af1e92395131d72027d9f0e/FRKS/tr/sdttr-sdt-2026-yili-9-aylik-konsolide-net-donem-zarari-291417265-tl-onceki-5956556-tl-09-11-26/",
+    "primary": false
+   }
+  ]
+ },
+ "BOSSA": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Bossa'nın kumaş satışları iki yıldır geriliyor, şirket 2026'da zarara döndü ve rakiplerin kopyalayamayacağı bir üstünlük okunan belgelerde gösterilemedi. Net satışlar 2025'te bir yıl öncesine göre yaklaşık %16, 2026'nın ilk dokuz ayında %19 azaldı; 2025'i 285 milyon TL net kârla kapatan şirket 2026'nın ilk dokuz ayında 144 milyon TL zarar etti. JCR Avrasya Derecelendirme 18 Ağustos 2026'da uzun vadeli ulusal notu A (tr)'den A- (tr)'ye indirdi ve zayıf yön olarak satışlardaki düşüş eğilimini, daralan kâr marjını, düşük faiz karşılama gücünü ve tekstildeki sert rekabeti saydı. Aynı belge ihracatı, dövize endeksli geliri ve özkaynak oranındaki iyileşmeyi güçlü yan sayıyor, ama bunlar işin 10-20 yıl sonra bugünden güçlü olacağını göstermeye yetmiyor.",
+   "en": "Unclear: Bossa's fabric sales have been shrinking for two years, the company turned to a loss in 2026, and the documents read show no edge that rivals could not copy. Net sales fell by about 16% year on year in 2025 and by 19% in the first nine months of 2026; after closing 2025 with a net profit of 285 million TL, the company lost 144 million TL in the first nine months of 2026. On 18 August 2026 JCR Eurasia Rating cut the long-term national rating from A (tr) to A- (tr), listing as weaknesses the declining sales trend, narrowing profit margins, low interest coverage and tough competition in textiles. The same document counts exports, foreign-currency-indexed revenue and an improving equity ratio as strengths, but these are not enough to show that the business will be stronger in 10-20 years."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: kontrol açık ve imtiyazlı pay yok, ama kâr payı ödenmiyor, hâkim ortaklar pay satışı bildirdi ve 2025 denetçi görüşü bu okumada görülemedi. 11 Ağustos 2026 tarihli pay satış bilgi formlarına göre yönetim kurulu başkanı İsrafil Uçurum sermayenin %65,86'sına, kardeşi ve başkan vekili Yusuf Uçurum %21,95'ine sahip; formlar ikisinin toplam 100 milyon TL nominal payı (sermayenin %7,69'u) borsada satacağını bildiriyor. Şirket 6 Mayıs 2025 ile 28 Temmuz 2026 arasında sermayesinin %1'ini 85,8 milyon TL'ye geri aldı ve program bu formlardan iki hafta önce tamamlandı; aynı formlar son iki yılda kâr dağıtımı yapılmadığını yazıyor. SPK yaptırımı ve ilişkili taraf işlemleri de bu okumada incelenemedi.",
+   "en": "Unclear: control is clear and there are no privileged shares, but no dividend is paid, the controlling shareholders announced a share sale, and the auditor's opinion for 2025 could not be seen in this reading. According to the share sale information forms dated 11 August 2026, chairman İsrafil Uçurum holds 65.86% of the capital and his brother, vice chairman Yusuf Uçurum, 21.95%; the forms announce the sale on the exchange of shares held by the two with a total nominal value of 100 million TL (7.69% of capital). Between 6 May 2025 and 28 July 2026 the company repurchased 1% of its capital for 85.8 million TL, and the programme was completed two weeks before these forms; the same forms state that no profit was distributed in the last two years. SPK sanctions and related-party transactions could also not be examined in this reading."
+  },
+  "sources": [
+   {
+    "t": "KAP: Bossa pay satış bilgi formu, satıcı İsrafil Uçurum (11 Ağustos 2026)",
+    "te": "KAP: Bossa share sale information form, seller İsrafil Uçurum (11 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddc019fef92acdc538e",
+    "primary": true
+   },
+   {
+    "t": "KAP: Bossa pay satış bilgi formu, satıcı Yusuf Uçurum (11 Ağustos 2026)",
+    "te": "KAP: Bossa share sale information form, seller Yusuf Uçurum (11 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddc019fef92ad53538f",
+    "primary": true
+   },
+   {
+    "t": "KAP: Bossa, payların geri alınmasına ilişkin bildirim, programın tamamlanması (31 Temmuz 2026)",
+    "te": "KAP: Bossa, share repurchase notice, completion of the programme (31 July 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1641667",
+    "primary": true
+   },
+   {
+    "t": "KAP: JCR Avrasya Derecelendirme, Bossa derecelendirme bildirim formu (18 Ağustos 2026)",
+    "te": "KAP: JCR Eurasia Rating, rating notification form for Bossa (18 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddd01a014cf79b076e0",
+    "primary": true
+   },
+   {
+    "t": "Ekofin: BOSSA 2025 yıllık faaliyet raporu özeti (27 Şubat 2026)",
+    "te": "Ekofin: BOSSA 2025 annual activity report summary (27 February 2026)",
+    "u": "https://www.ekofin.net/sirket/detay/BOSSA/faaliyet-raporlari?period=2025-12",
+    "primary": false
+   },
+   {
+    "t": "Ekofin: BOSSA 2026 dokuz aylık faaliyet raporu özeti (30 Ekim 2026)",
+    "te": "Ekofin: BOSSA nine-month 2026 activity report summary (30 October 2026)",
+    "u": "https://ekofin.net/sirket/detay/BOSSA/faaliyet-raporlari?period=2026-09",
+    "primary": false
+   }
+  ]
+ },
+ "AYEN": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Elektriğe talep kalıcı ve santrallerin lisansları uzun süreli, ama satışta elektrik borsası fiyatları belirleyici ve şirketin üretim gücü küçüldü. Yamula HES'in (100 MW) işletme hakkı Temmuz 2025 sonunda bitti ve santral EÜAŞ'a devredildi; kurulu güç 412,42 MW'tan 312,42 MW'a indi. 2026'nın ilk dokuz ayında üretim geçen yılın aynı dönemine göre %9,9 azaldı; satış geliri 7,46 milyar TL'den 4,21 milyar TL'ye, FAVÖK 1,93 milyar TL'den 1,75 milyar TL'ye geriledi. 2025 finansal tablolarının dipnotuna göre Arnavutluk'taki 111 MW'lık Kalivaç HES projesinin gerçekleşmesi artık olası görülmüyor ve yatırım için değer düşüklüğü kaydedildi.",
+   "en": "Unclear: Demand for electricity is lasting and the plants' licences are long-dated, but power exchange prices determine sales and the company's generating capacity has shrunk. The operating right of the Yamula hydro plant (100 MW) ended at the end of July 2025 and the plant was handed over to EÜAŞ; installed capacity fell from 412.42 MW to 312.42 MW. In the first nine months of 2026 output fell 9.9% from the same period a year earlier; sales revenue declined from 7.46 billion TL to 4.21 billion TL and EBITDA from 1.93 billion TL to 1.75 billion TL. According to a note in the 2025 financial statements, the 111 MW Kalivaç hydro project in Albania is no longer considered probable and an impairment was recorded on the investment."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: Son yıllık finansal tablolara göre şirket, sermayesinin %83,03'üne sahip ana ortağı Aydıner İnşaat'a büyük tutarda finansman sağlıyor. 31 Aralık 2025'te Aydıner İnşaat'tan ticari olmayan alacak 4,12 milyar TL'ydi (bir yıl önce 3,33 milyar TL) ve bunun 3,90 milyar TL'si uzun vadeliydi. Aynı tarihte şirketin özkaynağı 18,10 milyar TL, kendi finansal borcu 7,12 milyar TL'ydi. Alacağa faiz işletiliyor ve denetçi PwC'nin 2025 görüşü olumlu, ama halka açıklığı %16,96 olan şirkette bu ölçüde ana ortak finansmanı küçük ortağın lehine görünmüyor.",
+   "en": "Fails: According to the latest annual financial statements, the company provides large-scale financing to its parent Aydıner İnşaat, which holds 83.03% of its capital. At 31 December 2025 the non-trade receivable from Aydıner İnşaat was 4.12 billion TL (3.33 billion TL a year earlier), of which 3.90 billion TL was long-term. On the same date the company's equity was 18.10 billion TL and its own financial debt was 7.12 billion TL. Interest is charged on the receivable and the auditor PwC's opinion for 2025 is unqualified, but in a company with a 16.96% free float, parent financing on this scale does not appear to favour minority shareholders."
+  },
+  "sources": [
+   {
+    "t": "Ayen Enerji: 2025 faaliyet raporu, bağımsız denetçi raporu ve konsolide finansal tablolar (6 Mart 2026)",
+    "te": "Ayen Enerji: 2025 annual report, independent auditor's report and consolidated financial statements (6 March 2026)",
+    "u": "https://ayen.com.tr/uploads/__dokuman/faaliyetraporlari/ayen-enerji-2025-yk-faaliyet-raporu.pdf",
+    "primary": true
+   },
+   {
+    "t": "Ayen Enerji: 1 Ocak - 30 Eylül 2026 ara dönem faaliyet raporu, KAP (30 Eylül 2026 dönemi)",
+    "te": "Ayen Enerji: interim activity report for 1 January - 30 September 2026, KAP (period ending 30 September 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1b16b0f0159ee",
+    "primary": true
+   },
+   {
+    "t": "Ayen Enerji: 2025 yıllık faaliyet raporu, şirket sitesi (Mart 2026)",
+    "te": "Ayen Enerji: 2025 annual report, company website (March 2026)",
+    "u": "https://ayen.com.tr/uploads/__icerik/faaliyet-raporlari/2026/2025-yk-faaliyet-raporu.pdf",
+    "primary": true
+   },
+   {
+    "t": "Ayen Enerji: TSRS uyumlu sürdürülebilirlik raporu 2025, KAP (Ağustos 2026)",
+    "te": "Ayen Enerji: TSRS-compliant sustainability report 2025, KAP (August 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328d9f52dddd01a000e4ad66569a",
+    "primary": true
+   }
+  ]
+ },
+ "DAPGM": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: gayrimenkul geliştirme proje bazlı ve döngüsel bir iştir ve okunan belgelerde rakibin kolay kopyalayamayacağı bir üstünlük görülmedi. Şirket İstanbul'da konut, ofis ve ticari alan projeleri geliştiriyor ve geliri birkaç projeye bağlı: 2026'nın ilk dokuz ayındaki 5,85 milyar TL hasılatın 4,85 milyar TL'si Yeni Levent projesinden geldi. Aynı dönemde hasılat bir yıl önceki 7,18 milyar TL'den geriledi, net kâr 1,31 milyar TL'den 118 milyon TL'ye düştü (enflasyona göre düzeltilmiş rakamlar). Finansal borç 2,59 milyar TL ile 18,36 milyar TL'lik özkaynağa göre düşük, ancak sıradaki arsalar (Kartepe, Alaçatı) henüz proje geliştirme aşamasında.",
+   "en": "Unclear: real-estate development is a project-based, cyclical business, and the documents read show no advantage that a rival could not easily copy. The company develops residential, office and commercial projects in Istanbul and its revenue rests on a few projects: of 5.85 billion TL revenue in the first nine months of 2026, 4.85 billion TL came from the Yeni Levent project. In the same period revenue fell from 7.18 billion TL a year earlier and net profit dropped from 1.31 billion TL to 118 million TL (inflation-adjusted figures). Financial debt of 2.59 billion TL is low against equity of 18.36 billion TL, but the next land plots (Kartepe, Alaçatı) are still at the project development stage."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: hâkim ortağın oy imtiyazı ve ilişkili taraf Dap Yapı İnşaat'a verilen büyük avans küçük ortak açısından soru işareti bırakıyor. A grubu payların oy imtiyazı var ve Yönetim Kurulu Başkanı Ziya Yılmaz sermayenin %34,16'sıyla oyların %62,26'sına sahip. Şirketin %9,31 ortağı da olan Dap Yapı İnşaat'a verdiği inşaat avansı 30 Eylül 2026'da 3,79 milyar TL'ydi, 2025 kârından temettü dağıtılmadı ve iki büyük ortağın payı 2026'nın ilk dokuz ayında azaldı (Ziya Yılmaz %37,16'dan %34,16'ya, Rafet Yılmaz %24,77'den %22,01'e). 2025 denetçi görüşü olumlu, ancak SPK Eylül 2025'te DAPGM paylarında işlem yapan beş kişiye altı ay işlem yasağı getirdi ve haberlerde bu kişilerin şirketle bağı belirtilmiyor.",
+   "en": "Unclear: the controlling shareholder's voting privilege and the large advance paid to the related party Dap Yapı İnşaat leave open questions for minority shareholders. Group A shares carry a voting privilege, and Chairman Ziya Yılmaz has 62.26% of the votes with 34.16% of the capital. Construction advances paid by the company to Dap Yapı İnşaat, which is also a 9.31% shareholder, stood at 3.79 billion TL on 30 September 2026, no dividend was paid from 2025 profit, and the two largest shareholders' stakes fell in the first nine months of 2026 (Ziya Yılmaz from 37.16% to 34.16%, Rafet Yılmaz from 24.77% to 22.01%). The 2025 audit opinion is clean, but in September 2025 the Capital Markets Board (SPK) imposed a six-month trading ban on five persons trading in DAPGM shares, and news reports do not state any link between these persons and the company."
+  },
+  "sources": [
+   {
+    "t": "KAP: DAP Gayrimenkul Geliştirme, 2026 dokuz aylık finansal rapor (30 Ekim 2026)",
+    "te": "KAP: DAP Gayrimenkul Geliştirme, nine-month 2026 financial report (30 October 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1689929",
+    "primary": true
+   },
+   {
+    "t": "KAP: DAP Gayrimenkul Geliştirme, 30 Eylül 2026 ara dönem finansal tabloları ve dipnotları (30 Ekim 2026)",
+    "te": "KAP: DAP Gayrimenkul Geliştirme, interim financial statements and notes as of 30 September 2026 (30 October 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328da17e515f01a18c26120c4ac4",
+    "primary": true
+   },
+   {
+    "t": "KAP: DAP Gayrimenkul Geliştirme, 2025 yıllık finansal rapor ve bağımsız denetim görüşü (2 Mart 2026)",
+    "te": "KAP: DAP Gayrimenkul Geliştirme, 2025 annual financial report and independent audit opinion (2 March 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1563952",
+    "primary": true
+   },
+   {
+    "t": "KAP: DAP Gayrimenkul Geliştirme, Ziya Yılmaz pay satım bildirimi (30 Haziran 2026)",
+    "te": "KAP: DAP Gayrimenkul Geliştirme, share sale notification by Ziya Yılmaz (30 June 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f0a085a019f1c431cd55832",
+    "primary": true
+   },
+   {
+    "t": "KAP: DAP Gayrimenkul Geliştirme, 2025 olağan genel kurul toplantı tutanağı (4 Mayıs 2026)",
+    "te": "KAP: DAP Gayrimenkul Geliştirme, minutes of the 2025 ordinary general assembly (4 May 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9d7b24c8019e163ed8267ad6",
+    "primary": true
+   },
+   {
+    "t": "KAP: DAP Gayrimenkul Geliştirme, 2026 ikinci dönem satış durumu açıklaması (20 Temmuz 2026)",
+    "te": "KAP: DAP Gayrimenkul Geliştirme, second-quarter 2026 sales status disclosure (20 July 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1635123",
+    "primary": true
+   },
+   {
+    "t": "KAP: DAP Gayrimenkul Geliştirme, 2025 TSRS uyumlu sürdürülebilirlik raporu (Ağustos 2026)",
+    "te": "KAP: DAP Gayrimenkul Geliştirme, 2025 TSRS-compliant sustainability report (August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019fec5b0fcf3777",
+    "primary": true
+   },
+   {
+    "t": "Paratic: SPK'dan DAPGM'de işlem yapan 5 kişi için tedbir kararı (23 Eylül 2025)",
+    "te": "Paratic: SPK measure against 5 persons trading in DAPGM (23 September 2025)",
+    "u": "https://paratic.com/spkdan-dapgmde-islem-yapan-5-kisi-icin-tedbir-karari/",
+    "primary": false
+   },
+   {
+    "t": "Bloomberg HT: SPK'den beş kişiye geçici işlem yasağı (23 Eylül 2025)",
+    "te": "Bloomberg HT: SPK imposes temporary trading ban on five persons (23 September 2025)",
+    "u": "https://www.bloomberght.com/spk-den-bes-kisiye-gecici-islem-yasagi-3757790",
+    "primary": false
+   }
+  ]
+ },
+ "BASCM": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Şirketin ürettiği çimento ve hazır beton inşaat talebine bağlı, emtia niteliğinde ürünlerdir ve okunan belgelerde rakiplerin kolay kopyalayamayacağı bir üstünlük gösterilmiyor. 2026'nın ilk altı ayında hasılat 5,35 milyar TL'den 6,46 milyar TL'ye çıktı, ama esas faaliyet kârı 270,7 milyon TL'den 39,7 milyon TL'ye indi ve net zarar 45,7 milyon TL'den 309,2 milyon TL'ye büyüdü. Borç yükü düşük: 569,9 milyon TL banka kredisine karşılık 8,14 milyar TL özkaynak var. Şirket 2025 sürdürülebilirlik raporunda ulusal emisyon ticaret sistemini \"yüksek\" risk olarak sınıflıyor ve mali etkisini ölçemediğini yazıyor; 2025'te doğrudan emisyonu 1,66 milyon ton CO2 eşdeğeriydi.",
+   "en": "Unclear: The cement and ready-mix concrete the company produces are commodity products tied to construction demand, and the documents read show no advantage that rivals could not easily copy. In the first six months of 2026 revenue rose from 5.35 billion TL to 6.46 billion TL, but operating profit fell from 270.7 million TL to 39.7 million TL and the net loss widened from 45.7 million TL to 309.2 million TL. The debt load is low: 569.9 million TL of bank loans against 8.14 billion TL of equity. In its 2025 sustainability report the company rates the national emissions trading system as a \"high\" risk and says it could not measure the financial effect; its direct emissions in 2025 were 1.66 million tonnes of CO2 equivalent."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Kontrol yapısı açık ve denetim görüşleri olumlu, ama ilişkili taraflardan alımlar çok büyük ve bu işlemlerin koşulları, imtiyazlı pay olup olmadığı ve yaptırım sicili bu okumada doğrulanamadı. Payların %87,9'u Parficim S.A.'da, nihai ana ortak Vicat S.A.'dır ve kalan %12,1 diğer ortaklardadır. 2026'nın ilk altı ayında ilişkili taraflardan 1,50 milyar TL'lik mal ve hizmet alındı (aynı dönemde hasılat 6,46 milyar TL); en büyük kalemler Aktaş'tan 626,4 milyon TL (nakliye, iş makinesi kiralama ve işçilik) ve Tamtaş'tan 444,8 milyon TL (nakliye ve iş makinesi kiralama) tutarındaki hizmet alımlarıdır. 2025 bağımsız denetim görüşü ve 2026 altı aylık sınırlı denetim sonucu olumludur, 30 Mart 2026 genel kurulu da 700 milyon TL brüt kâr payı dağıtmaya karar verdi.",
+   "en": "Unclear: The control structure is clear and the audit opinions are unqualified, but purchases from related parties are very large, and the terms of those transactions, whether privileged shares exist and the sanctions record could not be verified in this reading. Parficim S.A. holds 87.9% of the shares, the ultimate parent is Vicat S.A. and the remaining 12.1% is held by other shareholders. In the first six months of 2026 the group purchased 1.50 billion TL of goods and services from related parties (revenue in the same period was 6.46 billion TL); the largest items were services of 626.4 million TL from Aktaş (transport, machinery rental and labour) and 444.8 million TL from Tamtaş (transport and machinery rental). The 2025 independent audit opinion and the 2026 half-year limited review conclusion are unqualified, and the general assembly of 30 March 2026 resolved to distribute a gross dividend of 700 million TL."
+  },
+  "sources": [
+   {
+    "t": "Baştaş Başkent Çimento: 30 Haziran 2026 tarihli altı aylık özet konsolide finansal tablolar ve dipnotlar (10 Ağustos 2026)",
+    "te": "Baştaş Başkent Çimento: condensed consolidated interim financial statements and notes as of 30 June 2026 (10 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019febe1daf27da0",
+    "primary": true
+   },
+   {
+    "t": "KAP: Baştaş Başkent Çimento 2026 altı aylık finansal rapor bildirimi ve sınırlı denetim sonucu (10 Ağustos 2026)",
+    "te": "KAP: Baştaş Başkent Çimento 2026 half-year financial report filing and limited review conclusion (10 August 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1646953",
+    "primary": true
+   },
+   {
+    "t": "KAP: Baştaş Başkent Çimento 2025 olağan genel kurul sonuçları (2 Nisan 2026)",
+    "te": "KAP: Baştaş Başkent Çimento results of the 2025 annual general assembly (2 April 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1582599",
+    "primary": true
+   },
+   {
+    "t": "Baştaş Çimento: 2025 TSRS uyumlu sürdürülebilirlik raporu (Ağustos 2026)",
+    "te": "Baştaş Çimento: 2025 TSRS-compliant sustainability report (August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddc01a033f89a0d17d8",
+    "primary": true
+   },
+   {
+    "t": "KAP: Baştaş Başkent Çimento 2025 sürdürülebilirlik raporu bildirimi, düzeltme (24 Ağustos 2026)",
+    "te": "KAP: Baştaş Başkent Çimento 2025 sustainability report filing, correction (24 August 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1654569",
+    "primary": true
+   }
+  ]
+ },
+ "KSTUR": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Şirketin tek işi Kuşadası'ndaki mevsimlik bir tatil köyüdür ve rakibin kopyalayamayacağı bir üstünlük gösterilemedi. 2025 faaliyet raporuna göre 451 odalı tesis 189 gün hizmet verdi, oda satışı %8,2 azalarak 55.188'e geriledi ve net satışın avro karşılığı neredeyse aynı kaldı (2024'te 9,49 milyon, 2025'te 9,56 milyon avro). Borç yükü düşüktür: toplam yabancı kaynaklar aktifin %6,1'idir. Şirket 18 Haziran 2026'da basında çıkan mühürleme iddialarının asılsız olduğunu açıkladı, tesis arazisinin mülkiyeti ise okunan belgelerde görülemedi.",
+   "en": "Unclear: The company's only business is a seasonal holiday village in Kuşadası, and no advantage that a rival could not copy was shown. According to the 2025 annual report the 451-room resort operated for 189 days, room sales fell 8.2% to 55,188, and net sales in euro terms were almost unchanged (9.49 million euros in 2024, 9.56 million euros in 2025). The debt load is low: total liabilities are 6.1% of total assets. On 18 June 2026 the company stated that press claims of a sealing were unfounded, and the ownership of the resort's land could not be seen in the documents read."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Kontrol yapısı belli ve 2025 kârının büyük bölümünün dağıtılmasına karar verildi, ancak yönetim kurulunun çoğu ana ortaklardan oluşuyor ve 2025 denetçi görüşü ile ilişkili taraf işlemlerinin tutarı okunan belgelerde görülemedi. 2025 faaliyet raporuna göre E. Tünay Kavasoğlu %39,28, H. Arzu Çavuş %20,60 ve Ebru Kavasoğlu Uslu %20,60 paya sahiptir, dört kişilik yönetim kurulunun üç üyesi bu ortaklardır ve imtiyazlı pay yoktur. Genel kurul 84,3 milyon TL'lik 2025 net kârından 74,7 milyon TL brüt kâr payı dağıtmaya karar verdi, bunun 6,7 milyon TL'si kurucu intifa senetlerine ayrıldı, yönetim kurulu ve üst yöneticilere ise 2025'te 17,9 milyon TL ödendi. 2024 denetim sonucu olumludur ve 2025 faaliyet raporu şirket ile yönetim kurulu üyeleri hakkında önemli bir idari yaptırım ya da ceza bulunmadığını bildirir.",
+   "en": "Unclear: The control structure is clear and it was resolved to pay out most of the 2025 profit, but most of the board consists of the main shareholders, and the 2025 auditor's opinion and the amount of related-party transactions could not be seen in the documents read. According to the 2025 annual report E. Tünay Kavasoğlu holds 39.28%, H. Arzu Çavuş 20.60% and Ebru Kavasoğlu Uslu 20.60%, three of the four board members are these shareholders, and there are no privileged shares. The general assembly resolved to pay a gross dividend of 74.7 million TL out of 2025 net profit of 84.3 million TL, of which 6.7 million TL was set aside for the founders' usufruct certificates, while board members and senior executives were paid 17.9 million TL in 2025. The 2024 audit result is unqualified, and the 2025 annual report states that there is no significant administrative sanction or penalty against the company or its board members."
+  },
+  "sources": [
+   {
+    "t": "Kuştur Kuşadası Turizm: 2025 faaliyet raporu (Şubat 2026)",
+    "te": "Kuştur Kuşadası Turizm: 2025 annual report (February 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328d9c81f589019c8a34b13c1c20",
+    "primary": true
+   },
+   {
+    "t": "Kuştur Kuşadası Turizm: 2025 olağan genel kurul kararlarının tescili bildirimi, KAP (26 Mart 2026)",
+    "te": "Kuştur Kuşadası Turizm: notice on registration of the 2025 ordinary general assembly resolutions, KAP (26 March 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1576221",
+    "primary": true
+   },
+   {
+    "t": "Kuştur Kuşadası Turizm: 2024 faaliyet raporu bildirimi ve denetim sonucu, KAP (21 Şubat 2025)",
+    "te": "Kuştur Kuşadası Turizm: 2024 annual report notice with audit result, KAP (21 February 2025)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1394877",
+    "primary": true
+   },
+   {
+    "t": "Borsacoo: Kuştur'un son KAP bildirimleri listesi, haber ve söylentilere ilişkin açıklamanın özeti (18 Haziran 2026)",
+    "te": "Borsacoo: list of Kuştur's latest KAP notices, summary of the statement on news and rumours (18 June 2026)",
+    "u": "https://borsacoo.com/bildirim/59702",
+    "primary": false
+   },
+   {
+    "t": "CNBC-e: Kuştur KAP bildirimleri listesi, basında çıkan haber ve söylentilere ilişkin açıklama (18 Haziran 2026)",
+    "te": "CNBC-e: list of Kuştur's KAP notices, statement on news and rumours in the press (18 June 2026)",
+    "u": "https://www.cnbce.com/borsa/hisseler/kstur-kustur-kusadasi-turizm-endustri-as",
+    "primary": false
+   }
+  ]
+ },
+ "MAALT": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Şirketin iki otelinden Marmaris'teki Mares 2035'e kadar kirada, Antalya'daki Talya ise 13 yıl kapalı kaldıktan sonra yeni açıldı; yeni otelin kazanç gücü henüz görülmedi. Talya 13 Mayıs 2013'te kapandı, tavanı 100 milyon ABD doları + KDV'ye çıkarılan yatırımla yeniden yapıldı ve 1 Temmuz 2026'da faaliyete geçti. 2026'nın ilk dokuz ayında hasılat 48,3 milyon TL'de kaldı ve dönem 27,2 milyon TL zararla kapandı; 30 Eylül 2026'da toplam varlık 8,3 milyar TL, yıllık %40,25-44,50 faizli banka kredisi 958,2 milyon TL'dir. Talya'nın imar planına karşı açılan dava Danıştay'da temyiz aşamasında, karar henüz verilmedi ve otelcilik döngüsel bir iştir.",
+   "en": "Unclear: Of the company's two hotels, Mares in Marmaris is leased out until 2035 and Talya in Antalya has just reopened after 13 years of closure; the new hotel's earning power has not been seen yet. Talya closed on 13 May 2013, was rebuilt with an investment whose ceiling was raised to USD 100 million plus VAT, and started operating on 1 July 2026. In the first nine months of 2026 revenue was only 48.3 million TL and the period ended with a net loss of 27.2 million TL; at 30 September 2026 total assets were 8.3 billion TL and bank loans, at annual rates of 40.25-44.50%, were 958.2 million TL. The lawsuit against Talya's zoning plan is at the appeal stage before the Council of State (Danıştay) with no ruling yet, and hotels are a cyclical business."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Kontrol açık (ana ortak Koç Holding %60,08) ve 2025 bağımsız denetim görüşü olumlu, ama büyük işlemler hâkim ortak ve ilişkili taraflarla yapıldı; koşulları küçük ortak açısından tartılamadı. Koç Holding'e tahsisli sermaye artırımıyla 1.672.957 TL nominal değerli pay satıldı (22 Aralık 2025) ve Koç Holding, Family Danışmanlık ile Koç Ailesi üyeleri dışındaki ortakların payı %19,14'tür. Talya Oteli'ni ilişkili taraf Divan Turizm İşletmeleri işletiyor, 2026'nın ilk dokuz ayında ilişkili taraf Ark İnşaat'tan alım yapıldı ve nakit kâr dağıtımı öngörülmüyor. Artırım fiyatının dayanağı, ilişkili taraf sözleşmelerinin koşulları ve SPK kayıtları bu okumada incelenemedi.",
+   "en": "Unclear: Control is clear (main shareholder Koç Holding, 60.08%) and the 2025 independent audit opinion is unqualified, but the large transactions were made with the controlling shareholder and related parties; their terms could not be weighed from the minority shareholder's side. Shares with a nominal value of 1,672,957 TL were sold to Koç Holding through a capital increase allocated to it (22 December 2025), and shareholders other than Koç Holding, Family Danışmanlık and Koç family members hold 19.14%. The related party Divan Turizm İşletmeleri operates the Talya hotel, purchases were made from the related party Ark İnşaat in the first nine months of 2026, and no cash dividend is foreseen. The pricing basis of the capital increase, the terms of the related-party contracts and the SPK records could not be examined in this reading."
+  },
+  "sources": [
+   {
+    "t": "Marmaris Altınyunus: 1 Ocak-30 Eylül 2026 ara dönem faaliyet raporu (Ekim 2026)",
+    "te": "Marmaris Altınyunus: interim activity report for 1 January-30 September 2026 (October 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a18e1b8dd57d37",
+    "primary": true
+   },
+   {
+    "t": "Marmaris Altınyunus: 1 Ocak-30 Eylül 2026 ara dönem özet finansal tablolar ve dipnotları (30 Ekim 2026)",
+    "te": "Marmaris Altınyunus: condensed interim financial statements and notes for 1 January-30 September 2026 (30 October 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a18e43ca757fa0",
+    "primary": true
+   },
+   {
+    "t": "KAP: Marmaris Altınyunus 2025 yılı faaliyet raporu bildirimi, bağımsız denetçi raporu (16 Şubat 2026)",
+    "te": "KAP: Marmaris Altınyunus 2025 annual report disclosure with the independent auditor's report (16 February 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1557143",
+    "primary": true
+   }
+  ]
+ },
+ "ZOREN": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Elektrik talebi kalıcı, ama şirketin borç yükü ağır, zararı sürüyor ve varlık devrederek küçülüyor. Şirket 531,35 MW kurulu güçle (305 MW'ı jeotermal) elektrik üretiyor, OEDAŞ ile beş ilde elektrik dağıtıyor ve Gökçedağ rüzgâr santralini Aralık 2025'te devretti. 2026'nın ilk dokuz ayında hasılat 31,0 milyar TL'den 21,4 milyar TL'ye indi, net zarar 8,0 milyar TL oldu ve eylül sonunda net borç 60,5 milyar TL idi. Haziran 2026 sonunda kısa vadeli yükümlülükler dönen varlıkları 3,4 milyar TL aşıyordu ve ilk yarı faaliyet raporuna göre Fitch ile Moody's not görünümünü negatife çevirmişti.",
+   "en": "Unclear: Demand for electricity is lasting, but the company carries heavy debt, keeps making losses and is shrinking as it disposes of assets. It generates electricity with 531.35 MW of installed capacity (305 MW geothermal), distributes electricity in five provinces through OEDAŞ, and transferred the Gökçedağ wind farm to a new owner in December 2025. In the first nine months of 2026 revenue fell from 31.0 billion TL to 21.4 billion TL, the net loss was 8.0 billion TL, and net debt stood at 60.5 billion TL at the end of September. At the end of June 2026 current liabilities exceeded current assets by 3.4 billion TL, and according to the first-half activity report Fitch and Moody's had changed their rating outlooks to negative."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: Şirket ağır borçluyken ana ortağı Zorlu Holding'i ve ilişkili şirketleri büyük ölçüde finanse ediyor. 30 Haziran 2026'da ilişkili taraflardan finansman niteliğindeki alacaklar 24,3 milyar TL idi (özkaynağın yaklaşık %38'i) ve bunun 19,4 milyar TL'si Zorlu Holding'dendi. Bu alacakların dolar faizi %9, şirketin kendi Eurobond'unun kuponu ise %11. Nihai kontrol Zorlu Holding'de (doğrudan pay %32,31, halka açık kısım %37,40), oy hakkında imtiyaz yok, 2024 ve 2025 için temettü dağıtılmadı.",
+   "en": "Fails: While heavily indebted itself, the company provides large-scale financing to its parent Zorlu Holding and to related companies. At 30 June 2026 financing receivables from related parties were 24.3 billion TL (about 38% of equity), of which 19.4 billion TL was due from Zorlu Holding. These receivables carry 9% interest in US dollars, while the company's own Eurobond pays an 11% coupon. Ultimate control lies with Zorlu Holding (32.31% direct stake, 37.40% publicly held), there is no voting privilege, and no dividend was paid for 2024 or 2025."
+  },
+  "sources": [
+   {
+    "t": "Zorlu Enerji: 30 Haziran 2026 ara dönem özet konsolide finansal tabloları ve dipnotları, KAP eki (13 Ağustos 2026)",
+    "te": "Zorlu Enerji: condensed consolidated interim financial statements and notes at 30 June 2026, KAP attachment (13 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019ffcc77c4d66b3",
+    "primary": true
+   },
+   {
+    "t": "Zorlu Enerji: 1 Ocak - 30 Haziran 2026 ara dönem faaliyet raporu, KAP eki (13 Ağustos 2026)",
+    "te": "Zorlu Enerji: interim activity report for 1 January - 30 June 2026, KAP attachment (13 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019ffcca24056724",
+    "primary": true
+   },
+   {
+    "t": "KAP: Zorlu Enerji kurumsal yönetim bilgi formu (2025 dönemi)",
+    "te": "KAP: Zorlu Enerji corporate governance information form (2025 period)",
+    "u": "https://kap.org.tr/tr/cgif/1133-zorlu-enerji-elektrik-uretim-a-s",
+    "primary": true
+   },
+   {
+    "t": "KAP: Zorlu Enerji 2025 yılı olağan genel kurul sonuçları (22 Mayıs 2026)",
+    "te": "KAP: Zorlu Enerji results of the ordinary general assembly for 2025 (22 May 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1610580",
+    "primary": true
+   },
+   {
+    "t": "KAP: Zorlu Enerji finansal duran varlık satışı bildirimi, Gökçedağ Rüzgar (29 Aralık 2025)",
+    "te": "KAP: Zorlu Enerji disclosure on the disposal of a financial fixed asset, Gökçedağ Rüzgar (29 December 2025)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1530742",
+    "primary": true
+   },
+   {
+    "t": "Borsa Gündem: Zorlu Enerji'nin dokuz aylık zararı 8 milyar TL'yi aştı (5 Kasım 2026)",
+    "te": "Borsa Gündem: Zorlu Enerji's nine-month loss exceeded 8 billion TL (5 November 2026)",
+    "u": "https://www.borsagundem.com.tr/zorlu-enerjinin-dokuz-aylik-zarari-8-milyar-tlyi-asti",
+    "primary": false
+   }
+  ]
+ },
+ "BESLR": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Talep kalıcı ve şirket iki ana pazarında lider, ama net kâr marjı ince ve iş grup şirketlerine sıkı bağlı. Şirket dondurulmuş ve konserve gıda ile yağ ve margarin üretir; 2026'nın ilk dokuz ayına ait faaliyet raporuna göre SuperFresh markası dondurulmuş gıdada %33, şirket margarinde %68,1 ciro payıyla pazar lideridir. 2026'nın ilk dokuz ayında faaliyet kâr marjı %9,16 oldu, ama ilk altı ayda 19,60 milyar TL satıştan 2,04 milyar TL finansman giderinden sonra 396 milyon TL net kâr kaldı. İlk altı ayda satışlar enflasyona göre düzeltilmiş hesaplarda %7,6 büyüdü, satışların %39'u ilişkili taraflara yapıldı ve 30 Haziran 2026'da finansal borç 10,48 milyar TL'ydi.",
+   "en": "Unclear: Demand is durable and the company leads its two main markets, but the net profit margin is thin and the business is closely tied to group companies. The company makes frozen and canned food, edible oils and margarine; according to its activity report for the first nine months of 2026, the SuperFresh brand leads frozen food with a 33% revenue share and the company leads margarine with 68.1%. The operating margin was 9.16% in the first nine months of 2026, but in the first half only 396 million TL of net profit was left from 19.60 billion TL of sales after 2.04 billion TL of finance costs. In the first half sales grew 7.6% in inflation-adjusted accounts, 39% of sales went to related parties, and financial debt was 10.48 billion TL at 30 June 2026."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: Kontrol yapısı belli, ama şirket kaynağının önemli bir bölümünü hâkim ortağı Yıldız Holding'e ve bir ilişkili şirkete borç olarak kullandırıyor. 30 Haziran 2026'da ilişkili taraflardan finansman niteliğinde ve vadesiz 10,77 milyar TL alacağı vardı (Yıldız Holding'den 6,77 milyar TL, Maia International B.V.'den 4,00 milyar TL); bu tutar 2025 sonunda 30 Haziran 2026 parasıyla 13,54 milyar TL'ydi. Yıldız Holding'e olan 3,44 milyar TL borç düşüldüğünde net alacak 7,33 milyar TL, yani özkaynakların %35'idir; şirketin aynı tarihte 10,48 milyar TL finansal borcu vardı ve alacaklara faiz işlese de küçük ortak hâkim ortağın kredi riskini taşıyor. Yıldız Holding'in payı %60,53, Murat Ülker'in payı %9,98'dir, altı üyeli yönetim kurulunun ikisi bağımsızdır ve 2025 denetim görüşü ile 2026 altı aylık sınırlı denetim sonucu olumludur.",
+   "en": "Fails: The control structure is clear, but the company lends a significant part of its resources to its controlling shareholder Yıldız Holding and to a related company. At 30 June 2026 it had 10.77 billion TL of receivables from related parties that are financing in nature and have no fixed maturity (6.77 billion TL from Yıldız Holding, 4.00 billion TL from Maia International B.V.); at the end of 2025 the figure was 13.54 billion TL in 30 June 2026 money. After deducting the 3.44 billion TL owed to Yıldız Holding, the net receivable is 7.33 billion TL, or 35% of equity; on the same date the company had 10.48 billion TL of financial debt, and although the receivables bear interest, minority shareholders carry the credit risk of the controlling shareholder. Yıldız Holding owns 60.53% and Murat Ülker 9.98%, two of the six board members are independent, and both the 2025 audit opinion and the 2026 half-year limited review conclusion are unqualified."
+  },
+  "sources": [
+   {
+    "t": "Besler: 1 Ocak-30 Haziran 2026 ara dönem özet konsolide finansal tablolar ve sınırlı denetim raporu (19 Ağustos 2026)",
+    "te": "Besler: condensed consolidated interim financial statements for 1 January-30 June 2026 and limited review report (19 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a01adaaa766ab7",
+    "primary": true
+   },
+   {
+    "t": "Besler: 1 Ocak-30 Eylül 2026 ara dönem faaliyet raporu (dönem sonu 30 Eylül 2026)",
+    "te": "Besler: interim activity report for 1 January-30 September 2026 (period end 30 September 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a1c12516957dcd",
+    "primary": true
+   },
+   {
+    "t": "KAP: Besler, Finansal Rapor (Konsolide) 2026 altı aylık bildirimi, sınırlı denetim sonucu (19 Ağustos 2026)",
+    "te": "KAP: Besler, consolidated financial report for the first half of 2026, limited review conclusion (19 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1653134",
+    "primary": true
+   },
+   {
+    "t": "KAP: Besler, Faaliyet Raporu (Konsolide) 2026 altı aylık bildirimi, denetçi ve 2025 denetim görüşü bilgisi (19 Ağustos 2026)",
+    "te": "KAP: Besler, consolidated activity report for the first half of 2026, auditor and 2025 audit opinion information (19 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1653132",
+    "primary": true
+   },
+   {
+    "t": "Besler: 1 Ocak-30 Haziran 2026 ara dönem faaliyet raporu (19 Ağustos 2026)",
+    "te": "Besler: interim activity report for 1 January-30 June 2026 (19 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddd01a01aad45cc6cbd",
+    "primary": true
+   }
+  ]
+ },
+ "BIOEN": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "no",
+   "tr": "Geçemedi: gelirin dayandığı tarifenin süresi doluyor, şirket bu tarifeyle bile zarar ediyor ve borcu ağır. Biotrend 9 ilde, yatırımı sürenlerle birlikte 17 tesiste atık işliyor ve çöp gazı, biyogaz ve biyokütleden elektrik üretiyor; 2026'nın ilk dokuz ayında ürettiği elektriğin %96,98'ini eski YEKDEM (yenilenebilir enerji destek) tarifesiyle sattı ve bu tarifenin ağırlıklı ortalama kalan süresi 3,43 yıl. Aynı dönemde hasılat 2,33 milyar TL'ye geriledi (bir yıl önce 2,77 milyar TL), 188,6 milyon TL brüt zarar ve ana ortaklık payına 171,5 milyon TL net zarar oluştu. 2025 net zararı 1,38 milyar TL idi, o yılın sonunda finansal borçlanmalar 5,21 milyar TL, özkaynak 2,79 milyar TL idi ve kısa vadeli yükümlülükler dönen varlıkları 1,75 milyar TL aşıyordu.",
+   "en": "Fails: the tariff that revenue rests on is running out, the company loses money even with that tariff, and its debt is heavy. Biotrend processes waste and generates electricity from landfill gas, biogas and biomass at 17 facilities in 9 provinces, including those still under investment; in the first nine months of 2026 it sold 96.98% of the electricity it generated under the old YEKDEM (renewable energy support) tariff, whose weighted average remaining term is 3.43 years. In the same period revenue fell to 2.33 billion TL (2.77 billion TL a year earlier), with a gross loss of 188.6 million TL and a net loss attributable to the parent of 171.5 million TL. The 2025 net loss was 1.38 billion TL, and at the end of that year financial borrowings were 5.21 billion TL, equity was 2.79 billion TL and current liabilities exceeded current assets by 1.75 billion TL."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: 2025 yıllık finansal tabloları şartlı (sınırlı olumlu) denetim görüşü aldı. KPMG, 11 Mart 2026 tarihli raporunda maddi ve maddi olmayan duran varlıklarda değer düşüklüğü göstergeleri bulunduğunu, yönetimin ise geri kazanılabilir tutarı tahmin etmediğini yazdı; 2026 için seçilen yeni denetçi Eren Bağımsız Denetim'in ilk yarı sınırlı denetimi olumlu sonuçlandı. En büyük ortak Doğanlar Yatırım Holding, 29 Haziran 2026'da sermayenin %14,9'una denk gelen 74,5 milyon TL nominal değerli payı toptan satışla kurumsal ve nitelikli yatırımcılara devretti ve payı %60,41'den %45,51'e indi. İmtiyazlı pay yok, dokuz üyeli yönetim kurulunun üçü bağımsız ve şirket 16 Nisan 2026'da Kantur-Akdaş İnşaat (ITC) ile bağlayıcı olmayan birleşme görüşmelerine başlama kararı aldı.",
+   "en": "Fails: the 2025 annual financial statements received a qualified audit opinion. In its report dated 11 March 2026, KPMG wrote that there were indications of impairment in tangible and intangible fixed assets and that management had not estimated their recoverable amount; the limited review of the first half of 2026 by Eren Bağımsız Denetim, the new auditor chosen for 2026, ended with a positive conclusion. On 29 June 2026 the largest shareholder, Doğanlar Yatırım Holding, transferred shares with a nominal value of 74.5 million TL, equal to 14.9% of the capital, to institutional and qualified investors through a wholesale trade, and its stake fell from 60.41% to 45.51%. There are no privileged shares, three of the nine board members are independent, and on 16 April 2026 the company decided to start non-binding merger talks with Kantur-Akdaş İnşaat (ITC)."
+  },
+  "sources": [
+   {
+    "t": "Biotrend: 1 Ocak - 30 Eylül 2026 dönemi faaliyet raporu, KAP eki (30 Eylül 2026 dönemi)",
+    "te": "Biotrend: activity report for 1 January - 30 September 2026, KAP attachment (period ending 30 September 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a1c06ce9f43fac",
+    "primary": true
+   },
+   {
+    "t": "KAP: Biotrend 2025 yılı konsolide finansal raporu, denetim sonucu şartlı (11 Mart 2026)",
+    "te": "KAP: Biotrend consolidated financial report for 2025, qualified audit result (11 March 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1570921",
+    "primary": true
+   },
+   {
+    "t": "Biotrend: 31 Aralık 2025 konsolide finansal tabloları ve bağımsız denetçi raporu, KPMG (11 Mart 2026)",
+    "te": "Biotrend: consolidated financial statements at 31 December 2025 and independent auditor's report, KPMG (11 March 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328d9cc9d32c019cdd940d422bdf",
+    "primary": true
+   },
+   {
+    "t": "Biotrend: 1 Ocak - 30 Haziran 2026 dönemi faaliyet raporu, KAP eki (18 Ağustos 2026)",
+    "te": "Biotrend: activity report for 1 January - 30 June 2026, KAP attachment (18 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc4001a015535d120d73",
+    "primary": true
+   },
+   {
+    "t": "KAP: Biotrend 2026 ilk yarı faaliyet raporu bildirimi, sınırlı denetim sonucu olumlu (18 Ağustos 2026)",
+    "te": "KAP: Biotrend first-half 2026 activity report disclosure, positive limited review result (18 August 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1652241",
+    "primary": true
+   }
+  ]
+ },
+ "SUNTK": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: giyim talebi kalıcı, ama Sun Tekstil başkalarının markaları için üreten bir tedarikçi, az sayıda büyük müşteriye bağlı ve rakibin kopyalayamayacağı bir üstünlük gösterilemedi. Şirket küresel hazır giyim perakendecileri için kadın giyim koleksiyonu tasarlayıp üretiyor, hasılatın yaklaşık %91'i yurt dışından geliyor, en büyük müşterisi İspanya merkezli bir perakende grubu ve ilk 10 müşteri satışların %78'ini oluşturuyor. 2026'nın ilk dokuz ayında hasılat 12,47 milyar TL'den 10,80 milyar TL'ye, net dönem kârı 631,8 milyon TL'den 347,0 milyon TL'ye indi. Borç yükü makul: 30 Eylül 2026'da 2,40 milyar TL borçlanmaya karşılık 0,91 milyar TL nakit ve 2,37 milyar TL kısa vadeli finansal yatırım var.",
+   "en": "Unclear: demand for clothing is lasting, but Sun Tekstil is a supplier producing for other companies' brands, depends on a small number of large customers, and no advantage that rivals could not copy was shown. The company designs and makes women's wear collections for global apparel retailers, about 91% of revenue comes from abroad, its largest customer is a Spain-based retail group and the top 10 customers account for 78% of sales. In the first nine months of 2026 revenue fell from 12.47 billion TL to 10.80 billion TL and net profit from 631.8 million TL to 347.0 million TL. The debt load is reasonable: on 30 September 2026 there were 2.40 billion TL of borrowings against 0.91 billion TL of cash and 2.37 billion TL of short-term financial investments."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: kontrol yapısı belli ve görülen denetim sonucu olumlu, ama şirket ortaklarının pay sahibi olduğu bir şirkete satış yapıyor ve bir ilişkili tarafa borç vermiş, bu işlemlerin küçük ortağın lehine olup olmadığı doğrulanamadı. Elvan Ünlütürk %29,90, Şefika Günseli Ünlütürk %26,16 paya sahip, halka açık kısım %23,87 ve sermayenin %11,06'sı olan A grubu payların her biri 5 oy taşıyor. 2025 kârından net dağıtılabilir kârın %30'u olan 245,1 milyon TL kâr payı dağıtıldı, 2026 altı aylık sınırlı denetimin sonucu olumlu ve şirket dokuz aylık raporunda idari ya da adli yaptırım bulunmadığını bildiriyor. Buna karşılık ortakların pay sahibi olduğu JK Mağazacılık'a 2026'nın ilk dokuz ayında 527,7 milyon TL satış yapıldı, 30 Eylül 2026'da bu şirketten 242,0 milyon TL, ilişkili taraf TDU'ya verilen borçtan da 85,4 milyon TL alacak vardı.",
+   "en": "Unclear: the control structure is clear and the audit result seen is clean, but the company makes sales to a company in which its shareholders hold shares and has lent to a related party, and it could not be verified that these dealings favour minority shareholders. Elvan Ünlütürk holds 29.90% and Şefika Günseli Ünlütürk 26.16%, the publicly held part is 23.87%, and each class A share, 11.06% of the capital in total, carries 5 votes. A dividend of 245.1 million TL, 30% of net distributable profit, was paid out of 2025 profit, the limited review of the 2026 half-year accounts was clean, and the company reports no administrative or judicial sanctions in its nine-month report. On the other hand, sales of 527.7 million TL were made in the first nine months of 2026 to JK Mağazacılık, in which shareholders hold shares, and on 30 September 2026 there were receivables of 242.0 million TL from that company and 85.4 million TL on a loan given to the related party TDU."
+  },
+  "sources": [
+   {
+    "t": "Sun Tekstil: 1 Ocak-30 Eylül 2026 dönemi faaliyet raporu, KAP (9 Kasım 2026)",
+    "te": "Sun Tekstil: activity report for 1 January-30 September 2026, KAP (9 November 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1bf21b2230f8f",
+    "primary": true
+   },
+   {
+    "t": "Sun Tekstil: 30 Eylül 2026 ara dönem özet konsolide finansal tablolar ve dipnotları, KAP (9 Kasım 2026)",
+    "te": "Sun Tekstil: condensed consolidated interim financial statements and notes as of 30 September 2026, KAP (9 November 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1bfe4bcb929a6",
+    "primary": true
+   },
+   {
+    "t": "KAP: Sun Tekstil 2026 altı aylık konsolide finansal rapor bildirimi, sınırlı denetim sonucu (17 Ağustos 2026)",
+    "te": "KAP: Sun Tekstil consolidated financial report filing for the 2026 half year, limited review result (17 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1651397",
+    "primary": true
+   },
+   {
+    "t": "Sun Tekstil: 2025 TSRS uyumlu sürdürülebilirlik raporu, KAP (12 Ağustos 2026)",
+    "te": "Sun Tekstil: 2025 TSRS-compliant sustainability report, KAP (12 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019ff5addbff3740",
+    "primary": true
+   },
+   {
+    "t": "Saha Kurumsal Yönetim ve Kredi Derecelendirme: Sun Tekstil kurumsal yönetim derecelendirme raporu, KAP (19 Ağustos 2026)",
+    "te": "Saha Corporate Governance and Credit Rating: Sun Tekstil corporate governance rating report, KAP (19 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddd01a0194be16d2b5e",
+    "primary": true
+   },
+   {
+    "t": "KAP: Sun Tekstil şirket genel bilgileri, pay grupları ve fiili dolaşım (25 Aralık 2026)",
+    "te": "KAP: Sun Tekstil company general information, share classes and free float (25 December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/5587-sun-tekstil-sanayi-ve-ticaret-a-s",
+    "primary": true
+   }
+  ]
+ },
+ "NTGAZ": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Naturelgaz boru hattının ulaşmadığı yerlere sıkıştırılmış ve sıvılaştırılmış doğal gaz (CNG ve LNG) taşıyor ve bu talebin 10-20 yıl sonra ne kadar kalacağı okunan belgelerle gösterilemedi. İş büyüyor ve borç düşük: 2026'nın ilk dokuz ayında satış hacmi 258,9 milyon Sm3 oldu (bir yıl önce 248,7 milyon), 2025 sonunda banka kredileri 287 milyon TL, nakit 335 milyon TL, özkaynak 5,0 milyar TL idi. Ancak ürün bir emtia, hacmin yaklaşık %60'ı şehir gazı taşımasından geliyor ve dokuz aylık faaliyet raporu boru hattı bu ilçelere ulaştığında ne olacağını anlatmıyor. Şirket kendini CNG'de en güçlü altyapıya sahip firma olarak tanımlıyor, fakat okunan belgelerde pazar payı ya da kalıcı bir üstünlük kanıtı yok.",
+   "en": "Unclear: Naturelgaz carries compressed and liquefied natural gas (CNG and LNG) to places the pipeline does not reach, and the documents read did not show how much of this demand will remain in 10-20 years. The business is growing and debt is low: sales volume was 258.9 million Sm3 in the first nine months of 2026 (248.7 million a year earlier), and at the end of 2025 bank loans were 287 million TL, cash 335 million TL and equity 5.0 billion TL. But the product is a commodity, about 60% of volume comes from carrying city gas, and the nine-month activity report does not explain what happens when the pipeline reaches those districts. The company describes itself as the firm with the strongest CNG infrastructure, but the documents read contain no market share figure or evidence of a lasting advantage."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: SPK, yönetim kurulu başkanı Mehmet Kutman'a Mayıs 2026'da 26,6 milyon TL idari para cezası verdi; yöneticiye verilen SPK yaptırımı kırmızı bayraktır ve bayraklı şirket ikinci soruyu geçemez. Haberlere göre ceza, ana ortak Global Yatırım Holding'in paylarının pay satış bilgi formu hazırlanmadan borsada satılmasıyla ilgili; Naturelgaz paylarıyla ilgili değil. Payların %60'ı Global Yatırım Holding'de, %40'ı halka açık ve imtiyazlı pay yok; PKF Aday 2024 ve 2025 finansal tablolarına olumlu görüş verdi. 2025 sonunda ilişkili taraflardan ticari olmayan alacaklar 69 milyon TL ile özkaynağın yaklaşık %1,4'ü kadardı ve 26 Mart 2026 genel kurulu 2025 kârından 600 milyon TL brüt temettüyü onayladı.",
+   "en": "Fails: in May 2026 the SPK fined the chairman, Mehmet Kutman, 26.6 million TL; an SPK sanction on a director is a red flag, and a flagged company cannot pass the second question. According to news reports the fine concerns shares of the main shareholder, Global Yatırım Holding, being sold on the exchange without a share sale information form; it does not concern Naturelgaz shares. Global Yatırım Holding holds 60% of the shares, 40% is free float and there are no privileged shares; PKF Aday gave unqualified opinions on the 2024 and 2025 financial statements. At the end of 2025 non-trade receivables from related parties were 69 million TL, about 1.4% of equity, and the general assembly of 26 March 2026 approved a gross dividend of 600 million TL from 2025 profit."
+  },
+  "sources": [
+   {
+    "t": "Naturelgaz: 1 Ocak - 30 Eylül 2026 ara dönem faaliyet raporu (Kasım 2026)",
+    "te": "Naturelgaz: interim activity report for 1 January - 30 September 2026 (November 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328ca17e4f5e01a1a1a69c4717c1",
+    "primary": true
+   },
+   {
+    "t": "Naturelgaz: 2025 konsolide finansal tablolar ve bağımsız denetçi raporu (25 Şubat 2026)",
+    "te": "Naturelgaz: 2025 consolidated financial statements and independent auditor's report (25 February 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328d9c81f589019c95e075d657a0",
+    "primary": true
+   },
+   {
+    "t": "Naturelgaz: 2024 finansal tablolar ve bağımsız denetçi raporu (28 Şubat 2025)",
+    "te": "Naturelgaz: 2024 financial statements and independent auditor's report (28 February 2025)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328c950ba8c601954d54f68d3fc5",
+    "primary": true
+   },
+   {
+    "t": "Paratic: SPK'dan Mehmet Kutman'a bilgi vermeden pay satışı cezası (8 Mayıs 2026)",
+    "te": "Paratic: SPK fines Mehmet Kutman over share sale without disclosure (8 May 2026)",
+    "u": "https://paratic.com/spkdan-mehmet-kutmana-bilgi-vermeden-pay-satisi-cezasi/",
+    "primary": false
+   },
+   {
+    "t": "Halk TV: Ünlü iş insanına 'gizli hisse sattın' cezası (Mayıs 2026)",
+    "te": "Halk TV: businessman fined over undisclosed share sale (May 2026)",
+    "u": "https://halktv.com.tr/ekonomi/unlu-is-insanina-gizli-hisse-sattin-cezasi-1028015h",
+    "primary": false
+   }
+  ]
+ },
+ "MAGEN": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Elektrik talebi kalıcı, ancak şirketin gösterilebilir bir üstünlüğü yok, sabit fiyatlı alım garantisi süreli ve borç yükü ağır. Şirket 91 santralde 154,03 MW kurulu güçle güneş ve jeotermal elektriği üretiyor; güneş santralleri 2015-2020 arasında üretime başladı ve kWh başına 13,3 ABD sentlik devlet alım garantisi 10 yıl sürüyor. 2026'nın ilk dokuz ayında hasılat 1,43 milyar TL, esas faaliyet kârı 131 milyon TL, finansman gideri 2,21 milyar TL oldu ve dönem kârını 2,18 milyar TL'lik net parasal pozisyon kazancı ile 1,81 milyar TL'lik yatırım faaliyetleri geliri sağladı. Finansal borç 2025 sonundaki 5,5 milyar TL'den 30 Eylül 2026'da 10,3 milyar TL'ye çıktı, şirket Eylül 2026'da 105,5 milyon dolara bir jeotermal santral şirketi satın aldı ve 2025 yılını 1,62 milyar TL zararla kapatmıştı.",
+   "en": "Unclear: Electricity demand is durable, but the company has no demonstrable advantage, its fixed-price purchase guarantee is time-limited and its debt load is heavy. The company generates solar and geothermal electricity at 91 plants with 154.03 MW of installed capacity; the solar plants began generating between 2015 and 2020, and the state purchase guarantee of 13.3 US cents per kWh lasts 10 years. In the first nine months of 2026 revenue was 1.43 billion TL, operating profit 131 million TL and finance costs 2.21 billion TL, and the period's profit was provided by a net monetary position gain of 2.18 billion TL and investment income of 1.81 billion TL. Financial debt rose from 5.5 billion TL at the end of 2025 to 10.3 billion TL on 30 September 2026, the company acquired a geothermal plant company for 105.5 million US dollars in September 2026, and it had closed 2025 with a loss of 1.62 billion TL."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: SPK hâkim ortağa ve grubun holding şirketine ceza verdi ve şirket, hâkim ortağın pay alımlarında da kullanılan kredilerin borçlusu ve rehin vereni durumunda. SPK 17 Haziran 2026 tarihli bülteninde yönetim kurulu başkanı Yusuf Şenel'e ve Naturel Holding'e, onaylı pay satış bilgi formu olmadan Margün Enerji paylarını borsada satışa konu ettikleri için ayrı ayrı 6,17 milyon TL idari para cezası verdi. Şirketin 21 Aralık 2026 tarihli KAP açıklamasına göre şirket, kendi pay geri alımında ve Yusuf Şenel'in pay fiyatını desteklemek için yaptığı alımlarda kullanılan aracı kurum kredilerinden borçlu, müşterek borçlu ve rehin veren olarak sorumlu, aracı kurum 1 Aralık 2026'dan itibaren rehinli payları şirketin talimatı olmadan sattı ve şirket sonucun mali etkisini öngöremediğini bildirdi. Şirket 2026'nın ilk dokuz ayında 2,32 milyar TL'lik pay geri aldı ve 2025 için temettü dağıtmadı; Haziran 2026 sonunda Esenboğa Elektrik'in payı %72,70 idi ve elindeki A grubu payların her biri 5 oy hakkı taşıyor.",
+   "en": "Fails: The Capital Markets Board (SPK) fined the controlling shareholder and the group's holding company, and the company is the borrower and pledgor of loans that were also used for the controlling shareholder's share purchases. In its bulletin of 17 June 2026 the SPK imposed administrative fines of 6.17 million TL each on board chairman Yusuf Şenel and on Naturel Holding for putting Margün Enerji shares up for sale on the exchange without an approved share sale information form. According to the company's KAP statement of 21 December 2026, the company is liable as borrower, joint debtor and pledgor for brokerage loans used in its own share repurchases and in Yusuf Şenel's purchases made to support the share price, the brokerage sold pledged shares from 1 December 2026 without the company's instruction, and the company said it cannot foresee the financial effect of the outcome. The company repurchased 2.32 billion TL of its own shares in the first nine months of 2026 and paid no dividend for 2025; Esenboğa Elektrik held 72.70% at the end of June 2026, and each of the A group shares it holds carries 5 votes."
+  },
+  "sources": [
+   {
+    "t": "SPK Bülteni 2026/39: idari para cezaları (17 Haziran 2026)",
+    "te": "SPK (Capital Markets Board) Bulletin 2026/39: administrative fines (17 June 2026)",
+    "u": "https://spk.gov.tr/data/6a3300ca8f95db19fcfc205f/2026-39.pdf",
+    "primary": true
+   },
+   {
+    "t": "KAP: Margün Enerji 2026 dokuz aylık konsolide finansal rapor (9 Kasım 2026)",
+    "te": "KAP: Margün Enerji consolidated financial report for the first nine months of 2026 (9 November 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1696036",
+    "primary": true
+   },
+   {
+    "t": "Borsacoo: Margün Enerji özel durum açıklaması, 1714024 sayılı KAP bildiriminin metni (21 Aralık 2026)",
+    "te": "Borsacoo: Margün Enerji material event disclosure, text of KAP notice 1714024 (21 December 2026)",
+    "u": "https://borsacoo.com/bildirim/115373",
+    "primary": false
+   },
+   {
+    "t": "Borsa Gündem: Margün Enerji, rehinli payların satışına itiraz etti (21 Aralık 2026)",
+    "te": "Borsa Gündem: Margün Enerji objected to the sale of pledged shares (21 December 2026)",
+    "u": "https://www.borsagundem.com.tr/margun-enerji-rehinli-paylarin-satisina-itiraz-etti",
+    "primary": false
+   },
+   {
+    "t": "KAP: Margün Enerji, Hez Enerji paylarının satın alınması (8 Eylül 2026)",
+    "te": "KAP: Margün Enerji, acquisition of Hez Enerji shares (8 September 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1660140",
+    "primary": true
+   },
+   {
+    "t": "KAP: Margün Enerji 2025 yılı kâr payı dağıtım kararı (29 Temmuz 2026)",
+    "te": "KAP: Margün Enerji dividend resolution for 2025 (29 July 2026)",
+    "u": "https://kap.org.tr/en/Bildirim/1638447",
+    "primary": true
+   },
+   {
+    "t": "KAP: Margün Enerji kurumsal yönetim bilgi formu, 2025 dönemi (2026)",
+    "te": "KAP: Margün Enerji corporate governance information form, 2025 period (2026)",
+    "u": "https://kap.org.tr/tr/cgif/5426-margun-enerji-uretim-sanayi-ve-ticaret-a-s",
+    "primary": true
+   },
+   {
+    "t": "Margün Enerji: 2026 ikinci çeyrek faaliyet raporu (19 Ağustos 2026)",
+    "te": "Margün Enerji: activity report for the second quarter of 2026 (19 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc4001a01b84b6dc23db",
+    "primary": true
+   },
+   {
+    "t": "Margün Enerji: 2025 faaliyet raporu (Mart 2026)",
+    "te": "Margün Enerji: 2025 annual report (March 2026)",
+    "u": "https://margun-enerji.s3.eu-central-1.amazonaws.com/Margun-Faaliyet-Raporu-Ingilizce-11032026-6.pdf",
+    "primary": true
+   },
+   {
+    "t": "Borsa Gündem: SPK'dan bazı kişi ve şirketlere idari para cezası ve suç duyurusu kararı (17 Haziran 2026)",
+    "te": "Borsa Gündem: SPK decisions on administrative fines and criminal complaints for some persons and companies (17 June 2026)",
+    "u": "https://www.borsagundem.com.tr/spkdan-bazi-kisi-ve-sirketlere-idari-para-cezasi-ve-suc-duyurusu-karari-1",
+    "primary": false
+   }
+  ]
+ },
+ "OFSYM": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: hayvan yemine talep kalıcı, ama iş düşük marjlı ve borçlu, rakibin kopyalayamayacağı bir üstünlük belgelerde görünmüyor. Şirket büyükbaş, küçükbaş ve kanatlı için karma yem üretiyor ve yem hammaddesi ticareti yapıyor; dört fabrikada yılda yaklaşık 1,35 milyon ton kapasitesi var, Samsun'da yeni bir fabrika kuruluyor. 2026'nın ilk yarısında hasılat reel olarak 11,2 milyar TL'den 10,7 milyar TL'ye indi, brüt kâr marjı %12,5 oldu. Haziran 2026 sonunda finansal borç 5,0 milyar TL ile özkaynağa (5,3 milyar TL) yakındı ve ilk yarıda finansman gideri esas faaliyet kârının yarısından fazlasını götürdü.",
+   "en": "Unclear: demand for animal feed is lasting, but the business is low-margin and indebted, and the documents show no advantage a rival could not copy. The company makes compound feed for cattle, small ruminants and poultry and trades feed raw materials; it has capacity of about 1.35 million tonnes a year at four plants and is building a new plant in Samsun. In the first half of 2026 revenue fell in real terms from 11.2 billion TL to 10.7 billion TL and the gross margin was 12.5%. At the end of June 2026 financial debt of 5.0 billion TL was close to equity (5.3 billion TL), and in the first half finance costs took more than half of operating profit."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: özkaynağın yarısından fazlası kadar tutar alacak ve avans olarak ilişkili şirketlerde duruyor, kontrol de oy imtiyazıyla üç ortakta toplanıyor. 30 Haziran 2026'da ilişkili şirketlerden alacaklar ve bu şirketlere verilen avanslar 2,8 milyar TL idi (1,0 milyar TL'si ticari olmayan alacak, 0,9 milyar TL'si avans), ana ortaklığa ait özkaynak ise 5,1 milyar TL. İlişkili şirketlerden mal ve hizmet alımları yılın ilk yarısında 4,4 milyar TL oldu, bir yıl önce 1,1 milyar TL idi. A grubu paylar 5 oy hakkı taşıyor ve bu payların sahibi üç ortak sermayenin %46,2'siyle oyların %68,6'sını tutuyor; 2026 altı aylık tabloların sınırlı denetimi ise olumlu sonuçlandı.",
+   "en": "Fails: an amount equal to more than half of equity sits with related companies as receivables and advances, and control rests with three shareholders through voting privileges. On 30 June 2026 receivables from related companies and advances paid to them totalled 2.8 billion TL (1.0 billion TL of it non-trade receivables and 0.9 billion TL advances), against 5.1 billion TL of equity attributable to the parent. Purchases of goods and services from related companies were 4.4 billion TL in the first half of the year, against 1.1 billion TL a year earlier. Class A shares carry 5 votes each and the three shareholders who own them hold 68.6% of the votes with 46.2% of the capital; the limited review of the 2026 half-year statements was nonetheless unqualified."
+  },
+  "sources": [
+   {
+    "t": "Ofis Yem Gıda: 30 Haziran 2026 ara dönem konsolide finansal tabloları ve dipnotları, KAP (17 Ağustos 2026)",
+    "te": "Ofis Yem Gıda: interim consolidated financial statements and notes as of 30 June 2026, KAP (17 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc4001a01182a6645f89",
+    "primary": true
+   },
+   {
+    "t": "Ofis Yem Gıda: 2026 altı aylık finansal rapor bildirimi ve sınırlı denetim sonucu, KAP (18 Ağustos 2026)",
+    "te": "Ofis Yem Gıda: 2026 half-year financial report filing and limited review conclusion, KAP (18 August 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1651774",
+    "primary": true
+   },
+   {
+    "t": "Ofis Yem Gıda: 2025 TSRS uyumlu sürdürülebilirlik raporu, KAP (18 Ağustos 2026)",
+    "te": "Ofis Yem Gıda: 2025 TSRS-compliant sustainability report, KAP (18 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a0164ff18e16dc",
+    "primary": true
+   },
+   {
+    "t": "Ofis Yem Gıda: 2025 olağan genel kurul bilgilendirme dokümanı, KAP (26 Haziran 2026)",
+    "te": "Ofis Yem Gıda: information document for the 2025 ordinary general meeting, KAP (26 June 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9ec11d42019f046ecf9a7b63",
+    "primary": true
+   }
+  ]
+ },
+ "KARSN": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Elektrikli otobüse talep büyüyor ama iş, borcunu taşıyacak kârı henüz üretmiyor. Karsan kendi markasıyla elektrikli otobüs ve minibüs, Renault için de Megane Sedan üretiyor; 2025 faaliyet raporuna göre Avrupa elektrikli toplu taşıma pazarında %5 payla yedinci sırada, yani ölçekte büyük rakiplerin gerisinde. 2026'nın ilk dokuz ayında hasılat enflasyondan arındırılmış olarak %27,9 artıp 13,3 milyar TL oldu, ama 405 milyon TL faaliyet kârına karşılık 2,5 milyar TL finansman gideri yazıldı ve dönem 579 milyon TL zararla kapandı. 30 Eylül 2026'da finansal borç 7,8 milyar TL, özkaynak 8,4 milyar TL idi.",
+   "en": "Unclear: Demand for electric buses is growing, but the business does not yet earn enough to carry its debt. Karsan makes electric buses and minibuses under its own brand and builds the Megane Sedan for Renault; its 2025 annual report puts it seventh in Europe's electric public transport market with a 5% share, so it trails larger rivals in scale. In the first nine months of 2026 revenue rose 27.9% in inflation-adjusted terms to 13.3 billion TL, but finance costs of 2.5 billion TL against an operating profit of 405 million TL left a net loss of 579 million TL for the period. At 30 September 2026 financial debt was 7.8 billion TL and equity was 8.4 billion TL."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Denetçi görüşü olumlu, ama kontrol eden holdingin sahibi vesayet altında, yönetim 2026'da değişti ve yeni ekibin sicili henüz oluşmadı. Kıraça Holding %58,51 payla ve yönetim kurulu çoğunluğunu aday gösteren A grubu paylarla kontrol ediyor; holdingin sahibi İnan Kıraç'a 2025'te mahkeme kararıyla vasi atandı ve şirketlerdeki hisselerine vesayet şerhi kondu. On yıl genel müdürlük yapan Okan Baş 2026'da ayrıldı, yerine holdingin grup CEO'su Utku Can Ayyarkın geldi ve sekiz kurul üyesinin altısı 2026'da seçildi. PwC 2025 tabloları için olumlu görüş verdi, 2024 kârından temettü dağıtılmadı ve 2025 sonunda geçmiş yıl zararları 8,3 milyar TL idi.",
+   "en": "Unclear: The auditor's opinion is unqualified, but the owner of the controlling holding is under guardianship, management changed in 2026 and the new team has no track record yet. Kıraça Holding controls the company through its 58.51% stake and the Group A shares that nominate the majority of the board; a court appointed guardians for the holding's owner İnan Kıraç in 2025 and a guardianship annotation was placed on his shares in companies. Okan Baş, chief executive for ten years, left in 2026 and was replaced by Utku Can Ayyarkın, group CEO of the holding, and six of the eight board members were elected in 2026. PwC gave an unqualified opinion on the 2025 statements, no dividend was paid from 2024 profit and accumulated losses stood at 8.3 billion TL at the end of 2025."
+  },
+  "sources": [
+   {
+    "t": "Karsan: 2025 entegre faaliyet raporu (23 Şubat 2026)",
+    "te": "Karsan: 2025 integrated annual report (23 February 2026)",
+    "u": "https://cdn.karsan.com/Delivery/Public/File/2025%20Integrated%20Annual%20Report.pdf",
+    "primary": true
+   },
+   {
+    "t": "KAP: Karsan 2026 dokuz aylık konsolide finansal rapor (6 Kasım 2026)",
+    "te": "KAP: Karsan nine-month 2026 consolidated financial report (6 November 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1694156",
+    "primary": true
+   },
+   {
+    "t": "KAP: Karsan 30 Eylül 2026 özet konsolide finansal tablolar ve dipnotları (6 Kasım 2026)",
+    "te": "KAP: Karsan condensed consolidated financial statements and notes at 30 September 2026 (6 November 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1b165f91256d6",
+    "primary": true
+   },
+   {
+    "t": "KAP: Karsan 2025 yıllık konsolide finansal rapor ve bağımsız denetim görüşü (23 Şubat 2026)",
+    "te": "KAP: Karsan 2025 annual consolidated financial report and independent audit opinion (23 February 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1560558",
+    "primary": true
+   },
+   {
+    "t": "KAP: Karsan şirket genel bilgileri, pay grupları ve imtiyazlar (Aralık 2026)",
+    "te": "KAP: Karsan general company information, share groups and privileges (December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/995-karsan-otomotiv-sanayii-ve-ticaret-a-s",
+    "primary": true
+   },
+   {
+    "t": "KAP: Karsan kurumsal yönetim bilgi formu, yönetim kurulu ve kâr dağıtımı (2026)",
+    "te": "KAP: Karsan corporate governance information form, board and profit distribution (2026)",
+    "u": "https://kap.org.tr/tr/cgif/995-karsan-otomotiv-sanayii-ve-ticaret-a-s",
+    "primary": true
+   },
+   {
+    "t": "Karsan: üst yönetim değişikliği duyurusu (2026)",
+    "te": "Karsan: executive leadership transition announcement (2026)",
+    "u": "https://cdn.karsan.com/Delivery/Public/File/karsanannouncesexecutiveleadershiptransition_en-1-_0flkebjv67.pdf",
+    "primary": true
+   },
+   {
+    "t": "Mynet Finans: Karsan şirket genel bilgi formu, yönetim kurulu listesi (10 Temmuz 2026)",
+    "te": "Mynet Finans: Karsan general company information form, board list (10 July 2026)",
+    "u": "https://finans.mynet.com/borsa/haberdetay/6a5101769bc2263791e6a018/",
+    "primary": false
+   },
+   {
+    "t": "Ekonomim: İnan Kıraç'a geçici vasi tayin edildi, banka hesaplarına vesayet tedbir şerhi kondu (3 Mart 2025)",
+    "te": "Ekonomim: temporary guardians appointed for İnan Kıraç, guardianship annotation placed on bank accounts (3 March 2025)",
+    "u": "https://www.ekonomim.com/ekonomi/mahkeme-kararini-verdi-inan-kiraca-gecici-vasi-tayin-edildi-iste-o-isimler-haberi-803472",
+    "primary": false
+   },
+   {
+    "t": "Cumhuriyet: İnan Kıraç'ın evliliğinin iptali kararı istinafta hukuka uygun bulundu (18 Nisan 2026)",
+    "te": "Cumhuriyet: appeal court upholds the annulment of İnan Kıraç's marriage (18 April 2026)",
+    "u": "https://www.cumhuriyet.com.tr/turkiye/mahkeme-son-karari-verdi-inan-kirac-in-evliliginin-iptal-edilmesi-karari-hukuka-uygun-bulundu-2496235",
+    "primary": false
+   }
+  ]
+ },
+ "OYYAT": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: aracılık, portföy yönetimi ve sigorta brokerliği işi büyük olasılıkla sürer, ama rakibin kopyalayamayacağı bir üstünlük ve kalıcı bir kâr düzeyi belgelerle gösterilemedi. Pay piyasasındaki payı 2025'te %1,55 ile 21'inci sıradaydı, 2026'nın ilk dokuz ayında %1,18 ile 23'üncü sıraya indi. Ana ortaklık payı net kâr 2024'te 302 milyon TL, 2025'te 2,27 milyar TL, 2026'nın ilk yarısında 107 milyon TL oldu; ilk yarıda 3,49 milyar TL'lik esas faaliyet kârına karşı 2,16 milyar TL parasal kayıp yazıldı. 30 Haziran 2026'da 21,4 milyar TL'lik varlığın 16,1 milyar TL'si yatırım fonlarındaydı (borçlanma 5,7 milyar TL, özkaynak 13,3 milyar TL), yani sonuç bu portföyün getirisine ve sermaye piyasasının döngüsüne bağlı.",
+   "en": "Unclear: the brokerage, asset management and insurance brokerage business will most likely continue, but the documents do not show an edge that rivals cannot copy or a durable level of profit. Its share of the equity market was 1.55% in 2025, ranking 21st, and fell to 1.18% in the first nine months of 2026, ranking 23rd. Net profit attributable to the parent was 302 million TL in 2024, 2.27 billion TL in 2025 and 107 million TL in the first half of 2026; in that half a monetary loss of 2.16 billion TL was booked against an operating profit of 3.49 billion TL. At 30 June 2026, 16.1 billion TL of the 21.4 billion TL in assets was held in investment funds (borrowings 5.7 billion TL, equity 13.3 billion TL), so results depend on that portfolio's return and on the capital-market cycle."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: kontrol OYAK'ta, imtiyazlı pay yok ve denetçi görüşü olumlu, ama yönetim ekibi yeni, ayrıca payların bir bölümünün kimde olduğu ve varlıkların yaklaşık dörtte üçünü oluşturan yatırım fonlarının hangi fonlar olduğu okunan belgelerde yazmıyor. Ordu Yardımlaşma Kurumu (OYAK) payların %69,65'ine sahip, kalan %30,35 faaliyet raporunda 'Diğer' olarak gösteriliyor ve KAP'a göre sermayenin yalnız %6,46'sı fiili dolaşımda; genel müdür 8 Ekim 2025'te göreve başladı, yönetim kurulundaki üç OYAK grubu temsilcisi Ağustos 2025 ile Şubat 2026 arasında değişti. Küçük ortak açısından: 2024 kârı dağıtılmadı, 27 Nisan 2026 genel kurulu ise 1,13 milyar TL nakit temettü kararı aldı ve ödeme 8 Mayıs 2026'da tamamlandı. 2025 faaliyet raporu OYAK ve grup şirketleriyle işlemlerin piyasa koşullarında yapıldığını, şirkete ve yönetim kurulu üyelerine yaptırım uygulanmadığını yazıyor, 2025 yıl sonu denetimi ile 2026 altı aylık sınırlı denetim de olumlu sonuçlandı.",
+   "en": "Unclear: OYAK holds control, there are no privileged shares and the auditor's opinion is clean, but the management team is new, and the documents read do not say who holds part of the shares or which funds make up the investment funds that account for about three quarters of assets. Ordu Yardımlaşma Kurumu (OYAK) owns 69.65% of the shares, the remaining 30.35% is shown as 'Other' in the annual report and according to KAP only 6.46% of the capital is in free float; the general manager took office on 8 October 2025 and the three OYAK group representatives on the board changed between August 2025 and February 2026. For minority shareholders: the 2024 profit was not distributed, while the general meeting of 27 April 2026 approved a cash dividend of 1.13 billion TL, paid by 8 May 2026. The 2025 annual report states that dealings with OYAK and group companies were on market terms and that no sanction was imposed on the company or its board members, and both the 2025 year-end audit and the 2026 half-year limited review were clean."
+  },
+  "sources": [
+   {
+    "t": "OYAK Yatırım: 2025 yönetim kurulu faaliyet raporu (16 Şubat 2026)",
+    "te": "OYAK Yatırım: 2025 board of directors' annual report (16 February 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328d9c4c12ca019c679800c33d3b",
+    "primary": true
+   },
+   {
+    "t": "OYAK Yatırım: 30 Haziran 2026 sınırlı denetimden geçmiş konsolide finansal tablolar ve dipnotlar (14 Ağustos 2026)",
+    "te": "OYAK Yatırım: reviewed consolidated financial statements and notes as of 30 June 2026 (14 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a001245daa323d",
+    "primary": true
+   },
+   {
+    "t": "KAP: OYAK Yatırım 2025 yıllık faaliyet raporu bildirimi, denetim sonucu olumlu (16 Şubat 2026)",
+    "te": "KAP: OYAK Yatırım 2025 annual report filing, clean audit result (16 February 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1557169",
+    "primary": true
+   },
+   {
+    "t": "KAP: OYAK Yatırım 2026 altı aylık finansal rapor bildirimi, sınırlı denetim sonucu olumlu (14 Ağustos 2026)",
+    "te": "KAP: OYAK Yatırım 2026 half-year financial report filing, clean limited review (14 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1650727",
+    "primary": true
+   },
+   {
+    "t": "KAP: OYAK Yatırım şirket genel bilgileri, fiili dolaşımdaki pay oranı (Aralık 2026)",
+    "te": "KAP: OYAK Yatırım company general information, free-float ratio (December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/2486-oyak-yatirim-menkul-degerler-a-s",
+    "primary": true
+   },
+   {
+    "t": "YatırımX: OYAK Yatırım'ın bilançosunda güçlü nakit ve düşük borç dikkat çekti (5 Kasım 2026)",
+    "te": "YatırımX: OYAK Yatırım's balance sheet shows strong cash and low debt (5 November 2026)",
+    "u": "https://www.yatirimx.com.tr/sirket-haberleri/oyak-yatirimin-bilancosunda-guclu-nakit-ve-dusuk-borc-dikkat-cekti/27715",
+    "primary": false
+   }
+  ]
+ },
+ "KAYSE": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Kota hakkı işi koruyor, ancak şirket iki hesap yılıdır zarar ediyor, zarar büyüyor ve borç yükü ağır. Şirket pancardan kristal şeker üretiyor ve Türkiye'nin en yüksek ikinci şeker kotasına sahip, kotayı Tarım ve Orman Bakanlığı veriyor. 30 Nisan 2026'da biten hesap yılında enflasyon düzeltmeli hasılat 39,6 milyar TL'den 24,3 milyar TL'ye indi ve net zarar 4,6 milyar TL oldu, izleyen altı ayda net zarar 4,3 milyar TL'ye ulaştı ve 31 Ekim 2026'da kısa vadeli borçlanmalar 14,0 milyar TL idi. 10 Ağustos 2026 tarihli habere göre kooperatif başkanı genel kurulda, nişasta bazlı şeker ve kimyasal tatlandırıcı ithalatının pancar şekeri tüketimini düşürdüğünü ve son iki yılda şeker fazlası oluştuğunu söyledi.",
+   "en": "Unclear: The quota right protects the business, but the company has made a loss for two financial years, the loss is growing and the debt load is heavy. The company produces crystal sugar from beet and holds the second-highest sugar quota in Türkiye, and the Ministry of Agriculture and Forestry allocates the quota. In the financial year ended 30 April 2026, inflation-adjusted revenue fell from 39.6 billion TL to 24.3 billion TL and the net loss was 4.6 billion TL, the net loss in the following six months reached 4.3 billion TL, and short-term borrowings were 14.0 billion TL on 31 October 2026. According to a news report dated 10 August 2026, the cooperative's chairman told the general assembly that imports of starch-based sugar and chemical sweeteners had reduced beet sugar consumption and that a sugar surplus had built up over the last two years."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Kontrol pancar ekicileri kooperatifinde ve denetçi görüşü olumlu, ancak şirket iki hesap yılıdır temettü ödemiyor ve yönetimin sicili bu okumada doğrulanamadı. S.S. Kayseri Pancar Ekicileri Kooperatifi %49,80, Türkiye Varlık Fonu %9,41 paya sahip, halka açık kısım %26,94. KPMG 30 Nisan 2026'da biten yılın tablolarına olumlu görüş verdi, 31 Ekim 2026 sınırlı denetimi de olumlu sonuçlandı.",
+   "en": "Unclear: Control lies with the beet growers' cooperative and the auditor's opinion is unqualified, but the company has paid no dividend in its last two financial years and management's record could not be verified in this reading. S.S. Kayseri Pancar Ekicileri Kooperatifi holds 49.80% and Türkiye Varlık Fonu 9.41%, while the free float is 26.94%. KPMG gave an unqualified opinion on the statements for the year ended 30 April 2026 and the limited review as at 31 October 2026 also ended with a clean conclusion."
+  },
+  "sources": [
+   {
+    "t": "Kayseri Şeker: 1 Mayıs 2025 - 30 Nisan 2026 hesap dönemi konsolide finansal raporu ve bağımsız denetçi raporu, KAP (9 Temmuz 2026)",
+    "te": "Kayseri Şeker: consolidated financial report and independent auditor's report for the financial year 1 May 2025 - 30 April 2026, KAP (9 July 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1631326",
+    "primary": true
+   },
+   {
+    "t": "Kayseri Şeker: 1 Mayıs - 31 Ekim 2026 ara dönem konsolide finansal raporu ve sınırlı denetim raporu, KAP (21 Aralık 2026)",
+    "te": "Kayseri Şeker: consolidated interim financial report and limited review report for 1 May - 31 October 2026, KAP (21 December 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1714609",
+    "primary": true
+   },
+   {
+    "t": "Kayseri Şeker: 31 Temmuz 2026 ara dönem özet konsolide finansal tablolar ve dipnotlar, KAP (9 Eylül 2026)",
+    "te": "Kayseri Şeker: condensed consolidated interim financial statements and notes as at 31 July 2026, KAP (9 September 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddc01a0869fa4346a2a",
+    "primary": true
+   },
+   {
+    "t": "Kayseri Şeker: TSRS uyumlu sürdürülebilirlik raporu 2025, KAP (18 Kasım 2026)",
+    "te": "Kayseri Şeker: TSRS-compliant sustainability report 2025, KAP (18 November 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515d01a1ef6197bd58f4",
+    "primary": true
+   },
+   {
+    "t": "Kayseri Şeker: 1 Mayıs 2024 - 30 Nisan 2025 hesap dönemi konsolide finansal raporu ve bağımsız denetçi raporu, KAP (1 Ağustos 2025)",
+    "te": "Kayseri Şeker: consolidated financial report and independent auditor's report for the financial year 1 May 2024 - 30 April 2025, KAP (1 August 2025)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1471469",
+    "primary": true
+   },
+   {
+    "t": "Ekonomi Gazetesi: İthal kimyasal tatlandırıcı, doğal şekerde stok yarattı (10 Ağustos 2026)",
+    "te": "Ekonomi Gazetesi: Imported chemical sweeteners created a stock of natural sugar (10 August 2026)",
+    "u": "https://www.ekonomigazetesi.com/sehirler/kayseri-sekerde-olagan-mali-genel-kurul-yapildi-84991",
+    "primary": false
+   }
+  ]
+ },
+ "BOBET": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: Hazır beton inşaata bağlı döngüsel bir iştir ve şirketin ölçeği 2025'ten beri kâra dönüşmüyor. Şirket İstanbul'da 35 hazır beton santrali işletiyor ve 2025 satış hacmi 3,7 milyon m³ oldu, ama aynı yıl hasılat enflasyona göre düzeltilmiş olarak 13,25 milyar TL'den 11,30 milyar TL'ye geriledi ve 203 milyon TL brüt zarar oluştu. 2026'nın ilk dokuz ayında brüt zarar 444 milyon TL, net zarar 778 milyon TL oldu. Net finansal borç 30 Haziran 2026'da 738 milyon TL ile özkaynağa (7,2 milyar TL) göre sınırlı, ancak yılda yaklaşık 990.000 ton kapasiteli klinker öğütme yatırımının sonucu henüz görülmedi.",
+   "en": "Unclear: Ready-mixed concrete is a cyclical business tied to construction, and the company's scale has not turned into profit since 2025. The company runs 35 ready-mixed concrete plants in Istanbul and its 2025 sales volume was 3.7 million m³, but in the same year revenue fell from 13.25 billion TL to 11.30 billion TL in inflation-adjusted terms and there was a gross loss of 203 million TL. In the first nine months of 2026 the gross loss was 444 million TL and the net loss 778 million TL. Net financial debt of 738 million TL on 30 June 2026 is limited against equity of 7.2 billion TL, but the outcome of the clinker grinding investment with a capacity of about 990,000 tonnes a year is not yet visible."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: Ortaklık yapısı yalın ve denetçi görüşü olumlu, ancak büyüyen ilişkili taraf işlemlerinin koşulları görülemedi. Zengin ailesinin payı %70, imtiyazlı pay yok, 2025 tabloları olumlu denetçi görüşü aldı ve şirket kendisi ile yönetim kurulu üyeleri hakkında yaptırım bulunmadığını bildiriyor. Şirket 1,15 milyar TL net zarar yazdığı 2025 yılı için 152 milyon TL temettü dağıtma kararı aldı ve 30 Haziran 2026'ya kadar sermayesinin %2,61'i kadar payını geri aldı. İlişkili taraflardan mal ve hizmet alımı 2025'te 341 milyon TL'den 604 milyon TL'ye çıktı ve Temmuz 2026'da bağlı ortaklığın bir ilişkili tarafa ait maden sahasını rödovansla işletmesi için izin alındı, ama rödovans bedeli okunan bildirimde yer almıyor.",
+   "en": "Unclear: The ownership structure is simple and the audit opinion is clean, but the terms of growing related-party transactions could not be seen. The Zengin family's stake is 70%, there are no privileged shares, the 2025 statements received an unqualified audit opinion and the company reports no sanctions against itself or its board members. The company decided to pay a dividend of 152 million TL for 2025, a year in which it posted a net loss of 1.15 billion TL, and had repurchased 2.61% of its capital by 30 June 2026. Purchases of goods and services from related parties rose from 341 million TL to 604 million TL in 2025, and in July 2026 a permit was obtained for the subsidiary to operate a mine owned by a related party under a royalty arrangement, but the royalty fee is not in the filing that was read."
+  },
+  "sources": [
+   {
+    "t": "Boğaziçi Beton: 2025 faaliyet raporu (11 Mart 2026)",
+    "te": "Boğaziçi Beton: 2025 annual report (11 March 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328c9cc9d176019cdd7bb9834ef5",
+    "primary": true
+   },
+   {
+    "t": "Boğaziçi Beton: 2025 konsolide finansal tablolar ve bağımsız denetçi raporu (11 Mart 2026)",
+    "te": "Boğaziçi Beton: 2025 consolidated financial statements and independent auditor's report (11 March 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328c9cc9d176019cdd7990f94d81",
+    "primary": true
+   },
+   {
+    "t": "KAP: Boğaziçi Beton 2025 yıllık finansal rapor bildirimi, denetim sonucu (11 Mart 2026)",
+    "te": "KAP: Boğaziçi Beton 2025 annual financial report filing, audit result (11 March 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1571019",
+    "primary": true
+   },
+   {
+    "t": "Boğaziçi Beton: 2026 ilk yarı faaliyet raporu (14 Ağustos 2026)",
+    "te": "Boğaziçi Beton: 2026 first-half activity report (14 August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddd019fff87a9311a25",
+    "primary": true
+   },
+   {
+    "t": "Boğaziçi Beton: 2025 yılı olağan genel kurul toplantı tutanağı (14 Temmuz 2026)",
+    "te": "Boğaziçi Beton: minutes of the ordinary general meeting for 2025 (14 July 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019f616e66715451",
+    "primary": true
+   },
+   {
+    "t": "KAP: Boğaziçi Beton özel durum açıklaması, bağlı ortaklığın ilişkili tarafa ait maden sahasını rödovansla işletmesi (23 Temmuz 2026)",
+    "te": "KAP: Boğaziçi Beton material event disclosure, subsidiary to operate a related party's mine under a royalty arrangement (23 July 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1636210",
+    "primary": true
+   },
+   {
+    "t": "Borsatek: Boğaziçi Beton 1 Ocak-30 Eylül 2026'da 777,6 milyon TL net zarar açıkladı (9 Kasım 2026)",
+    "te": "Borsatek: Boğaziçi Beton reported a net loss of 777.6 million TL for 1 January-30 September 2026 (9 November 2026)",
+    "u": "https://www.borsatek.com/bobet-2026-9-ay-net-zarar/",
+    "primary": false
+   }
+  ]
+ },
+ "HATSN": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "unsure",
+   "tr": "Belirsiz: gemi inşa ve tamir işi sürecek, ancak Hat-San'ın geliri ve kârı proje akışına göre sert oynuyor ve okunan belgelerde kalıcı bir üstünlük gösterilmiyor. Şirket Yalova Altınova'da Hazine arazisindeki tersanesinde gemi inşa ediyor, tamir ve bakım yapıyor; faaliyet raporunda arazinin kullanma izni 22 Kasım 2065'e kadar görünüyor ve 2026/06 sunumuna göre satışların %95,6'sı ihracat. 2026'nın ilk dokuz ayında hasılat %42 azalıp 2,45 milyar TL'ye indi, şirket brüt zarar yazdı ve önceki yılın 333,6 milyon TL net kârı 604,3 milyon TL net zarara döndü. Borç hafif (30 Haziran 2026'da 869 milyon TL finansal borç, 6,46 milyar TL özkaynak), ama JCR Eurasia 28 Ağustos 2026'da uzun vadeli ulusal notu A- (tr)'den BBB+ (tr)'ye indirdi ve okunan sunumlarda sipariş defteri yer almıyor.",
+   "en": "Unclear: shipbuilding and repair work will continue, but Hat-San's revenue and profit swing sharply with project flow and the documents read show no durable advantage. The company builds, repairs and maintains ships at its yard on Treasury land in Altınova, Yalova; the activity report shows the land-use permit running to 22 November 2065 and the 2026/06 presentation puts exports at 95.6% of sales. In the first nine months of 2026 revenue fell 42% to 2.45 billion TL, the company posted a gross loss, and the prior year's net profit of 333.6 million TL turned into a net loss of 604.3 million TL. Debt is light (869 million TL of financial debt against 6.46 billion TL of equity at 30 June 2026), but JCR Eurasia lowered the long-term national rating from A- (tr) to BBB+ (tr) on 28 August 2026 and the presentations read contain no order book."
+  },
+  "mgmt": {
+   "v": "unsure",
+   "tr": "Belirsiz: kontrol yapısı belli, ancak oy gücü tek ortakta toplanmış, şirketin halka açık geçmişi kısa ve 2025 yıllık denetçi görüşü ile yaptırım kayıtları bu okumada görülemedi. 2025 genel kurul belgesine göre Pekar Grup İnşaat A.Ş. sermayenin %79,8'ine ve oy imtiyazlı A grubu paylarla oyların %93,20'sine sahipti (2026/06 sunumunda payı %79,2). Beş üyeli yönetim kurulunun başkanı dahil üç üyesi A grubu pay sahibi Pepe soyadlı ortaklar, iki üyesi bağımsız; Eylül 2023'te halka açılan şirkette kurul, SPK tablolarına göre 191,3 milyon TL net zarar yazılan 2025 için kâr dağıtılmamasını önerdi. 2026 ilk yarı sınırlı denetimi olumlu sonuçlandı ve bilançodaki ilişkili taraf bakiyeleri küçük (30 Haziran 2026'da 2,0 milyon TL ticari alacak, 3,7 milyon TL ticari borç).",
+   "en": "Unclear: the control structure is clear, but voting power is concentrated in one shareholder, the company's history as a listed firm is short, and the 2025 annual audit opinion and sanction records could not be seen in this reading. According to the 2025 general meeting document, Pekar Grup İnşaat A.Ş. held 79.8% of the capital and, through Class A shares with voting privileges, 93.20% of the votes (the 2026/06 presentation shows its stake at 79.2%). Three of the five board members, including the chair, are Class A shareholders with the surname Pepe and two are independent; the company went public in September 2023, and the board proposed no dividend for 2025, a year that closed with a net loss of 191.3 million TL under the CMB-format statements. The limited review for the first half of 2026 ended with a positive conclusion and related-party balances on the balance sheet are small (2.0 million TL of trade receivables and 3.7 million TL of trade payables at 30 June 2026)."
+  },
+  "sources": [
+   {
+    "t": "Hat-San Gemi: 2025 yılı olağan genel kurul bilgilendirme dokümanı, KAP (Şubat 2026)",
+    "te": "Hat-San Gemi: information document for the 2025 annual general meeting, KAP (February 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328d9c81f589019c8f1deed15e49",
+    "primary": true
+   },
+   {
+    "t": "Hat-San Gemi: 30 Haziran 2026 finansal raporu ve sınırlı denetim sonucu, KAP (7 Ağustos 2026)",
+    "te": "Hat-San Gemi: financial report for 30 June 2026 with limited review result, KAP (7 August 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1645784",
+    "primary": true
+   },
+   {
+    "t": "Hat-San Gemi: 2026/06 yatırımcı sunumu, KAP (Eylül 2026)",
+    "te": "Hat-San Gemi: 2026/06 investor presentation, KAP (September 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328ca09bee9001a0a08e8c4d22f0",
+    "primary": true
+   },
+   {
+    "t": "Hat-San Gemi: kredi derecelendirmesi bildirimi, KAP (28 Ağustos 2026)",
+    "te": "Hat-San Gemi: credit rating disclosure, KAP (28 August 2026)",
+    "u": "https://kap.org.tr/tr/api/BildirimPdf/1655962",
+    "primary": true
+   },
+   {
+    "t": "Hat-San Gemi: Ocak-Mart 2025 yönetim kurulu faaliyet raporu, KAP (2025)",
+    "te": "Hat-San Gemi: board activity report for January-March 2025, KAP (2025)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328c96289c730196724ce14b34f8",
+    "primary": true
+   },
+   {
+    "t": "Hisse.net: Hat-San Gemi 2026 dokuz aylık sonuçları (27 Ekim 2026)",
+    "te": "Hisse.net: Hat-San Gemi results for the first nine months of 2026 (27 October 2026)",
+    "u": "https://www.hisse.net/haber/metal-sirketinin-satis-geliri-azaldi-zarari-604-3-milyon-tl-ye-ulasti-104275",
+    "primary": false
+   },
+   {
+    "t": "Finansopia: Hat-San Gemi 2026 üçüncü çeyrek bilançosu (28 Ekim 2026)",
+    "te": "Finansopia: Hat-San Gemi third-quarter 2026 financial statements (28 October 2026)",
+    "u": "https://www.finansopia.com/kap-bildirimleri/hat-san-gemi-insaa-hatsn-2026-yili-3-ceyrek-bilancosunu-acikladi/",
+    "primary": false
+   }
+  ]
  }
 }
