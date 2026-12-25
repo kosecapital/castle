@@ -2017,6 +2017,29 @@
     }
    ],
    "sev": "warn"
+  },
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-11-09",
+   "until": "2027-11-09",
+   "per": null,
+   "tr": "Anadolu Ajansı'na dayanan habere göre Lydia Holding yönetim kurulu başkanı Enver Çevik, İstanbul Cumhuriyet Başsavcılığı'nın sermaye piyasası işlemlerine ilişkin fon soruşturmasında 9 Kasım 2026'da gözaltına alındı. Lydia Yeşil Enerji'nin hâkim ortağı Lydia Holding'dir (görüş kaydındaki belgeler). Haberde isnat edilen eylem ve gözaltının sonucu yazmıyor.",
+   "en": "According to a report based on Anadolu Agency, Enver Çevik, chairman of Lydia Holding, was detained on 9 November 2026 in the Istanbul Chief Public Prosecutor's fund investigation into capital market transactions. Lydia Holding is the controlling shareholder of Lydia Yeşil Enerji (documents in the view record). The report states neither the alleged act nor the outcome of the detention.",
+   "sources": [
+    {
+     "t": "Paratic (AA): Fon soruşturmasında Lydia Holding başkanı Enver Çevik gözaltına alındı (9 Kasım 2026)",
+     "te": "Paratic (AA): Lydia Holding chairman Enver Çevik detained in the fund investigation (9 November 2026)",
+     "u": "https://paratic.com/fon-sorusturmasinda-lydia-holding-baskani-enver-cevik-gozaltina-alindi/",
+     "primary": false
+    },
+    {
+     "t": "Lydia Yeşil Enerji: 30 Eylül 2026 ara dönem finansal tabloları ve dipnotları, KAP (27 Ekim 2026)",
+     "te": "Lydia Yeşil Enerji: interim financial statements and notes as of 30 September 2026, KAP (27 October 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328ca16c7de501a17dbb6dab1f8c",
+     "primary": true
+    }
+   ]
   }
  ],
  "BULGS": [
@@ -3176,6 +3199,23 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "manip",
+   "sev": "out",
+   "date": "2026-11-09",
+   "until": "2027-11-09",
+   "per": null,
+   "tr": "Anadolu Ajansı'na dayanan habere göre Lydia Holding yönetim kurulu başkanı Enver Çevik, İstanbul Cumhuriyet Başsavcılığı'nın sermaye piyasası işlemlerine ilişkin fon soruşturmasında 9 Kasım 2026'da gözaltına alındı. Haberde isnat edilen eylem ve gözaltının sonucu yazmıyor.",
+   "en": "According to a report based on Anadolu Agency, Enver Çevik, chairman of Lydia Holding, was detained on 9 November 2026 in the Istanbul Chief Public Prosecutor's fund investigation into capital market transactions. The report states neither the alleged act nor the outcome of the detention.",
+   "sources": [
+    {
+     "t": "Paratic (AA): Fon soruşturmasında Lydia Holding başkanı Enver Çevik gözaltına alındı (9 Kasım 2026)",
+     "te": "Paratic (AA): Lydia Holding chairman Enver Çevik detained in the fund investigation (9 November 2026)",
+     "u": "https://paratic.com/fon-sorusturmasinda-lydia-holding-baskani-enver-cevik-gozaltina-alindi/",
+     "primary": false
+    }
+   ]
   }
  ],
  "KUYAS": [
@@ -3918,6 +3958,23 @@
      "te": "Rota Borsa: measures on 3 shares for one month (3 December 2026)",
      "u": "https://rotaborsa.com/3-hissede-1-ay-sureyle-tedbir-uygulanacak-51/",
      "primary": false
+    }
+   ]
+  },
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-11-09",
+   "until": null,
+   "per": null,
+   "tr": "30 Eylül 2026 konsolide finansal tablolarına göre şirketin ilişkili taraflardan ticari olmayan (diğer) alacağı 1,93 milyar TL (2025 sonunda 0,13 milyar TL); dipnota göre bunun 1,88 milyar TL'si Qua Granite'den. Aynı tarihte özkaynak 14,91 milyar TL.",
+   "en": "According to the consolidated financial statements at 30 September 2026 the company's non-trade (other) receivables from related parties are 1.93 billion TL (0.13 billion TL at end-2025); according to the note, 1.88 billion TL of this is due from Qua Granite. Equity at the same date is 14.91 billion TL.",
+   "sources": [
+    {
+     "t": "KAP: Bien Yapı Ürünleri 30 Eylül 2026 konsolide finansal tabloları (Kasım 2026)",
+     "te": "KAP: Bien Yapı Ürünleri consolidated financial statements at 30 September 2026 (November 2026)",
+     "u": "https://kap.org.tr/en/api/file/download/4028328ca17e4f5f01a1becf91762cb4",
+     "primary": true
     }
    ]
   }
@@ -5567,6 +5624,183 @@
      "te": "NTV: five companies transferred to the TMSF in the fund investigation (30 September 2026)",
      "u": "https://www.ntv.com.tr/turkiye/3-banka-ve-2-faktoring-tmsfye-devredildi-1744226",
      "primary": false
+    },
+    {
+     "t": "NTV: Fon soruşturmasında 9 şirketin yöneticilerinin mal varlığı donduruldu (21 Eylül 2026)",
+     "te": "NTV: assets of managers of 9 companies frozen in the fund investigation (21 September 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/fon-sorusturmasi-genisletiliyor-15-supheli-daha-gozaltinda-1742788",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "VESTL": [
+  {
+   "k": "going",
+   "sev": "out",
+   "date": "2026-08-17",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (PwC) 17 Ağustos 2026 tarihli sınırlı denetim raporunda, sonucu olumlu bırakmakla birlikte, grubun sürekliliğini devam ettirme kabiliyetine ilişkin şüphe oluşturabilecek önemli bir belirsizliğe dikkat çekti: 30 Haziran 2026'da kısa vadeli yükümlülükler dönen varlıkları 73,3 milyar TL aşıyor, altı aylık net zarar 10,3 milyar TL. Rapora göre yönetim, 26 Haziran 2026 tarihli yönetim kurulu kararına dayanarak Türk finans kuruluşlarına finansal yeniden yapılandırma için başvurdu.",
+   "en": "In its limited review report of 17 August 2026 the independent auditor (PwC), while leaving its conclusion unmodified, drew attention to a material uncertainty that may cast doubt on the group's ability to continue as a going concern: at 30 June 2026 current liabilities exceed current assets by 73.3 billion TL and the six-month net loss is 10.3 billion TL. According to the report, management applied to Turkish financial institutions for a financial restructuring on the basis of a board decision of 26 June 2026.",
+   "sources": [
+    {
+     "t": "KAP: Vestel Elektronik 30 Haziran 2026 konsolide finansal raporu ve sınırlı denetim raporu (17 Ağustos 2026)",
+     "te": "KAP: Vestel Elektronik consolidated financial report and limited review report at 30 June 2026 (17 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1651660",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-11-06",
+   "until": null,
+   "per": null,
+   "tr": "30 Eylül 2026 konsolide finansal tablolarına göre şirketin ilişkili taraflardan ticari olmayan (diğer) alacağı 63,0 milyar TL (kısa vadeli 1,0 milyar TL, uzun vadeli 62,0 milyar TL); aynı tarihte toplam özkaynak 26,5 milyar TL. Dipnota göre alacağın 31,8 milyar TL'si Lentatek'ten, 23,9 milyar TL'si Meta Nikel'den, 7,3 milyar TL'si Zorlu Holding'den.",
+   "en": "According to the consolidated financial statements at 30 September 2026 the company's non-trade (other) receivables from related parties are 63.0 billion TL (1.0 billion TL current, 62.0 billion TL non-current); total equity at the same date is 26.5 billion TL. According to the note, 31.8 billion TL of the receivable is due from Lentatek, 23.9 billion TL from Meta Nikel and 7.3 billion TL from Zorlu Holding.",
+   "sources": [
+    {
+     "t": "KAP: Vestel Elektronik 30 Eylül 2026 konsolide finansal tabloları (6 Kasım 2026)",
+     "te": "KAP: Vestel Elektronik consolidated financial statements at 30 September 2026 (6 November 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1b1619ad303b1",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "VESBE": [
+  {
+   "k": "going",
+   "sev": "out",
+   "date": "2026-08-10",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (PwC) 10 Ağustos 2026 tarihli sınırlı denetim raporunda, sonucu olumlu bırakmakla birlikte, şirketin sürekliliğini devam ettirme kabiliyetine ilişkin şüphe oluşturabilecek önemli bir belirsizliğe dikkat çekti: 30 Haziran 2026'da kısa vadeli yükümlülükler dönen varlıkları 9,6 milyar TL aşıyor, altı aylık net zarar 2,3 milyar TL. Rapora göre yönetim, 26 Haziran 2026 tarihli yönetim kurulu kararına dayanarak Türk finans kuruluşlarına finansal yeniden yapılandırma için başvurdu.",
+   "en": "In its limited review report of 10 August 2026 the independent auditor (PwC), while leaving its conclusion unmodified, drew attention to a material uncertainty that may cast doubt on the company's ability to continue as a going concern: at 30 June 2026 current liabilities exceed current assets by 9.6 billion TL and the six-month net loss is 2.3 billion TL. According to the report, management applied to Turkish financial institutions for a financial restructuring on the basis of a board decision of 26 June 2026.",
+   "sources": [
+    {
+     "t": "KAP: Vestel Beyaz Eşya 30 Haziran 2026 finansal raporu ve sınırlı denetim raporu (10 Ağustos 2026)",
+     "te": "KAP: Vestel Beyaz Eşya financial report and limited review report at 30 June 2026 (10 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1647319",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-08-10",
+   "until": null,
+   "per": null,
+   "tr": "30 Haziran 2026 finansal tablolarına göre şirketin ilişkili taraflardan ticari olmayan (diğer) alacağı 15,5 milyar TL (kısa vadeli 11,0 milyar TL, uzun vadeli 4,5 milyar TL); aynı tarihte toplam özkaynak 41,3 milyar TL. Alacağın karşı taraflara dağılımı okunamadı.",
+   "en": "According to the financial statements at 30 June 2026 the company's non-trade (other) receivables from related parties are 15.5 billion TL (11.0 billion TL current, 4.5 billion TL non-current); total equity at the same date is 41.3 billion TL. The breakdown by counterparty could not be read.",
+   "sources": [
+    {
+     "t": "KAP: Vestel Beyaz Eşya 30 Haziran 2026 finansal raporu ve sınırlı denetim raporu (10 Ağustos 2026)",
+     "te": "KAP: Vestel Beyaz Eşya financial report and limited review report at 30 June 2026 (10 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1647319",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "TSPOR": [
+  {
+   "k": "going",
+   "sev": "out",
+   "date": "2026-08-10",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (ANY Partners) 10 Ağustos 2026 tarihli raporunda 31 Mayıs 2026'da biten yılın tablolarına olumlu görüş verdi, ancak \"İşletmenin Sürekliliğine İlişkin Önemli Belirsizlik\" bölümünde grubun yılı 1,98 milyar TL zararla kapattığını, kısa vadeli yükümlülüklerin dönen varlıkları 5,82 milyar TL aştığını ve bunun sürekliliğe ilişkin şüphe oluşturabilecek belirsizliklere işaret ettiğini yazdı.",
+   "en": "In its report of 10 August 2026 the independent auditor (ANY Partners) gave an unqualified opinion on the statements for the year ended 31 May 2026, but in a section on material uncertainty related to going concern wrote that the group closed the year with a loss of 1.98 billion TL, that current liabilities exceed current assets by 5.82 billion TL, and that this points to uncertainties that may cast doubt on its ability to continue as a going concern.",
+   "sources": [
+    {
+     "t": "KAP: Trabzonspor Sportif 31 Mayıs 2026 yıllık konsolide finansal raporu ve bağımsız denetçi raporu (10 Ağustos 2026)",
+     "te": "KAP: Trabzonspor Sportif annual consolidated financial report and independent auditor's report at 31 May 2026 (10 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1647021",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "BJKAS": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-08-07",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (RSM Turkey) 7 Ağustos 2026 tarihli raporunda 31 Mayıs 2026'da biten yılın konsolide tablolarına sınırlı olumlu (şartlı) görüş verdi; dayanak, ana hissedar Beşiktaş Jimnastik Kulübü'nden belirli bir vadesi olmayan 4,97 milyar TL ticari olmayan alacağın tahsil edilebilirliği konusunda kanaat oluşturulamaması. Aynı raporda işletmenin sürekliliğine ilişkin önemli belirsizlik bölümü de var: kısa vadeli yükümlülükler dönen varlıkları 5,36 milyar TL aşıyor, dönem zararı 1,33 milyar TL.",
+   "en": "In its report of 7 August 2026 the independent auditor (RSM Turkey) gave a qualified opinion on the consolidated statements for the year ended 31 May 2026; the basis is that it could not form a view on the collectability of a 4.97 billion TL non-trade receivable with no fixed maturity from the main shareholder, Beşiktaş Jimnastik Kulübü. The same report has a section on material uncertainty related to going concern: current liabilities exceed current assets by 5.36 billion TL and the loss for the year is 1.33 billion TL.",
+   "sources": [
+    {
+     "t": "KAP: Beşiktaş Futbol Yatırımları 31 Mayıs 2026 yıllık konsolide finansal raporu ve bağımsız denetçi raporu (7 Ağustos 2026)",
+     "te": "KAP: Beşiktaş Futbol Yatırımları annual consolidated financial report and independent auditor's report at 31 May 2026 (7 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1645896",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-08-07",
+   "until": null,
+   "per": null,
+   "tr": "31 Mayıs 2026 konsolide tablolarına göre şirketin ilişkili taraflardan ticari olmayan alacağı 4,97 milyar TL (bir yıl önce 3,44 milyar TL), toplam özkaynağı 3,63 milyar TL. Denetçi raporuna göre alacak ana hissedar Beşiktaş Jimnastik Kulübü'nden, belirli bir vadesi yok ve rapor tarihine kadar tahsilat yapılmadı.",
+   "en": "According to the consolidated statements at 31 May 2026 the company's non-trade receivables from related parties are 4.97 billion TL (3.44 billion TL a year earlier) and its total equity 3.63 billion TL. According to the auditor's report the receivable is due from the main shareholder, Beşiktaş Jimnastik Kulübü, has no fixed maturity and nothing was collected up to the report date.",
+   "sources": [
+    {
+     "t": "KAP: Beşiktaş Futbol Yatırımları 31 Mayıs 2026 yıllık konsolide finansal raporu ve bağımsız denetçi raporu (7 Ağustos 2026)",
+     "te": "KAP: Beşiktaş Futbol Yatırımları annual consolidated financial report and independent auditor's report at 31 May 2026 (7 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1645896",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "PATEK": [
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-11-09",
+   "until": null,
+   "per": null,
+   "tr": "30 Eylül 2026 konsolide finansal tablolarına göre şirketin ilişkili taraflardan diğer (ticari olmayan) alacağı 1,15 milyar TL (2025 sonunda 0,51 milyar TL); aynı tarihte toplam özkaynak 4,95 milyar TL.",
+   "en": "According to the consolidated financial statements at 30 September 2026 the company's other (non-trade) receivables from related parties are 1.15 billion TL (0.51 billion TL at end-2025); total equity at the same date is 4.95 billion TL.",
+   "sources": [
+    {
+     "t": "KAP: Pasifik Teknoloji 30 Eylül 2026 konsolide finansal raporu (9 Kasım 2026)",
+     "te": "KAP: Pasifik Teknoloji consolidated financial report at 30 September 2026 (9 November 2026)",
+     "u": "https://kap.org.tr/en/api/BildirimPdf/1695797",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "ESCAR": [
+  {
+   "k": "other",
+   "sev": "out",
+   "date": "2026-07-08",
+   "until": null,
+   "per": null,
+   "tr": "Şirketin kontrolü 8 Temmuz 2026'da Bulls Yatırım Holding'e geçti (sermayenin %77,61'i, oyların %85,19'u; zorunlu pay alım teklifi yükümlülüğü doğdu). SPK 25 Kasım 2026 tarihli 2026/85 sayılı bülteninde Bulls Yatırım Menkul Değerler'e ve Bulls Portföy Yönetimi'ne, Pasifik GYO paylarının pay satış bilgi formu yükümlülüğü dolanılarak borsada satılmasına iştirakten 8.878.298,07'şer TL idari para cezası verdi; fon soruşturmasında bu iki kuruluşla bağlantılı yöneticilerin malvarlığı 21 Eylül 2026'da dondurulmuştu. Bülten Bulls Yatırım Holding'i anmıyor; grup bağı kuruluşların adına ve haberlere dayanıyor.",
+   "en": "Control of the company passed to Bulls Yatırım Holding on 8 July 2026 (77.61% of the capital, 85.19% of the votes; a mandatory tender offer obligation arose). In its bulletin 2026/85 of 25 November 2026 the CMB fined Bulls Yatırım Menkul Değerler and Bulls Portföy Yönetimi 8,878,298.07 TL each for taking part in the sale of Pasifik GYO shares on the exchange in circumvention of the share sale information form requirement; the assets of managers linked to these two entities had been frozen in the fund investigation on 21 September 2026. The bulletin does not name Bulls Yatırım Holding; the group link rests on the entities' names and on news reports.",
+   "sources": [
+    {
+     "t": "KAP: Escar Filo, pay devri ve zorunlu pay alım teklifi açıklaması (16 Temmuz 2026)",
+     "te": "KAP: Escar Filo, disclosure on share transfer and mandatory tender offer (16 July 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1634243",
+     "primary": true
+    },
+    {
+     "t": "SPK Haftalık Bülteni 2026/85 (25 Kasım 2026)",
+     "te": "CMB Weekly Bulletin 2026/85 (25 November 2026)",
+     "u": "https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf",
+     "primary": true
     },
     {
      "t": "NTV: Fon soruşturmasında 9 şirketin yöneticilerinin mal varlığı donduruldu (21 Eylül 2026)",

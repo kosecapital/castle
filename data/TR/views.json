@@ -6763,9 +6763,9 @@
    "en": "Fails: in a business that depends on borrowing costs and used-car values, the fleet has been shrinking for three years, the company is making losses and no advantage that a rival could not easily copy can be shown. Escar leases vehicles to companies under operating leases and has a used-vehicle sales business; the number of vehicles fell from 4,748 at the end of 2023 to 2,812 at 30 September 2026. In 2025 it booked a gross loss of 857.6 million TL and a net loss of 1.87 billion TL on revenue of 3.71 billion TL, followed by a net loss of 1.25 billion TL in the first nine months of 2026; on 25 September 2026 JCR Avrasya cut the long-term national credit rating from A+ (tr) to B- (tr). On 8 July 2026, the day control changed hands, the board resolved that the company be taken over with all its assets and liabilities by Bulls Yatırım Holding and that fleet leasing then be moved into a separate company."
   },
   "mgmt": {
-   "v": "unsure",
-   "tr": "Belirsiz: kontrol 8 Temmuz 2026'da el değiştirdi, yeni ana ortağın bu şirketteki sicili altı aydan kısa ve ana ortakla birleşmenin küçük ortağa etkisi, uzman raporuyla belirlenecek değişim oranına bağlı. Bulls Yatırım Holding (ortakları üçte birer payla Kemal Akkaya, Neslihan Mumcu ve Lydia Holding), A grubu imtiyazlı payların tamamı dahil sermayenin %77,61'ini 6,63 milyar TL'ye alıp oy haklarının %85,19'una ulaştı. SPK'nın 25 Kasım 2026 tarihli bülteninde, Dünya'nın haberine göre holdingin portföyünde olan Bulls Yatırım Menkul Değerler ile Bulls Portföy Yönetimi'nin her birine, Pasifik GYO paylarının borsada satışa konu edilmesine iştirakten 8,9 milyon TL idari para cezası verildi. 2025 tablolarına denetçi olumlu görüş verdi ve ilişkili taraflara kaynak aktarımı görülmüyor; öte yandan 30 Eylül 2026'da 254,3 milyon TL, tasfiyesine karar verilen bir serbest fonda duruyordu.",
-   "en": "Unclear: control changed hands on 8 July 2026, the new controlling shareholder has a record of less than six months at this company, and the effect of the merger with the parent on minority shareholders depends on an exchange ratio to be set by an expert report. Bulls Yatırım Holding (owned one-third each by Kemal Akkaya, Neslihan Mumcu and Lydia Holding) bought 77.61% of the capital, including all the privileged Group A shares, for 6.63 billion TL and reached 85.19% of the voting rights. In the SPK bulletin of 25 November 2026, Bulls Yatırım Menkul Değerler and Bulls Portföy Yönetimi, which Dünya reports to be in the holding's portfolio, were each fined 8.9 million TL for taking part in Pasifik GYO shares being put up for sale on the exchange. The auditor gave an unqualified opinion on the 2025 statements and no transfer of resources to related parties is seen; on the other hand, at 30 September 2026 the company had 254.3 million TL in a hedge fund (serbest fon) whose liquidation had been decided."
+   "v": "no",
+   "tr": "Geçemedi: kontrol 8 Temmuz 2026'da el değiştirdi, yeni ana ortağın bu şirketteki sicili altı aydan kısa ve ana ortakla birleşmenin küçük ortağa etkisi, uzman raporuyla belirlenecek değişim oranına bağlı. Bulls Yatırım Holding (ortakları üçte birer payla Kemal Akkaya, Neslihan Mumcu ve Lydia Holding), A grubu imtiyazlı payların tamamı dahil sermayenin %77,61'ini 6,63 milyar TL'ye alıp oy haklarının %85,19'una ulaştı. SPK'nın 25 Kasım 2026 tarihli bülteninde, Dünya'nın haberine göre holdingin portföyünde olan Bulls Yatırım Menkul Değerler ile Bulls Portföy Yönetimi'nin her birine, Pasifik GYO paylarının borsada satışa konu edilmesine iştirakten 8,9 milyon TL idari para cezası verildi. 2025 tablolarına denetçi olumlu görüş verdi ve ilişkili taraflara kaynak aktarımı görülmüyor; öte yandan 30 Eylül 2026'da 254,3 milyon TL, tasfiyesine karar verilen bir serbest fonda duruyordu.",
+   "en": "Fails: control changed hands on 8 July 2026, the new controlling shareholder has a record of less than six months at this company, and the effect of the merger with the parent on minority shareholders depends on an exchange ratio to be set by an expert report. Bulls Yatırım Holding (owned one-third each by Kemal Akkaya, Neslihan Mumcu and Lydia Holding) bought 77.61% of the capital, including all the privileged Group A shares, for 6.63 billion TL and reached 85.19% of the voting rights. In the SPK bulletin of 25 November 2026, Bulls Yatırım Menkul Değerler and Bulls Portföy Yönetimi, which Dünya reports to be in the holding's portfolio, were each fined 8.9 million TL for taking part in Pasifik GYO shares being put up for sale on the exchange. The auditor gave an unqualified opinion on the 2025 statements and no transfer of resources to related parties is seen; on the other hand, at 30 September 2026 the company had 254.3 million TL in a hedge fund (serbest fon) whose liquidation had been decided."
   },
   "sources": [
    {
@@ -7489,6 +7489,75 @@
     "t": "NTV: SPK'dan yeni kararlar, Hedef Portföy fonları olağan tasfiye sürecine dahil edildi (16 Ekim 2026)",
     "te": "NTV: new SPK decisions, Hedef Portföy funds moved to ordinary liquidation (16 October 2026)",
     "u": "https://www.ntv.com.tr/ntvpara/spkdan-yeni-kararlar-37-kisi-hakkinda-suc-duyurusu-1746645",
+    "primary": false
+   }
+  ]
+ },
+ "LYDYE": {
+  "date": "2026-12-25",
+  "future": {
+   "v": "no",
+   "tr": "Geçemedi: İş, Çankırı'daki yaklaşık 6,3 MWp'lik güneş santrallerinden elektrik satışı ile bir grup şirketinin paylarından ibaret ve işi 10-20 yıl sonra güçlü kılacak bir üstünlük görülmüyor. 2026'nın ilk dokuz ayında hasılat 45,7 milyon TL ile bir yıl önceki 55,5 milyon TL'nin altında kaldı ve şirket 68,6 milyon TL brüt zarar yazdı. 1,54 milyar TL'lik toplam varlığın 1,02 milyar TL'si kardeş şirket Ufuk Yatırım'ın payları ve bu payların 3,06 milyar TL'lik değer kaybı dönemin 3,11 milyar TL'lik net zararının ana nedeni oldu. Şirket 2009'da Taze Kuru Gıda adıyla kuruldu ve bugünkü adı 4 Eylül 2024'te tescil edildi; kendi personeli yok, elektriği Enerjisa Başkent'e satıyor.",
+   "en": "Fails: The business consists of electricity sales from solar plants of about 6.3 MWp in Çankırı and a holding of shares in a group company, and no advantage is visible that would make it stronger in 10-20 years. In the first nine months of 2026 revenue was 45.7 million TL, below 55.5 million TL a year earlier, and the company booked a gross loss of 68.6 million TL. Of total assets of 1.54 billion TL, 1.02 billion TL is shares in sister company Ufuk Yatırım, and a 3.06 billion TL fall in their value was the main cause of the 3.11 billion TL net loss for the period. The company was founded in 2009 as Taze Kuru Gıda and its current name was registered on 4 September 2024; it has no staff of its own and its electricity goes to Enerjisa Başkent."
+  },
+  "mgmt": {
+   "v": "no",
+   "tr": "Geçemedi: Yönetimin güvenilir olduğu gösterilemiyor, çünkü şirketi dolaylı olarak kontrol eden Enver Çevik sermaye piyasası işlemlerine ilişkin bir savcılık soruşturmasında gözaltına alındı. Payların %64,89'u Lydia Holding'de, holdingin %76,32'si holdingin yönetim kurulu başkanı Çevik'te ve sermayenin %3,15'i olan A grubu paylar yönetim kurulu seçiminde pay başına 15 oy veriyor. Çevik, İstanbul Cumhuriyet Başsavcılığının fon soruşturmasında Eylül 2026'da ifade verip serbest bırakıldı, Kasım 2026'da gözaltına alındı; grup şirketleri KAP'ta manipülatif işlemin tarafı olmadıklarını açıkladı, gözaltının sonucu okunan kaynaklarda yok. Varlıkların yaklaşık üçte ikisi aynı holdingin kontrolündeki Ufuk Yatırım'ın paylarında duruyor.",
+   "en": "Fails: Trustworthy management cannot be shown, because Enver Çevik, who indirectly controls the company, was detained in a prosecutor's investigation into capital market transactions. Lydia Holding owns 64.89% of the shares, Çevik, the holding's chairman, owns 76.32% of the holding, and Group A shares, 3.15% of capital, carry 15 votes per share in board elections. Çevik gave a statement in the Istanbul Chief Public Prosecutor's fund investigation in September 2026 and was released, then was detained in November 2026; the group companies stated on KAP that they are not party to manipulative transactions, and the outcome of the detention is not in the sources read. About two thirds of assets sit in shares of Ufuk Yatırım, which is controlled by the same holding."
+  },
+  "sources": [
+   {
+    "t": "Lydia Yeşil Enerji: 30 Eylül 2026 ara dönem finansal tabloları ve dipnotları, KAP (27 Ekim 2026)",
+    "te": "Lydia Yeşil Enerji: interim financial statements and notes as of 30 September 2026, KAP (27 October 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328ca16c7de501a17dbb6dab1f8c",
+    "primary": true
+   },
+   {
+    "t": "KAP: Lydia Yeşil Enerji Kaynakları A.Ş. şirket genel bilgileri, pay grupları ve imtiyazlar (Aralık 2026)",
+    "te": "KAP: Lydia Yeşil Enerji Kaynakları A.Ş. company general information, share groups and privileges (December 2026)",
+    "u": "https://kap.org.tr/tr/sirket-bilgileri/genel/1687-lydia-yesil-enerji-kaynaklari-a-s",
+    "primary": true
+   },
+   {
+    "t": "Lydia Holding: 30 Eylül 2026 konsolide finansal tabloları ve dipnotları, KAP (9 Kasım 2026)",
+    "te": "Lydia Holding: consolidated financial statements and notes as of 30 September 2026, KAP (9 November 2026)",
+    "u": "https://kap.org.tr/en/api/file/download/4028328ca17e4f5d01a1c0dd6c471329",
+    "primary": true
+   },
+   {
+    "t": "Lydia Holding: 1 Ocak-30 Haziran 2026 faaliyet raporu, KAP (Ağustos 2026)",
+    "te": "Lydia Holding: activity report for 1 January-30 June 2026, KAP (August 2026)",
+    "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc4001a010208721327f",
+    "primary": true
+   },
+   {
+    "t": "Lydia Yeşil Enerji: Çankırı güneş santrallerinin makine ve ekipman değerleme raporu bildirimi, KAP (6 Şubat 2026)",
+    "te": "Lydia Yeşil Enerji: disclosure of the valuation report on machinery and equipment of the Çankırı solar plants, KAP (6 February 2026)",
+    "u": "https://kap.org.tr/en/api/BildirimPdf/1554105",
+    "primary": true
+   },
+   {
+    "t": "Borsacoo: LYDYE 2025 faaliyet raporu özeti, kurulu güç (Şubat 2026)",
+    "te": "Borsacoo: summary of the LYDYE 2025 annual report, installed capacity (February 2026)",
+    "u": "https://borsacoo.com/firma/LYDYE/faaliyet-raporlari?donem=2025-12",
+    "primary": false
+   },
+   {
+    "t": "Paratic: Lydia Holding Başkanı fon soruşturması kapsamında ifade verdi (23 Eylül 2026)",
+    "te": "Paratic: Lydia Holding chairman gave a statement in the fund investigation (23 September 2026)",
+    "u": "https://paratic.com/lydia-holding-baskani-fon-sorusturmasi-kapsaminda-ifade-verdi/",
+    "primary": false
+   },
+   {
+    "t": "Paratic (AA): Fon soruşturmasında Lydia Holding Başkanı Enver Çevik gözaltına alındı (9 Kasım 2026)",
+    "te": "Paratic (AA): Lydia Holding chairman Enver Çevik detained in the fund investigation (9 November 2026)",
+    "u": "https://paratic.com/fon-sorusturmasinda-lydia-holding-baskani-enver-cevik-gozaltina-alindi/",
+    "primary": false
+   },
+   {
+    "t": "Cumhuriyet: Enver Çevik haberleri, gözaltı haberi başlığı (Aralık 2026)",
+    "te": "Cumhuriyet: Enver Çevik news listing, headline on the detention (December 2026)",
+    "u": "https://www.cumhuriyet.com.tr/haberleri/enver-cevik",
     "primary": false
    }
   ]
