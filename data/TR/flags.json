@@ -4209,6 +4209,23 @@
      "primary": false
     }
    ]
+  },
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2024-09-25",
+   "until": null,
+   "per": null,
+   "tr": "SPK 25 Eylül 2024 tarihli 2024/49 sayılı bülteninde Fuzul GYO'ya 1.944.578 TL idari para cezası verdi: halka arzdan elde edilen fon, fon kullanım yeri raporunda belirtilen alanların dışında kullanıldı ve izahnamedeki bilgiler yanıltıcı hale geldi. Aynı kararla iki gerçek kişiye de aynı tutarda ceza verildi; bülten bu kişilerin görevini yazmıyor.",
+   "en": "In its bulletin 2024/49 of 25 September 2024 the CMB fined Fuzul GYO 1,944,578 TL: the proceeds of the public offering were used outside the areas stated in the use-of-proceeds report, which made the information in the prospectus misleading. Two individuals were fined the same amount in the same decision; the bulletin does not state their roles.",
+   "sources": [
+    {
+     "t": "SPK Haftalık Bülteni 2024/49 (25 Eylül 2024)",
+     "te": "CMB Weekly Bulletin 2024/49 (25 September 2024)",
+     "u": "https://spk.gov.tr/data/66f44b928f95db06f8018a36/2024-49.pdf",
+     "primary": true
+    }
+   ]
   }
  ],
  "ARMGD": [
@@ -5178,6 +5195,87 @@
      "te": "KAP: Fenerbahçe Futbol A.Ş. consolidated financial statements and auditor's opinion for 1 June 2025 - 31 May 2026 (10 August 2026)",
      "u": "https://kap.org.tr/tr/api/BildirimPdf/1647222",
      "primary": true
+    }
+   ]
+  }
+ ],
+ "TSKB": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-02-03",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (PwC) 3 Şubat 2026 tarihli raporunda 31 Aralık 2025 konsolide olmayan finansal tablolarına sınırlı olumlu (şartlı) görüş verdi; dayanak, 1,1 milyar TL serbest karşılık. 28 Ekim 2026 tarihli sınırlı denetim raporunda 30 Eylül 2026 tabloları için de şartlı sonuç bildirildi: geçmiş yıllarda ayrılan 1,1 milyar TL serbest karşılık dönemde iptal edilip kâra yazıldı.",
+   "en": "In its report of 3 February 2026 the independent auditor (PwC) gave a qualified opinion on the unconsolidated financial statements at 31 December 2025; the basis is a free provision of 1.1 billion TL. The limited review report of 28 October 2026 also gave a qualified conclusion on the 30 September 2026 statements: the 1.1 billion TL free provision set aside in earlier years was reversed in the period and booked as profit.",
+   "sources": [
+    {
+     "t": "TSKB: 31 Aralık 2025 konsolide olmayan finansal tablolar ve bağımsız denetçi raporu (3 Şubat 2026)",
+     "te": "TSKB: unconsolidated financial statements and independent auditor's report at 31 December 2025 (3 February 2026)",
+     "u": "https://www.tskb.com.tr/uploads/file/tskb-solo-31122025.pdf",
+     "primary": true
+    },
+    {
+     "t": "TSKB: 30 Eylül 2026 konsolide olmayan finansal rapor ve sınırlı denetim raporu (28 Ekim 2026)",
+     "te": "TSKB: unconsolidated financial report and limited review report at 30 September 2026 (28 October 2026)",
+     "u": "https://tskb.com.tr/uploads/file/tskb-solo-30092026.pdf",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "ICBCT": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-08-13",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (Güney Bağımsız Denetim) 13 Ağustos 2026 tarihli sınırlı denetim raporunda 30 Haziran 2026 ara dönem finansal tabloları için sınırlı olumlu (şartlı) sonuç bildirdi; dayanak, yurt içi asgari kurumlar vergisinden doğan 206 milyon TL ertelenmiş vergi gelirinin 30 Haziran 2025 dönemi yerine 31 Aralık 2024 kâr veya zarar tablosuna yazılması. Aynı denetçi 27 Şubat 2026 tarihli raporunda 31 Aralık 2025 konsolide tablolarına da aynı nedenle sınırlı olumlu görüş vermişti.",
+   "en": "In its limited review report of 13 August 2026 the independent auditor (Güney Bağımsız Denetim) gave a qualified conclusion on the interim financial statements at 30 June 2026; the basis is that 206 million TL of deferred tax income arising from the domestic minimum corporate tax was recognised in the profit or loss statement for 31 December 2024 instead of the period ended 30 June 2025. The same auditor had given a qualified opinion on the consolidated statements at 31 December 2025 for the same reason in its report of 27 February 2026.",
+   "sources": [
+    {
+     "t": "KAP: ICBC Turkey Bank 30 Haziran 2026 konsolide olmayan finansal rapor ve sınırlı denetim raporu (13 Ağustos 2026)",
+     "te": "KAP: ICBC Turkey Bank unconsolidated financial report and limited review report at 30 June 2026 (13 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1649463",
+     "primary": true
+    },
+    {
+     "t": "KAP: ICBC Turkey Bank 30 Haziran 2026 konsolide finansal tablolar ve sınırlı denetim raporu (13 Ağustos 2026)",
+     "te": "KAP: ICBC Turkey Bank consolidated financial statements and limited review report at 30 June 2026 (13 August 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328d9f52dddc019ffbb4f9b14539",
+     "primary": true
+    },
+    {
+     "t": "ICBC Turkey Bank: 31 Aralık 2025 konsolide finansal tablolar, dipnotlar ve bağımsız denetçi raporu (27 Şubat 2026)",
+     "te": "ICBC Turkey Bank: consolidated financial statements, notes and independent auditor's report at 31 December 2025 (27 February 2026)",
+     "u": "https://www.icbc.com.tr/tr/images/pdf/31.12.2025_ICBC%20Turkey%20A.Ş.%20%20Konsolide%20FT%20ve%20Dipnotlar%2031.12.2025_Final.pdf",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "DGGYO": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2026-05-15",
+   "until": null,
+   "per": null,
+   "tr": "SPK, Mayıs 2026'da yayımlanan 2026/31 sayılı bülteninde Doğuş GYO'ya 354.803,96 TL idari para cezası verdi: bağımsızlık niteliğini 26 Haziran 2024'te yitiren bir yönetim kurulu üyesi 26 Mart 2025'e kadar bağımsız üye olarak görevde kaldı (Kurumsal Yönetim İlkeleri 4.3.6). Aynı tutarda ceza o üyeye de verildi. Bülten doğrudan okunmadı; bilgi şirketin dokuz aylık faaliyet raporundan ve haberden alındı.",
+   "en": "In its bulletin 2026/31, published in May 2026, the CMB fined Doğuş GYO 354,803.96 TL: a board member who lost independent status on 26 June 2024 stayed on as an independent member until 26 March 2025 (Corporate Governance Principle 4.3.6). The member was fined the same amount. The bulletin was not read directly; the information comes from the company's nine-month activity report and a news report.",
+   "sources": [
+    {
+     "t": "Doğuş GYO: 1 Ocak - 30 Eylül 2026 yönetim kurulu faaliyet raporu (6 Kasım 2026)",
+     "te": "Doğuş GYO: board of directors' activity report for 1 January - 30 September 2026 (6 November 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328da17e515f01a1b0f9788e5304",
+     "primary": true
+    },
+    {
+     "t": "Rota Borsa: SPK'dan 4 şirket ve 6 kişiye ceza kararı (15 Mayıs 2026)",
+     "te": "Rota Borsa: CMB fines 4 companies and 6 individuals (15 May 2026)",
+     "u": "https://rotaborsa.com/spkdan-4-sirket-ve-6-kisiye-ceza-karari/",
+     "primary": false
     }
    ]
   }
