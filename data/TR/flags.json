@@ -4980,5 +4980,206 @@
     }
    ]
   }
+ ],
+ "QNBTR": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-02-04",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (Güney Bağımsız Denetim) 31 Aralık 2025 finansal tablolarına 4 Şubat 2026 tarihli raporunda sınırlı olumlu (şartlı) görüş verdi; dayanak, muhasebe standardının ölçütlerini karşılamayan 4,0 milyar TL serbest karşılık. 2024 görüşü de aynı nedenle şartlıydı.",
+   "en": "In its report of 4 February 2026 the independent auditor (Güney Bağımsız Denetim) gave a qualified opinion on the 31 December 2025 financial statements; the basis is a free provision of 4.0 billion TL that does not meet the accounting standard's criteria. The 2024 opinion was qualified for the same reason.",
+   "sources": [
+    {
+     "t": "QNB Bank A.Ş. 31 Aralık 2025 konsolide olmayan finansal tablolar ve bağımsız denetçi raporu (4 Şubat 2026)",
+     "te": "QNB Bank A.Ş. unconsolidated financial statements and auditor's report, 31 December 2025 (4 February 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328c9b82727b019c2917b29d42b0",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "TURSG": [
+  {
+   "k": "other",
+   "sev": "out",
+   "date": "2026-10-24",
+   "until": null,
+   "per": null,
+   "tr": "Genel müdür Taha Çakmak 15 Ekim 2026'da istifa etti ve İstanbul Cumhuriyet Başsavcılığı'nın fon soruşturmasında tutuklandı; eski bir genel müdür yardımcısı da tutuklu. Şirket 30 Ekim 2026'da, SEDDK denetimi sonrası finansal yatırımları için 16,3 milyar TL karşılık ayırdığını açıkladı ve 13 Kasım 2026'da 1,6 milyar TL fon kazancını TMSF'ye iade etti. Bilgiler haberlerden alındı; KAP bildirimleri doğrudan okunmadı.",
+   "en": "General manager Taha Çakmak resigned on 15 October 2026 and was arrested in the Istanbul Chief Public Prosecutor's fund investigation; a former deputy general manager is also under arrest. On 30 October 2026 the company announced a provision of 16.3 billion TL on its financial investments following an audit by the insurance regulator (SEDDK), and on 13 November 2026 it returned 1.6 billion TL of fund gains to the TMSF. The information comes from news reports; the KAP disclosures were not read directly.",
+   "sources": [
+    {
+     "t": "Evrensel: Türkiye Sigorta eski genel müdürü Taha Çakmak tutuklandı (24 Ekim 2026)",
+     "te": "Evrensel: former Türkiye Sigorta general manager Taha Çakmak arrested (24 October 2026)",
+     "u": "https://www.evrensel.net/haber/6006446/gecen-hafta-istifa-etmisti-turkiye-sigorta-eski-genel-muduru-taha-cakmak-tutuklandi",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Türkiye Sigorta'dan KAP açıklaması, 16,3 milyar TL karşılık ayrıldı (30 Ekim 2026)",
+     "te": "CNBC-e: Türkiye Sigorta KAP statement, 16.3 billion TL provision (30 October 2026)",
+     "u": "https://www.cnbce.com/borsa/turkiye-sigortadan-kap-aciklamasi-163-milyar-tl-karsilik-ayrildi-h40610",
+     "primary": false
+    },
+    {
+     "t": "NTV: Türkiye Sigorta fon kazancını TMSF'ye iade etti (13 Kasım 2026)",
+     "te": "NTV: Türkiye Sigorta returns fund gains to the TMSF (13 November 2026)",
+     "u": "https://www.ntv.com.tr/turkiye/turkiye-sigorta-fon-kazancini-tmsfye-iade-etti-1750763",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "CLEBI": [
+  {
+   "k": "related",
+   "sev": "out",
+   "date": "2026-03-11",
+   "until": null,
+   "per": null,
+   "tr": "Bağlı ortaklıklar ana ortak Çelebi Havacılık Holding'e kredi kullandırdı: 31 Aralık 2025'te bu alacak 354 milyon TL kısa, 1,07 milyar TL uzun vadeliydi (faiz %5,65, vade 12 Haziran 2029; 2025 konsolide finansal tablolar, dipnot 9 ve 31). Kredi faizli ve vadelidir; yine de şirketin parası kontrol eden ortağa aktarılmıştır.",
+   "en": "Subsidiaries lent money to the parent, Çelebi Havacılık Holding: at 31 December 2025 the receivable was 354 million TL short-term and 1.07 billion TL long-term (interest 5.65%, maturity 12 June 2029; 2025 consolidated financial statements, notes 9 and 31). The loan bears interest and has a maturity; even so, company money has been moved to the controlling shareholder.",
+   "sources": [
+    {
+     "t": "Çelebi Hava Servisi 2025 konsolide finansal tabloları ve denetçi raporu (11 Mart 2026)",
+     "te": "Çelebi Hava Servisi 2025 consolidated financial statements and auditor's report (11 March 2026)",
+     "u": "https://storage.fintables.com/media/uploads/kap-attachments/CLEBI%2031.12.2025%20TR%20Konsolide.pdf",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "KCAER": [
+  {
+   "k": "sanction",
+   "sev": "out",
+   "date": "2025-08-21",
+   "until": null,
+   "per": null,
+   "tr": "SPK 21 Ağustos 2025 tarihli 2025/45 sayılı bülteninde Kocaer Çelik'e, yanlış, yanıltıcı ve eksik özel durum açıklamaları nedeniyle 739.534,41 TL idari para cezası verdi. Tutar ve gerekçe haberden alındı; bülten numarası ve tarihi şirketin genel kurul gündemindeki rücu maddesiyle tutuyor. Bülten doğrudan okunmadı.",
+   "en": "In its bulletin 2025/45 of 21 August 2025 the CMB fined Kocaer Çelik 739,534.41 TL for incorrect, misleading and incomplete material event disclosures. The amount and reason come from a news report; the bulletin number and date match the recourse item on the company's general assembly agenda. The bulletin was not read directly.",
+   "sources": [
+    {
+     "t": "Rota Borsa: SPK'dan Kocaer Çelik'e idari para cezası (Ağustos 2025)",
+     "te": "Rota Borsa: Capital Markets Board fines Kocaer Çelik (August 2025)",
+     "u": "https://rotaborsa.com/?p=352816",
+     "primary": false
+    },
+    {
+     "t": "KAP: Kocaer Çelik genel kurul bildirimi, 2025 olağan genel kurul gündemi (4 Haziran 2026)",
+     "te": "KAP: Kocaer Çelik general meeting notice, agenda of the 2025 ordinary meeting (4 June 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1613105",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "ALBRK": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-02-13",
+   "until": null,
+   "per": null,
+   "tr": "Bağımsız denetçi (PwC) 13 Şubat 2026 tarihli raporunda 2025 konsolide finansal tablolarına şartlı görüş verdi; dayanak, serbest karşılıklardır (7,3 milyar TL'nin iptali ve 1,85 milyar TL'nin yeniden ayrılması).",
+   "en": "In its report of 13 February 2026 the independent auditor (PwC) gave a qualified opinion on the 2025 consolidated financial statements; the basis is free provisions (the reversal of 7.3 billion TL and the re-booking of 1.85 billion TL).",
+   "sources": [
+    {
+     "t": "Albaraka Türk: 31 Aralık 2025 konsolide bağımsız denetim raporu (13 Şubat 2026)",
+     "te": "Albaraka Türk: consolidated independent audit report at 31 December 2025 (13 February 2026)",
+     "u": "https://www.albaraka.com.tr/documents/yatirimci-iliskileri/bagimsiz-denetim-raporlari/konsolide/2026-2030/albaraka-turk-31.12.2025-eng-kons.pdf",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "OZKGY": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-08-17",
+   "until": null,
+   "per": null,
+   "tr": "Denetçi (BDO Denet) 17 Ağustos 2026 tarihli sınırlı denetim raporunda 1 Ocak - 30 Haziran 2026 tabloları için şartlı sonuç bildirdi: ertelenmiş vergi %30 yerine %10 ile hesaplandığı için ertelenmiş vergi yükümlülüğü 6.014.352.443 TL eksik, geçmiş yıl kârları 8.234.069.762 TL fazla gösterildi. Bu bir sınırlı denetim sonucudur; 2025 yıllık denetim görüşü okunmadı.",
+   "en": "In its review report of 17 August 2026 the auditor (BDO Denet) gave a qualified conclusion on the statements for 1 January - 30 June 2026: because deferred tax was computed at 10% instead of 30%, the deferred tax liability is understated by 6,014,352,443 TL and retained earnings overstated by 8,234,069,762 TL. This is a review conclusion; the 2025 annual audit opinion was not read.",
+   "sources": [
+    {
+     "t": "Özak GYO ara dönem faaliyet raporu ve sınırlı denetim raporu, 1 Ocak - 30 Haziran 2026 (KAP)",
+     "te": "Özak REIT interim activity report and review report, 1 January - 30 June 2026 (KAP)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc3f01a0115be8e54160",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "BTCIM": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-02-20",
+   "until": null,
+   "per": null,
+   "tr": "Denetçi 20 Şubat 2026'da 2025 konsolide finansal tablolarına şartlı (sınırlı olumlu) görüş verdi; 7 Nisan 2026 tarihli faaliyet raporu denetçi raporu da şartlı. Gerekçe: Batıçim Enerji'nin imtiyaza bağlı maddi olmayan varlıklarının geri kazanılabilir tutarı belirlenmedi.",
+   "en": "On 20 February 2026 the auditor gave a qualified opinion on the 2025 consolidated financial statements; the auditor's report on the annual report of 7 April 2026 is also qualified. Reason: the recoverable amount of Batıçim Enerji's concession-related intangible assets was not determined.",
+   "sources": [
+    {
+     "t": "KAP bildirimi 1587279: 2025 faaliyet raporu ve denetçi raporu (7 Nisan 2026)",
+     "te": "KAP disclosure 1587279: 2025 annual report and auditor's report (7 April 2026)",
+     "u": "https://kap.org.tr/en/api/BildirimPdf/1587279",
+     "primary": true
+    },
+    {
+     "t": "Batıçim 2025 faaliyet raporu (KAP eki, 7 Nisan 2026)",
+     "te": "Batıçim 2025 annual report (KAP attachment, 7 April 2026)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328c9d4a029c019d6913dca77fda",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "GSRAY": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-08-10",
+   "until": null,
+   "per": null,
+   "tr": "Denetçi 10 Ağustos 2026'da 31 Mayıs 2026 tablolarına şartlı (sınırlı olumlu) görüş verdi: Kulüp ve bağlı şirketlerinden 9.809.860.149 TL vadesiz, ticari olmayan alacağın tahsil edilebilirliği belirsiz. Rapor sürekliliğe ilişkin önemli belirsizliğe de dikkat çekiyor: kısa vadeli yükümlülükler dönen varlıkları 14.520.391.272 TL aşıyor.",
+   "en": "On 10 August 2026 the auditor gave a qualified opinion on the statements of 31 May 2026: the collectability of a non-trade receivable of 9,809,860,149 TL with no maturity from the Club and its affiliates is uncertain. The report also draws attention to a material uncertainty over going concern: current liabilities exceed current assets by 14,520,391,272 TL.",
+   "sources": [
+    {
+     "t": "KAP bildirimi 1647490: 1 Haziran 2025 - 31 Mayıs 2026 konsolide finansal rapor ve denetçi görüşü (10 Ağustos 2026)",
+     "te": "KAP disclosure 1647490: consolidated financial report and auditor's opinion, 1 June 2025 - 31 May 2026 (10 August 2026)",
+     "u": "https://kap.org.tr/en/api/BildirimPdf/1647490",
+     "primary": true
+    },
+    {
+     "t": "Galatasaray Sportif 31 Mayıs 2026 konsolide finansal tablolar ve dipnotlar (KAP eki)",
+     "te": "Galatasaray Sportif consolidated financial statements and notes, 31 May 2026 (KAP attachment)",
+     "u": "https://kap.org.tr/tr/api/file/download/4028328c9f52dc40019fed6966b849a3",
+     "primary": true
+    }
+   ]
+  }
+ ],
+ "FENER": [
+  {
+   "k": "audit",
+   "sev": "out",
+   "date": "2026-08-10",
+   "until": null,
+   "per": null,
+   "tr": "Denetçi (BDO Denet) 1 Haziran 2025 - 31 Mayıs 2026 konsolide tablolarına şartlı (sınırlı olumlu) görüş verdi (KAP, 10 Ağustos 2026): ilişkili taraftan 2.873.724.881 TL vadesiz ve karşılıksız alacağın tahsili konusunda görüş oluşturamadı. Rapor sürekliliğe ilişkin önemli belirsizliğe de dikkat çekiyor: kısa vadeli yükümlülükler dönen varlıkları 8.408.625.961 TL aşıyor.",
+   "en": "The auditor (BDO Denet) gave a qualified opinion on the consolidated statements for 1 June 2025 - 31 May 2026 (KAP, 10 August 2026): it could not form a view on the collection of an unsecured receivable of 2,873,724,881 TL with no maturity from a related party. The report also draws attention to a material uncertainty over going concern: current liabilities exceed current assets by 8,408,625,961 TL.",
+   "sources": [
+    {
+     "t": "KAP: Fenerbahçe Futbol A.Ş. 1 Haziran 2025 - 31 Mayıs 2026 konsolide finansal tabloları ve denetçi görüşü (10 Ağustos 2026)",
+     "te": "KAP: Fenerbahçe Futbol A.Ş. consolidated financial statements and auditor's opinion for 1 June 2025 - 31 May 2026 (10 August 2026)",
+     "u": "https://kap.org.tr/tr/api/BildirimPdf/1647222",
+     "primary": true
+    }
+   ]
+  }
  ]
 }
