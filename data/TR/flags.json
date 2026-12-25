@@ -4918,5 +4918,67 @@
     }
    ]
   }
+ ],
+ "ANGEN": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-25",
+   "until": "2027-01-22",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Anatolia Tanı ve Biyoteknoloji paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 25 Aralık 2026'da başladı, 22 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Anatolia Tanı ve Biyoteknoloji shares are under a short-selling and margin-trading ban; the measure started on 25 December 2026 and runs until the end of the session on 22 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan iki hisseye açığa satış ve kredili işlem yasağı (24 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul bans short selling and margin trading in two shares (24 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44783",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul iki hisse için tedbir kararı aldı (24 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul decides measures on two shares (24 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbul-iki-hisse-icin-tedbir-karari-aldi-haber-182393",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan iki hisseye bir aylık işlem yasağı (24 Aralık 2026)",
+     "te": "CNBC-e: one-month trading restriction on two shares from Borsa Istanbul (24 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-bir-aylik-islem-yasagi-h44799",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "VEYAS": [
+  {
+   "k": "measure",
+   "sev": "warn",
+   "date": "2026-12-25",
+   "until": "2027-01-22",
+   "per": null,
+   "tr": "Borsa İstanbul VBTS kapsamında Türker Vangölü Enerji paylarında açığa satış ve kredili işlem yasağı uyguluyor; tedbir 25 Aralık 2026'da başladı, 22 Ocak 2027 seans sonuna kadar sürer.",
+   "en": "Under Borsa Istanbul's VBTS, Türker Vangölü Enerji shares are under a short-selling and margin-trading ban; the measure started on 25 December 2026 and runs until the end of the session on 22 January 2027.",
+   "sources": [
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan iki hisseye açığa satış ve kredili işlem yasağı (24 Aralık 2026)",
+     "te": "CNBC-e: Borsa Istanbul bans short selling and margin trading in two shares (24 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44783",
+     "primary": false
+    },
+    {
+     "t": "Borsamatik: Borsa İstanbul iki hisse için tedbir kararı aldı (24 Aralık 2026)",
+     "te": "Borsamatik: Borsa Istanbul decides measures on two shares (24 December 2026)",
+     "u": "https://www.borsamatik.com.tr/borsa-istanbul-iki-hisse-icin-tedbir-karari-aldi-haber-182393",
+     "primary": false
+    },
+    {
+     "t": "CNBC-e: Borsa İstanbul'dan iki hisseye bir aylık işlem yasağı (24 Aralık 2026)",
+     "te": "CNBC-e: one-month trading restriction on two shares from Borsa Istanbul (24 December 2026)",
+     "u": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-bir-aylik-islem-yasagi-h44799",
+     "primary": false
+    }
+   ]
+  }
  ]
 }
