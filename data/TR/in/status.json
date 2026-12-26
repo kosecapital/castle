@@ -1,6 +1,6 @@
 {
  "cc": "TR",
- "fetched": "2026-12-25T04:36:20Z",
+ "fetched": "2026-12-26T08:31:10Z",
  "errors": [],
  "source": "İş Yatırım: temel değerler ve oranlar",
  "market": "turkey",
@@ -9,21 +9,21 @@
  "excluded": {},
  "cur": "TRY",
  "pcur": "TRY",
- "price_date": "2026-12-24",
+ "price_date": "2026-12-25",
  "periods": {
   "9/2026": 596,
   "6/2026": 26,
   "3/2026": 7
  },
- "implied_fx": 51.507,
- "pe_filled_pct": 45.8,
+ "implied_fx": 51.549,
+ "pe_filled_pct": 45.9,
  "top5": [
   {
    "c": "ASELS",
    "n": "Aselsan",
-   "p": 365.25,
-   "m": 1665540.0,
-   "pe": 34.3,
+   "p": 364.25,
+   "m": 1660980.0,
+   "pe": 34.2,
    "pb": 5.0,
    "per": "9/2026"
   },
@@ -39,26 +39,26 @@
   {
    "c": "TUPRS",
    "n": "Tüpraş",
-   "p": 348.25,
-   "m": 671006.6,
-   "pe": 5.2,
+   "p": 345.25,
+   "m": 665226.2,
+   "pe": 5.1,
    "pb": 1.3,
    "per": "9/2026"
   },
   {
    "c": "GARAN",
    "n": "Garanti Bankası",
-   "p": 140.7,
-   "m": 590940.0,
-   "pe": 4.8,
+   "p": 139.7,
+   "m": 586740.0,
+   "pe": 4.7,
    "pb": 1.1,
    "per": "9/2026"
   },
   {
    "c": "ENKAI",
    "n": "Enka İnşaat",
-   "p": 79.0,
-   "m": 474000.0,
+   "p": 78.8,
+   "m": 472800.0,
    "pe": 11.7,
    "pb": 1.1,
    "per": "9/2026"
@@ -66,7 +66,7 @@
  ],
  "fin": {
   "have": 581,
-  "fetched": 1,
+  "fetched": 0,
   "failed": [
    [
     "DOCO",
@@ -79,609 +79,38 @@
   ],
   "failed_n": 2
  },
- "fin_sample": {
-  "KAYSE": [
-   [
-    "1A",
-    "Dönen Varlıklar"
-   ],
-   [
-    "1AA",
-    "  Nakit ve Nakit Benzerleri"
-   ],
-   [
-    "1AB",
-    "  Finansal Yatırımlar"
-   ],
-   [
-    "1AC",
-    "  Ticari Alacaklar"
-   ],
-   [
-    "1AD",
-    "  Finans Sektörü Faaliyetlerinden Alacaklar"
-   ],
-   [
-    "1AE",
-    "  Diğer Alacaklar"
-   ],
-   [
-    "1AEA",
-    "  Müşteri Sözleşmelerinden Doğan Varlıklar"
-   ],
-   [
-    "1AF",
-    "  Stoklar"
-   ],
-   [
-    "1AG",
-    "  Canlı Varlıklar"
-   ],
-   [
-    "1AH",
-    "  Diğer Dönen Varlıklar"
-   ],
-   [
-    "1AI",
-    "    (Ara Toplam)"
-   ],
-   [
-    "1AJ",
-    "  Satış Amacıyla Elde Tutulan Duran Varlıklar"
-   ],
-   [
-    "1AK",
-    "Duran Varlıklar"
-   ],
-   [
-    "1B",
-    "  Ticari Alacaklar"
-   ],
-   [
-    "1BA",
-    "  Finans Sektörü Faaliyetlerinden Alacaklar"
-   ],
-   [
-    "1BB",
-    "  Diğer Alacaklar"
-   ],
-   [
-    "1BBA",
-    "  Müşteri Sözleşmelerinden Doğan Varlıklar"
-   ],
-   [
-    "1BC",
-    "  Finansal Yatırımlar"
-   ],
-   [
-    "1BD",
-    "  Özkaynak Yöntemiyle Değerlenen Yatırımlar"
-   ],
-   [
-    "1BE",
-    "  Canlı Varlıklar"
-   ],
-   [
-    "1BF",
-    "  Yatırım Amaçlı Gayrimenkuller"
-   ],
-   [
-    "1BFA",
-    "  Stoklar"
-   ],
-   [
-    "1BFAA",
-    "  Kullanım Hakkı Varlıkları"
-   ],
-   [
-    "1BG",
-    "  Maddi Duran Varlıklar"
-   ],
-   [
-    "1BGA",
-    "  Şerefiye"
-   ],
-   [
-    "1BH",
-    "  Maddi Olmayan Duran Varlıklar"
-   ],
-   [
-    "1BJ",
-    "  Ertelenmiş Vergi Varlığı"
-   ],
-   [
-    "1BK",
-    "  Diğer Duran Varlıklar"
-   ],
-   [
-    "1BL",
-    "TOPLAM VARLIKLAR"
-   ],
-   [
-    "1BM",
-    "KAYNAKLAR"
-   ],
-   [
-    "2A",
-    "Kısa Vadeli Yükümlülükler"
-   ],
-   [
-    "2AA",
-    "  Finansal Borçlar"
-   ],
-   [
-    "2AAG",
-    "  Diğer Finansal Yükümlülükler"
-   ],
-   [
-    "2AAGAA",
-    "  Ticari Borçlar"
-   ],
-   [
-    "2AAGAB",
-    "  Diğer Borçlar"
-   ],
-   [
-    "2AAGAC",
-    "  Müşteri Söz. Doğan Yük."
-   ],
-   [
-    "2AAGB",
-    "  Finans Sektörü Faaliyetlerinden Borçlar"
-   ],
-   [
-    "2AAGC",
-    "  Devlet Teşvik ve Yardımları"
-   ],
-   [
-    "2AAGCA",
-    "  Ertelenmiş Gelirler (Müşteri Söz. Doğan Yük. Dış.Kal.)"
-   ],
-   [
-    "2AAGD",
-    "  Dönem Karı Vergi Yükümlülüğü"
-   ],
-   [
-    "2AAGE",
-    "  Borç Karşılıkları"
-   ],
-   [
-    "2AAGF",
-    "  Diğer Kısa Vadeli Yükümlülükler"
-   ],
-   [
-    "2AAGG",
-    "    (Ara Toplam)"
-   ],
-   [
-    "2AAGH",
-    "  Satış Amaçlı Elde Tutulan Duran Varlıklara İlişkin Yükümlülükler"
-   ],
-   [
-    "2B",
-    "Uzun Vadeli Yükümlülükler"
-   ],
-   [
-    "2BA",
-    "  Finansal Borçlar"
-   ],
-   [
-    "2BB",
-    "  Diğer Finansal Yükümlülükler"
-   ],
-   [
-    "2BBA",
-    "  Ticari Borçlar"
-   ],
-   [
-    "2BBB",
-    "  Diğer Borçlar"
-   ],
-   [
-    "2BBBA",
-    "  Müşteri Söz.Doğan Yük."
-   ],
-   [
-    "2BC",
-    "  Finans Sektörü Faaliyetlerinden Borçlar"
-   ],
-   [
-    "2BD",
-    "  Devlet Teşvik ve Yardımları"
-   ],
-   [
-    "2BDA",
-    "  Ertelenmiş Gelirler (Müşteri Söz.Doğan Yük. Dış.Kal.)"
-   ],
-   [
-    "2BE",
-    "    Uzun vadeli karşılıklar"
-   ],
-   [
-    "2BF",
-    "  Çalışanlara Sağlanan Faydalara İliş.Karş."
-   ],
-   [
-    "2BG",
-    "  Ertelenmiş Vergi Yükümlülüğü"
-   ],
-   [
-    "2BH",
-    "  Diğer Uzun Vadeli Yükümlülükler"
-   ],
-   [
-    "2N",
-    "Özkaynaklar"
-   ],
-   [
-    "2O",
-    "  Ana Ortaklığa Ait Özkaynaklar"
-   ],
-   [
-    "2OA",
-    "  Ödenmiş Sermaye"
-   ],
-   [
-    "2OC",
-    "  Karşılıklı İştirak Sermayesi Düzeltmesi (-)"
-   ],
-   [
-    "2OCA",
-    "  Hisse Senedi İhraç Primleri"
-   ],
-   [
-    "2OCB",
-    "  Değer Artış Fonları"
-   ],
-   [
-    "2OCC",
-    "  Yabancı Para Çevrim Farkları"
-   ],
-   [
-    "2OCD",
-    "  Kardan Ayrılan Kısıtlanmış Yedekler"
-   ],
-   [
-    "2OCE",
-    "  Geçmiş Yıllar Kar/Zararları"
-   ],
-   [
-    "2OCF",
-    "  Dönem Net Kar/Zararı"
-   ],
-   [
-    "2OD",
-    "  Diğer Özsermaye Kalemleri"
-   ],
-   [
-    "2ODA",
-    "  Azınlık Payları"
-   ],
-   [
-    "2ODB",
-    "TOPLAM KAYNAKLAR"
-   ],
-   [
-    "3B",
-    "Sürdürülen Faaliyetler"
-   ],
-   [
-    "3C",
-    "Satış Gelirleri"
-   ],
-   [
-    "3CA",
-    "Satışların Maliyeti (-)"
-   ],
-   [
-    "3CAA",
-    "Ticari Faaliyetlerden Diğer Kar (Zarar)"
-   ],
-   [
-    "3CAB",
-    "Ticari Faaliyetlerden Brüt Kar (Zarar)"
-   ],
-   [
-    "3CAC",
-    "Faiz, Ücret, Prim, Komisyon ve Diğer Gelirler"
-   ],
-   [
-    "3CAD",
-    "Faiz, Ücret, Prim, Komisyon ve Diğer Giderler (-)"
-   ],
-   [
-    "3CAE",
-    "Finans Sektörü Faaliyetlerinden Diğer Kar (Zarar)"
-   ],
-   [
-    "3CAF",
-    "Finans Sektörü Faaliyetlerinden Brüt Kar (Zarar)"
-   ],
-   [
-    "3CB",
-    "Diğer Gelir ve Giderler"
-   ],
-   [
-    "3D",
-    "BRÜT KAR (ZARAR)"
-   ],
-   [
-    "3DA",
-    "Pazarlama, Satış ve Dağıtım Giderleri (-)"
-   ],
-   [
-    "3DB",
-    "Genel Yönetim Giderleri (-)"
-   ],
-   [
-    "3DC",
-    "Araştırma ve Geliştirme Giderleri (-)"
-   ],
-   [
-    "3DD",
-    "Diğer Faaliyet Gelirleri"
-   ],
-   [
-    "3DE",
-    "Diğer Faaliyet Giderleri (-)"
-   ],
-   [
-    "3DEA",
-    "Faaliyet Karı Öncesi Diğer Gelir ve Giderler"
-   ],
-   [
-    "3DF",
-    "FAALİYET KARI (ZARARI)"
-   ],
-   [
-    "3H",
-    "Net Faaliyet Kar/Zararı"
-   ],
-   [
-    "3HA",
-    "  Yatırım Faaliyetlerinden Gelirler"
-   ],
-   [
-    "3HAA",
-    "  Yatırım Faaliyetlerinden Giderler (-)"
-   ],
-   [
-    "3HAB",
-    "  Diğer Gelir ve Giderler"
-   ],
-   [
-    "3HAC",
-    "Özkaynak Yöntemiyle Değerlenen Yatırımların Kar/Zararlarındaki Paylar"
-   ],
-   [
-    "3HACA",
-    "Finansman Gideri Öncesi Faaliyet Karı/Zararı"
-   ],
-   [
-    "3HB",
-    "(Esas Faaliyet Dışı) Finansal Gelirler"
-   ],
-   [
-    "3HC",
-    "(Esas Faaliyet Dışı) Finansal Giderler (-)"
-   ],
-   [
-    "3HCA",
-    "Vergi Öncesi Diğer Gelir ve Giderler"
-   ],
-   [
-    "3I",
-    "SÜRDÜRÜLEN FAALİYETLER VERGİ ÖNCESİ KARI (ZARARI)"
-   ],
-   [
-    "3IA",
-    "Sürdürülen Faaliyetler Vergi Geliri (Gideri)"
-   ],
-   [
-    "3IB",
-    "  Dönem Vergi Geliri (Gideri)"
-   ],
-   [
-    "3IC",
-    "  Ertelenmiş Vergi Geliri (Gideri)"
-   ],
-   [
-    "3ID",
-    "  Diğer Vergi Geliri (Gideri)"
-   ],
-   [
-    "3J",
-    "SÜRDÜRÜLEN FAALİYETLER DÖNEM KARI/ZARARI"
-   ],
-   [
-    "3K",
-    "DURDURULAN FAALİYETLER"
-   ],
-   [
-    "3KA",
-    "Durdurulan Faaliyetler Vergi Sonrası Dönem Karı (Zararı)"
-   ],
-   [
-    "3L",
-    "DÖNEM KARI (ZARARI)"
-   ],
-   [
-    "3LA",
-    "Dönem Kar/Zararının Dağılımı"
-   ],
-   [
-    "3LB",
-    "Azınlık Payları"
-   ],
-   [
-    "3Z",
-    "Ana Ortaklık Payları"
-   ],
-   [
-    "3ZD",
-    "Hisse Başına Kazanç"
-   ],
-   [
-    "3ZE",
-    "Seyreltilmiş Hisse Başına Kazanç"
-   ],
-   [
-    "3ZF",
-    "Sürdürülen Faaliyetlerden Hisse Başına Kazanç"
-   ],
-   [
-    "3ZG",
-    "Sürdürülen Faaliyetlerden Seyreltilmiş Hisse Başına Kazanç"
-   ],
-   [
-    "4B",
-    "Amortisman Giderleri"
-   ],
-   [
-    "4BA",
-    "Kıdem Tazminatı"
-   ],
-   [
-    "4BB",
-    "Finansman Giderleri"
-   ],
-   [
-    "4BC",
-    "Yurtiçi Satışlar"
-   ],
-   [
-    "4BD",
-    "Yurtdışı Satışlar"
-   ],
-   [
-    "4BE",
-    "Net Yabancı Para Pozisyonu"
-   ],
-   [
-    "4BEA",
-    "Parasal net yabancı para varlık/(yükümlülük) pozisyonu"
-   ],
-   [
-    "4BEB",
-    "Net YPP (Hedge Dahil)"
-   ],
-   [
-    "4C",
-    " İşletme Faaliyetlerinden Kaynaklanan Net Nakit"
-   ],
-   [
-    "4CA",
-    " Düzeltme Öncesi Kar"
-   ],
-   [
-    "4CAA",
-    " Düzeltmeler:"
-   ],
-   [
-    "4CAB",
-    "  Amortisman & İtfa Payları"
-   ],
-   [
-    "4CAC",
-    "  Karşılıklardaki Değişim"
-   ],
-   [
-    "4CAD",
-    "  Diğer Gelir/ Gider"
-   ],
-   [
-    "4CAE",
-    " İşletme Sermayesinde Değişikler Öncesi Faaliyet Karı (+)"
-   ],
-   [
-    "4CAF",
-    "  İşletme Sermayesindeki Değişiklikler"
-   ],
-   [
-    "4CAG",
-    " Esas Faaliyet ile İlgili Oluşan Nakit (+)"
-   ],
-   [
-    "4CAH",
-    "  Diğer İşletme Faaliyetlerinden Nakit"
-   ],
-   [
-    "4CAI",
-    "  Sabit Sermaye Yatırımları"
-   ],
-   [
-    "4CAJ",
-    "  Diğer Yatırım Faaliyetlerinden Nakit"
-   ],
-   [
-    "4CAK",
-    " Yatırım Faaliyetlerinden Kaynaklanan Nakit"
-   ],
-   [
-    "4CB",
-    "Serbest Nakit Akım"
-   ],
-   [
-    "4CBA",
-    "Finansal Borçlardaki Değişim"
-   ],
-   [
-    "4CBB",
-    "Temettü Ödemeleri"
-   ],
-   [
-    "4CBC",
-    "Sermaye Artırımı"
-   ],
-   [
-    "4CBD",
-    "Diğer Finansman Faaliyetlerinden Nakit"
-   ],
-   [
-    "4CBE",
-    "Finansman Faaliyetlerden Kaynaklanan Nakit"
-   ],
-   [
-    "4CBF",
-    "Yab. Para Çev. Fark. Etk. Önc.Nak.Ve Nak. Benz. Net Artış/Azalış"
-   ],
-   [
-    "4CBG",
-    " Yab.ı Para Çevrim Fark. Nakit Ve Nakit Benz. Üzerindeki Etkisi"
-   ],
-   [
-    "4CBH",
-    " Diğer Nakit Girişi/Çıkışı"
-   ],
-   [
-    "4CBI",
-    "Nakit ve Benzerlerindeki Değişim"
-   ],
-   [
-    "4CBJ",
-    "Diğer Nakit ve Nakit Benzerlerindeki Artış"
-   ],
-   [
-    "4CBK",
-    "Dönem Başı Nakit Değerler"
-   ],
-   [
-    "4CBL",
-    "Dönem Sonu Nakit"
-   ]
-  ]
- },
+ "fin_sample": {},
  "ok": true,
  "warnings": [
   "Yahoo USDTRY: RuntimeError('Yahoo 429')"
  ],
  "prices": {
-  "have": 626,
-  "failed_n": 3,
+  "have": 621,
+  "failed_n": 8,
   "failed": [
+   [
+    "TRGYO",
+    "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.isyatirim.com.tr', port=443): Read timed out. (read timeout=25)\"))"
+   ],
+   [
+    "SASA",
+    "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.isyatirim.com.tr', port=443): Read timed out. (read timeout=25)\"))"
+   ],
    [
     "CITAS",
     "RuntimeError('boş yanıt')"
+   ],
+   [
+    "ISGYO",
+    "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.isyatirim.com.tr', port=443): Read timed out. (read timeout=25)\"))"
+   ],
+   [
+    "AYDEM",
+    "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.isyatirim.com.tr', port=443): Read timed out. (read timeout=25)\"))"
+   ],
+   [
+    "ARSAN",
+    "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
    ],
    [
     "LYDHO",
@@ -693,12 +122,12 @@
    ]
   ],
   "src": {
-   "isyatirim": 626
+   "isyatirim": 621
   },
   "sample": {
    "ASELS": {
     "how": {
-     "adj/fx": 1997
+     "adj/fx": 1998
     },
     "keys": [
      "DD_DEGER",
@@ -741,16 +170,16 @@
      "DOLAR_BAZLI_FIYAT": 1.0601
     },
     "last": {
-     "HGDG_TARIH": "24-12-2026",
-     "HGDG_KAPANIS": 365.25,
-     "HG_KAPANIS": 365.25,
-     "DD_DEGER": 51.5072,
-     "DOLAR_BAZLI_FIYAT": 7.0912
+     "HGDG_TARIH": "25-12-2026",
+     "HGDG_KAPANIS": 364.25,
+     "HG_KAPANIS": 364.25,
+     "DD_DEGER": 51.5492,
+     "DOLAR_BAZLI_FIYAT": 7.0661
     }
    },
    "QNBTR": {
     "how": {
-     "adj/fx": 1997
+     "adj/fx": 1998
     },
     "keys": [
      "DD_DEGER",
@@ -793,16 +222,16 @@
      "DOLAR_BAZLI_FIYAT": 1.089
     },
     "last": {
-     "HGDG_TARIH": "24-12-2026",
+     "HGDG_TARIH": "25-12-2026",
      "HGDG_KAPANIS": 132.4,
      "HG_KAPANIS": 132.4,
-     "DD_DEGER": 51.5072,
-     "DOLAR_BAZLI_FIYAT": 2.5705
+     "DD_DEGER": 51.5492,
+     "DOLAR_BAZLI_FIYAT": 2.5684
     }
    },
    "TUPRS": {
     "how": {
-     "adj/fx": 1997
+     "adj/fx": 1998
     },
     "keys": [
      "DD_DEGER",
@@ -845,15 +274,15 @@
      "DOLAR_BAZLI_FIYAT": 1.8212
     },
     "last": {
-     "HGDG_TARIH": "24-12-2026",
-     "HGDG_KAPANIS": 348.25,
-     "HG_KAPANIS": 348.25,
-     "DD_DEGER": 51.5072,
-     "DOLAR_BAZLI_FIYAT": 6.7612
+     "HGDG_TARIH": "25-12-2026",
+     "HGDG_KAPANIS": 345.25,
+     "HG_KAPANIS": 345.25,
+     "DD_DEGER": 51.5492,
+     "DOLAR_BAZLI_FIYAT": 6.6975
     }
    }
   },
-  "got": "2026-12-25",
-  "secs": 1884
+  "got": "2026-12-26",
+  "secs": 3352
  }
 }

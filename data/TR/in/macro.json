@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T04:36:22Z",
+ "fetched": "2026-12-26T08:31:12Z",
  "cur": "TRY",
  "pcur": "TRY",
  "years": [
@@ -9,7 +9,7 @@
   "2024",
   "2025"
  ],
- "fx": 51.6109,
+ "fx": 51.609,
  "mcapMin": 3000,
  "cpi_cur": 30.08,
  "cpi_cur_src": "TradingView ECONOMICS:TRIRYY (son açıklanan yıllık TÜFE)",
@@ -28,7 +28,7 @@
   "2025": "Dünya Bankası FP.CPI.TOTL.ZG (yıllık ortalama)"
  },
  "rates": {
-  "y10": 34.63,
+  "y10": 34.68,
   "y10_src": "TradingView TVC:TR10Y (global)",
   "policy": 36,
   "policy_src": "TradingView ECONOMICS:TRINTR"
